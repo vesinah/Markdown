@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แบบจำลองสามมิติปฏิสัมพันธ์: รถแห่知多型 (Chita-Style Dashi 3D Interactive Model)</title>
+    <!-- Three.js and OrbitControls -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            user-select: none;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Sarabun", "Noto Sans JP", sans-serif;
+            background-color: #0f141c;
+            color: #e2e8f0;
+            overflow: hidden;
+            width: 100vw;
+            height: 100vh;
+        }
+        #webgl-canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+        /* Top Navigation Header */
+        header {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: linear-gradient(180deg, rgba(15,20,28,0.95) 0%, rgba(15,20,28,0.7) 80%, transparent 100%);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 24px;
+            z-index: 10;
+            pointer-events: none;
+        }
+        .header-title {
+            pointer-events: auto;
+        }
+        .header-title h1 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #f8fafc;
+            letter-spacing: 0.5px;
+        }
+        .header-title p {
+            font-size: 0.75rem;
+            color: #94a3b8;
+        }
+        .status-badge {
+            background: rgba(30, 41, 59, 0.85);
+            border: 1px solid #334155;
+            padding: 6px 14px;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            color: #38bdf8;
+            font-family: monospace;
+            pointer-events: auto;
+        }
+
+        /* Floating Controls Panel */
+        .controls-card {
+            position: absolute;
+            top: 75px;
+            right: 20px;
+            width: 330px;
+            max-height: calc(100vh - 95px);
+            background: rgba(15, 23, 42, 0.92);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(51, 65, 85, 0.8);
+            border-radius: 12px;
+            padding: 16px;
+            z-index: 10;
+            overflow-y: auto;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.6);
+        }
+        .controls-card::-webkit-scrollbar {
+            width: 5px;
+        }
+        .controls-card::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 3px;
+        }
+        .section-header {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #38bdf8;
+            border-bottom: 1px solid #1e293b;
+            padding-bottom: 6px;
+            margin: 12px 0 10px 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .section-header:first-of-type {
+            margin-top: 0;
+        }
+
+        /* Form Inputs & Sliders */
+        .control-group {
+            margin-bottom: 12px;
+        }
+        .control-label {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.78rem;
+            color: #cbd5e1;
+            margin-bottom: 6px;
+        }
+        .control-val {
+            font-family: monospace;
+            color: #f59e0b;
+            font-size: 0.75rem;
+        }
+        input[type="range"] {
+            width: 100%;
+            height: 5px;
+            border-radius: 3px;
+            background: #334155;
+            outline: none;
+            -webkit-appearance: none;
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background: #38bdf8;
+            cursor: pointer;
+            box-shadow: 0 0 8px rgba(56, 189, 248, 0.5);
+            transition: 0.15s;
+        }
+        input[type="range"]::-webkit-slider-thumb:hover {
+            transform: scale(1.2);
+            background: #7dd3fc;
+        }
+
+        /* Toggle switches */
+        .layer-toggle {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 6px 8px;
+            margin-bottom: 4px;
+            border-radius: 6px;
+            background: rgba(30, 41, 59, 0.4);
+            font-size: 0.78rem;
+            color: #cbd5e1;
+            cursor: pointer;
+            transition: background 0.15s;
+        }
+        .layer-toggle:hover {
+            background: rgba(30, 41, 59, 0.8);
+        }
+        .layer-toggle input {
+            cursor: pointer;
+            accent-color: #38bdf8;
+        }
+
+        /* Button Groups */
+        .btn-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6px;
+            margin-top: 8px;
+        }
+        .btn-action {
+            background: #1e293b;
+            border: 1px solid #334155;
+            color: #e2e8f0;
+            padding: 7px 10px;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            cursor: pointer;
+            text-align: center;
+            transition: all 0.15s;
+        }
+        .btn-action:hover {
+            background: #334155;
+            border-color: #475569;
+            color: #38bdf8;
+        }
+        .btn-action.active {
+            background: #0284c7;
+            border-color: #38bdf8;
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        /* Bottom Legend & HUD */
+        .hud-bottom-left {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            background: rgba(15, 23, 42, 0.88);
+            backdrop-filter: blur(8px);
+            border: 1px solid #334155;
+            border-radius: 8px;
+            padding: 12px 16px;
+            font-size: 0.75rem;
+            color: #94a3b8;
+            z-index: 10;
+            max-width: 380px;
+            line-height: 1.5;
+        }
+        .hud-bottom-left strong {
+            color: #f1f5f9;
+        }
+        .color-dot {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            margin-right: 6px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-title">
+            <h1>แบบจำลองสามมิติวิศวกรรมสถาปัตยกรรม: รถแห่知多型 (Chita-Style Dashi)</h1>
+            <p>เทศกาลรถแห่โทโคนาเมะ (常滑山車祭り) — การจำลองโครงสร้าง กลไกการเข้าไม้ และระนาบตัดเฉือน</p>
+        </div>
+        <div class="status-badge" id="fps-display">Three.js WebGL / PBR</div>
+    </header>
+
+    <div class="controls-card">
+        <!-- Explode View Controls -->
+        <div class="section-header">
+            <span>1. การแยกชิ้นส่วนกลไก (Explode View)</span>
+        </div>
+        <div class="control-group">
+            <div class="control-label">
+                <span>ระยะแยกชิ้นส่วน (Explode Distance)</span>
+                <span class="control-val" id="val-explode">0%</span>
+            </div>
+            <input type="range" id="slider-explode" min="0" max="100" value="0" step="1">
+        </div>
+
+        <!-- Section Cut Controls -->
+        <div class="section-header">
+            <span>2. ระนาบตัดเซกชัน (Section Cut / Clipping)</span>
+        </div>
+        <div class="control-group">
+            <label class="layer-toggle">
+                <span>เปิดใช้งานระนาบตัดเฉือน (Enable Clipping)</span>
+                <input type="checkbox" id="chk-clipping">
+            </label>
+        </div>
+        <div class="control-group" id="clipping-controls" style="opacity: 0.5; pointer-events: none;">
+            <div class="control-label">
+                <span>ทิศทางแนวตัด (Clip Axis)</span>
+                <span class="control-val" id="val-clip-axis">แกน X (ด้านข้าง)</span>
+            </div>
+            <div class="btn-grid" style="grid-template-columns: 1fr 1fr 1fr; margin-bottom: 8px;">
+                <button class="btn-action active" id="btn-clip-x">แกน X</button>
+                <button class="btn-action" id="btn-clip-y">แกน Y</button>
+                <button class="btn-action" id="btn-clip-z">แกน Z</button>
+            </div>
+            <div class="control-label">
+                <span>ตำแหน่งระนาบตัด (Plane Position)</span>
+                <span class="control-val" id="val-clip-pos">0.0 m</span>
+            </div>
+            <input type="range" id="slider-clip-pos" min="-8" max="8" value="0" step="0.1">
+            <div class="btn-grid" style="margin-top: 6px;">
+                <button class="btn-action" id="btn-clip-flip">กลับด้านระนาบตัด</button>
+                <button class="btn-action" id="btn-clip-reset">รีเซ็ตระนาบตัด</button>
+            </div>
+        </div>
+
+        <!-- Layer Toggle Matrix -->
+        <div class="section-header">
+            <span>3. เปิด-ปิดเลเยอร์โครงสร้าง (Layer Matrix)</span>
+        </div>
+        <div class="control-group">
+            <label class="layer-toggle">
+                <span><span class="color-dot" style="background: #d97706;"></span>1. โครงสร้างเสาและคานไม้ (Timber Frame)</span>
+                <input type="checkbox" id="layer-frame" checked>
+            </label>
+            <label class="layer-toggle">
+                <span><span class="color-dot" style="background: #475569;"></span>2. หลังคาคาระฮาฟุ (Karahafu Roof)</span>
+                <input type="checkbox" id="layer-roof" checked>
+            </label>
+            <label class="layer-toggle">
+                <span><span class="color-dot" style="background: #854d0e;"></span>3. ล้อในตัวถังและเพลา (Uchiwa Wheels)</span>
+                <input type="checkbox" id="layer-wheels" checked>
+            </label>
+            <label class="layer-toggle">
+                <span><span class="color-dot" style="background: #b45309;"></span>4. แผงสลักดันบาโกะ (Danbako & Carvings)</span>
+                <input type="checkbox" id="layer-carvings" checked>
+            </label>
+            <label class="layer-toggle">
+                <span><span class="color-dot" style="background: #dc2626;"></span>5. ม่านปักไหมทองคำ (Mizuhiki / Ōmaku)</span>
+                <input type="checkbox" id="layer-textiles" checked>
+            </label>
+            <label class="layer-toggle">
+                <span><span class="color-dot" style="background: #eab308;"></span>6. รอกกว้านและหุ่นกล (Rokuro & Karakuri)</span>
+                <input type="checkbox" id="layer-karakuri" checked>
+            </label>
+        </div>
+
+        <!-- Camera Perspective Presets -->
+        <div class="section-header">
+            <span>4. มุมมองกล้อง (Camera Presets)</span>
+        </div>
+        <div class="btn-grid">
+            <button class="btn-action" id="cam-iso">ไอโซเมตริก (3D)</button>
+            <button class="btn-action" id="cam-front">ด้านหน้า (Front)</button>
+            <button class="btn-action" id="cam-side">ด้านข้าง (Side)</button>
+            <button class="btn-action" id="cam-top">ผังพื้นบน (Top)</button>
+        </div>
+    </div>
+
+    <!-- Bottom HUD Info -->
+    <div class="hud-bottom-left">
+        <strong>คำแนะนำการปฏิสัมพันธ์:</strong><br>
+        • <strong>คลิกซ้าย + ลาก:</strong> หมุนมุมมองรอบโมเดล (Orbit)<br>
+        • <strong>คลิกขวา + ลาก:</strong> แพนเลื่อนตำแหน่งกล้อง (Pan)<br>
+        • <strong>เลื่อนลูกกลิ้งเมาส์:</strong> ซูมเข้า-ออก (Zoom)<br>
+        • <strong>Explode Slider:</strong> แสดงการแยกกระจายชิ้นส่วนตามทิศทางเชิงวิศวกรรม<br>
+        • <strong>Section Cut:</strong> ตัดผ่าเข้าไปดูห้องบรรเลงฮายาชิและกลไกรอกกว้านภายใน
+    </div>
+
+    <canvas id="webgl-canvas"></canvas>
+
+    <script>
+        // --- Application State ---
+        const state = {
+            explodeFactor: 0,
+            clippingEnabled: false,
+            clipAxis: 'x',
+            clipPosition: 0,
+            clipNegated: false,
+            layers: {
+                frame: true,
+                roof: true,
+                wheels: true,
+                carvings: true,
+                textiles: true,
+                karakuri: true
+            }
+        };
+
+        // --- Three.js Setup ---
+        const canvas = document.getElementById('webgl-canvas');
+        const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: false });
+        renderer.setSize(window.innerWidth, window.innerHeight);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        renderer.shadowMap.enabled = true;
+        renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+        renderer.localClippingEnabled = true;
+
+        const scene = new THREE.Scene();
+        scene.background = new THREE.Color(0x0f141c);
+        scene.fog = new THREE.FogExp2(0x0f141c, 0.035);
+
+        const camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 0.1, 100);
+        camera.position.set(11, 7, 13);
+
+        const controls = new THREE.OrbitControls(camera, renderer.domElement);
+        controls.enableDamping = true;
+        controls.dampingFactor = 0.06;
+        controls.target.set(0, 3.5, 0);
+        controls.maxPolarAngle = Math.PI / 2 + 0.05; // don't go below ground
+
+        // --- Lighting ---
+        const ambientLight = new THREE.AmbientLight(0xfff7ed, 0.8);
+        scene.add(ambientLight);
+
+        const sunLight = new THREE.DirectionalLight(0xffeedd, 1.4);
+        sunLight.position.set(12, 20, 10);
+        sunLight.castShadow = true;
+        sunLight.shadow.mapSize.width = 2048;
+        sunLight.shadow.mapSize.height = 2048;
+        sunLight.shadow.camera.near = 1;
+        sunLight.shadow.camera.far = 40;
+        sunLight.shadow.camera.left = -10;
+        sunLight.shadow.camera.right = 10;
+        sunLight.shadow.camera.top = 10;
+        sunLight.shadow.camera.bottom = -10;
+        sunLight.shadow.bias = -0.0005;
+        scene.add(sunLight);
+
+        const fillLight = new THREE.DirectionalLight(0x93c5fd, 0.5);
+        fillLight.position.set(-10, 8, -10);
+        scene.add(fillLight);
+
+        // Ground Plane (Paving stones simulation)
+        const groundGeo = new THREE.PlaneGeometry(60, 60);
+        const groundMat = new THREE.MeshStandardMaterial({
+            color: 0x1e293b,
+            roughness: 0.9,
+            metalness: 0.1
+        });
+        const ground = new THREE.Mesh(groundGeo, groundMat);
+        ground.rotation.x = -Math.PI / 2;
+        ground.receiveShadow = true;
+        scene.add(ground);
+
+        // Grid helper on ground
+        const grid = new THREE.GridHelper(30, 30, 0x334155, 0x1e293b);
+        grid.position.y = 0.01;
+        scene.add(grid);
+
+        // --- Clipping Planes Setup ---
+        const clipPlane = new THREE.Plane(new THREE.Vector3(-1, 0, 0), 0);
+        const clippingPlanesArray = [clipPlane];
+
+        function updateClippingPlane() {
+            if (!state.clippingEnabled) {
+                renderer.clippingPlanes = [];
+                return;
+            }
+            renderer.clippingPlanes = clippingPlanesArray;
+            let normal = new THREE.Vector3();
+            if (state.clipAxis === 'x') normal.set(-1, 0, 0);
+            else if (state.clipAxis === 'y') normal.set(0, -1, 0);
+            else if (state.clipAxis === 'z') normal.set(0, 0, -1);
+
+            if (state.clipNegated) normal.negate();
+            clipPlane.normal.copy(normal);
+            clipPlane.constant = state.clipPosition;
+        }
+
+        // --- Procedural Canvas Textures for PBR Materials ---
+        function createWoodTexture(baseColorHex, grainColorHex) {
+            const size = 512;
+            const cvs = document.createElement('canvas');
+            cvs.width = size;
+            cvs.height = size;
+            const ctx = cvs.getContext('2d');
+            ctx.fillStyle = baseColorHex;
+            ctx.fillRect(0, 0, size, size);
+
+            ctx.fillStyle = grainColorHex;
+            for (let i = 0; i < 400; i++) {
+                const y = Math.random() * size;
+                const h = 1 + Math.random() * 2;
+                ctx.globalAlpha = 0.08 + Math.random() * 0.12;
+                ctx.fillRect(0, y, size, h);
+            }
+            ctx.globalAlpha = 1.0;
+            const tex = new THREE.CanvasTexture(cvs);
+            tex.wrapS = THREE.RepeatWrapping;
+            tex.wrapT = THREE.RepeatWrapping;
+            return tex;
+        }
+
+        const hinokiTex = createWoodTexture('#e0be8d', '#b89464'); // Shiraki natural pale cypress
+        const keyakiTex = createWoodTexture('#c28246', '#874d1a'); // Zelkova rich golden brown
+        const darkWoodTex = createWoodTexture('#573a21', '#331d0b'); // Aged timber
+
+        // --- Master Materials with Clipping Support ---
+        const matFrame = new THREE.MeshStandardMaterial({
+            color: 0xdfbe93,
+            roughness: 0.7,
+            metalness: 0.05,
+            map: hinokiTex,
+            clippingPlanes: clippingPlanesArray,
+            clipShadows: true
+        });
+
+        const matKeyaki = new THREE.MeshStandardMaterial({
+            color: 0xb5783f,
+            roughness: 0.65,
+            metalness: 0.05,
+            map: keyakiTex,
+            clippingPlanes: clippingPlanesArray,
+            clipShadows: true
+        });
+
+        const matRoofTiles = new THREE.MeshStandardMaterial({
+            color: 0x222831,
+            roughness: 0.5,
+            metalness: 0.2,
+            clippingPlanes: clippingPlanesArray,
+            clipShadows: true
+        });
+
+        const matWheelWood = new THREE.MeshStandardMaterial({
+            color: 0x8a582c,
+            roughness: 0.85,
+            metalness: 0.05,
+            map: darkWoodTex,
+            clippingPlanes: clippingPlanesArray,
+            clipShadows: true
+        });
+
+        const matCarving = new THREE.MeshStandardMaterial({
+            color: 0xc48c48,
+            roughness: 0.6,
+            metalness: 0.08,
+            map: keyakiTex,
+            clippingPlanes: clippingPlanesArray,
+            clipShadows: true
+        });
+
+        const matCrimsonTextile = new THREE.MeshStandardMaterial({
+            color: 0x991b1b, // Rasha deep crimson
+            roughness: 0.9,
+            metalness: 0.0,
+            side: THREE.DoubleSide,
+            clippingPlanes: clippingPlanesArray,
+            clipShadows: true
+        });
+
+        const matGoldAccent = new THREE.MeshStandardMaterial({
+            color: 0xf59e0b,
+            roughness: 0.3,
+            metalness: 0.8,
+            clippingPlanes: clippingPlanesArray,
+            clipShadows: true
+        });
+
+        const matAxleIron = new THREE.MeshStandardMaterial({
+            color: 0x334155,
+            roughness: 0.5,
+            metalness: 0.6,
+            clippingPlanes: clippingPlanesArray,
+            clipShadows: true
+        });
+
+        // --- Hierarchy & Explode Node Architecture ---
+        // Each interactive part will be added to an ExplodeNode with an explode vector
+        const explodeNodes = [];
+
+        function registerExplodeNode(object, explodeVector, layerName) {
+            object.castShadow = true;
+            object.receiveShadow = true;
+            explodeNodes.push({
+                object: object,
+                basePos: object.position.clone(),
+                explodeVec: explodeVector.clone(),
+                layer: layerName
+            });
+            scene.add(object);
+            return object;
+        }
+
+        // ==========================================
+        // BUILD ARCHITECTURAL DASHI MODEL (知多型)
+        // ==========================================
+
+        // 1. LAYER: WHEELS & CHASSIS (Uchiwa 内輪式)
+        const wheelsGroup = new THREE.Group();
+        const wheelGeo = new THREE.CylinderGeometry(0.85, 0.85, 0.3, 32);
+        wheelGeo.rotateZ(Math.PI / 2);
+
+        // Solid unpainted Gomarin wheels tucked inside chassis
+        const wheelPositions = [
+            { x: -1.05, y: 0.85, z: 1.8 },
+            { x: 1.05, y: 0.85, z: 1.8 },
+            { x: -1.05, y: 0.85, z: -1.8 },
+            { x: 1.05, y: 0.85, z: -1.8 }
+        ];
+
+        wheelPositions.forEach((pos, idx) => {
+            const wheelMesh = new THREE.Mesh(wheelGeo, matWheelWood);
+            wheelMesh.position.set(pos.x, pos.y, pos.z);
+            wheelMesh.castShadow = true;
+            wheelsGroup.add(wheelMesh);
+
+            // Hub bolt
+            const hubGeo = new THREE.CylinderGeometry(0.18, 0.18, 0.36, 16);
+            hubGeo.rotateZ(Math.PI / 2);
+            const hub = new THREE.Mesh(hubGeo, matAxleIron);
+            hub.position.set(pos.x, pos.y, pos.z);
+            wheelsGroup.add(hub);
+        });
+
+        // Two solid wooden axles (Shinbō 芯棒)
+        const frontAxle = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, 2.7, 16), matKeyaki);
+        frontAxle.rotation.z = Math.PI / 2;
+        frontAxle.position.set(0, 0.85, 1.8);
+        wheelsGroup.add(frontAxle);
+
+        const rearAxle = frontAxle.clone();
+        rearAxle.position.set(0, 0.85, -1.8);
+        wheelsGroup.add(rearAxle);
+
+        // Steering poles (Kaji-bō 梶棒: 前梶 & 後梶)
+        const frontKaji = new THREE.Mesh(new THREE.BoxGeometry(0.2, 0.22, 3.2), matKeyaki);
+        frontKaji.position.set(0, 0.95, 3.4);
+        frontKaji.rotation.x = -0.08;
+        wheelsGroup.add(frontKaji);
+
+        const rearKaji = new THREE.Mesh(new THREE.BoxGeometry(0.2, 0.22, 2.8), matKeyaki);
+        rearKaji.position.set(0, 0.95, -3.2);
+        rearKaji.rotation.x = 0.08;
+        wheelsGroup.add(rearKaji);
+
+        registerExplodeNode(wheelsGroup, new THREE.Vector3(0, -0.6, 0), 'wheels');
+
+        // 2. LAYER: LOWER TIMBER FRAME & CHASSIS (Daiwa 台輪 & Shitayama 下山)
+        const frameGroup = new THREE.Group();
+
+        // Heavy Base Frame (Daiwa)
+        const baseSideLeft = new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.45, 4.6), matKeyaki);
+        baseSideLeft.position.set(-1.25, 1.15, 0);
+        frameGroup.add(baseSideLeft);
+
+        const baseSideRight = baseSideLeft.clone();
+        baseSideRight.position.x = 1.25;
+        frameGroup.add(baseSideRight);
+
+        const baseFront = new THREE.Mesh(new THREE.BoxGeometry(2.8, 0.45, 0.35), matKeyaki);
+        baseFront.position.set(0, 1.15, 2.2);
+        frameGroup.add(baseFront);
+
+        const baseRear = baseFront.clone();
+        baseRear.position.z = -2.2;
+        frameGroup.add(baseRear);
+
+        // Floorboards for musicians
+        const floor = new THREE.Mesh(new THREE.BoxGeometry(2.3, 0.08, 4.2), matFrame);
+        floor.position.set(0, 1.4, 0);
+        frameGroup.add(floor);
+
+        // Four massive corner pillars (Shibon-bashira 四本柱)
+        const pillarGeo = new THREE.BoxGeometry(0.22, 3.4, 0.22);
+        const p1 = new THREE.Mesh(pillarGeo, matFrame); p1.position.set(-1.1, 3.1, 1.8); frameGroup.add(p1);
+        const p2 = new THREE.Mesh(pillarGeo, matFrame); p2.position.set(1.1, 3.1, 1.8); frameGroup.add(p2);
+        const p3 = new THREE.Mesh(pillarGeo, matFrame); p3.position.set(-1.1, 3.1, -1.8); frameGroup.add(p3);
+        const p4 = new THREE.Mesh(pillarGeo, matFrame); p4.position.set(1.1, 3.1, -1.8); frameGroup.add(p4);
+
+        // Horizontal connecting tie-beams (Nuki 貫 & Harai 梁)
+        const nukiGeoZ = new THREE.BoxGeometry(0.14, 0.22, 3.8);
+        const nukiL = new THREE.Mesh(nukiGeoZ, matFrame); nukiL.position.set(-1.1, 4.6, 0); frameGroup.add(nukiL);
+        const nukiR = new THREE.Mesh(nukiGeoZ, matFrame); nukiR.position.set(1.1, 4.6, 0); frameGroup.add(nukiR);
+
+        const nukiGeoX = new THREE.BoxGeometry(2.4, 0.22, 0.14);
+        const nukiFront = new THREE.Mesh(nukiGeoX, matFrame); nukiFront.position.set(0, 4.6, 1.8); frameGroup.add(nukiFront);
+        const nukiBack = new THREE.Mesh(nukiGeoX, matFrame); nukiBack.position.set(0, 4.6, -1.8); frameGroup.add(nukiBack);
+
+        // Miniature Hayashi instruments inside chamber (Taiko drum)
+        const taikoMesh = new THREE.Mesh(new THREE.CylinderGeometry(0.35, 0.35, 0.5, 16), matKeyaki);
+        taikoMesh.position.set(0, 1.85, 0.2);
+        frameGroup.add(taikoMesh);
+
+        registerExplodeNode(frameGroup, new THREE.Vector3(0, 0, 0), 'frame');
+
+        // 3. LAYER: FRONT ALTAR & DANBAKO CARVINGS (Maedana 前棚 & 壇箱)
+        const carvingGroup = new THREE.Group();
+
+        // Projected front platform (Maedana)
+        const maedanaPlat = new THREE.Mesh(new THREE.BoxGeometry(2.5, 0.15, 1.4), matKeyaki);
+        maedanaPlat.position.set(0, 2.3, 2.6);
+        carvingGroup.add(maedanaPlat);
+
+        // Danbako (壇箱) Carved High-Relief Chest (Dragon carving box)
+        const danbakoChest = new THREE.Mesh(new THREE.BoxGeometry(2.3, 0.85, 0.6), matCarving);
+        danbakoChest.position.set(0, 1.8, 2.7);
+        carvingGroup.add(danbakoChest);
+
+        // Relief Dragon carving badge on front of Danbako
+        const reliefGeo = new THREE.TorusGeometry(0.35, 0.1, 8, 24);
+        const reliefMesh = new THREE.Mesh(reliefGeo, matGoldAccent);
+        reliefMesh.position.set(0, 1.8, 3.02);
+        carvingGroup.add(reliefMesh);
+
+        // Mochiokuri (持送り) Carved Brackets supporting front stage
+        const mochiL = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.65, 0.9), matCarving);
+        mochiL.position.set(-1.1, 1.6, 2.5);
+        carvingGroup.add(mochiL);
+        const mochiR = mochiL.clone();
+        mochiR.position.x = 1.1;
+        carvingGroup.add(mochiR);
+
+        // Wakishōji (脇障子) Side decorative carved partition panels
+        const wakiL = new THREE.Mesh(new THREE.BoxGeometry(0.08, 1.6, 0.8), matCarving);
+        wakiL.position.set(-1.2, 3.3, 2.0);
+        carvingGroup.add(wakiL);
+        const wakiR = wakiL.clone();
+        wakiR.position.x = 1.2;
+        carvingGroup.add(wakiR);
+
+        registerExplodeNode(carvingGroup, new THREE.Vector3(0, 0.2, 1.6), 'carvings');
+
+        // 4. LAYER: UPPER TELESCOPING TIER (Uwayama 上山 & Karakuri)
+        const uwayamaGroup = new THREE.Group();
+
+        // Upper Pavilion Platform
+        const upperPlat = new THREE.Mesh(new THREE.BoxGeometry(2.1, 0.12, 2.8), matFrame);
+        upperPlat.position.set(0, 4.8, 0);
+        uwayamaGroup.add(upperPlat);
+
+        // 4 Slender Upper Columns
+        const upPillarGeo = new THREE.BoxGeometry(0.14, 1.8, 0.14);
+        const upP1 = new THREE.Mesh(upPillarGeo, matFrame); upP1.position.set(-0.85, 5.7, 1.1); uwayamaGroup.add(upP1);
+        const upP2 = new THREE.Mesh(upPillarGeo, matFrame); upP2.position.set(0.85, 5.7, 1.1); uwayamaGroup.add(upP2);
+        const upP3 = new THREE.Mesh(upPillarGeo, matFrame); upP3.position.set(-0.85, 5.7, -1.1); uwayamaGroup.add(upP3);
+        const upP4 = new THREE.Mesh(upPillarGeo, matFrame); upP4.position.set(0.85, 5.7, -1.1); uwayamaGroup.add(upP4);
+
+        // Karakuri Ningyo Automaton figure on stage
+        const dollTorso = new THREE.Mesh(new THREE.CylinderGeometry(0.18, 0.25, 0.7, 12), matCrimsonTextile);
+        dollTorso.position.set(0, 5.35, 0.3);
+        uwayamaGroup.add(dollTorso);
+
+        const dollHead = new THREE.Mesh(new THREE.SphereGeometry(0.14, 16, 16), new THREE.MeshStandardMaterial({ color: 0xfef08a, roughness: 0.3 }));
+        dollHead.position.set(0, 5.85, 0.3);
+        uwayamaGroup.add(dollHead);
+
+        const dollMask = new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.18, 0.08), matGoldAccent);
+        dollMask.position.set(0, 5.87, 0.42);
+        uwayamaGroup.add(dollMask);
+
+        // Telescoping Rokuro (轆轤) winch cylinder mechanism in core
+        const rokuroCyl = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.22, 2.4, 16), matKeyaki);
+        rokuroCyl.position.set(0, 3.7, -0.6);
+        uwayamaGroup.add(rokuroCyl);
+
+        registerExplodeNode(uwayamaGroup, new THREE.Vector3(0, 1.8, 0), 'karakuri');
+
+        // 5. LAYER: ROOF STRUCTURE (Karahafu Roof 唐破風)
+        const roofGroup = new THREE.Group();
+
+        // Curved Karahafu ridge arch
+        const roofArchGeo = new THREE.CylinderGeometry(1.4, 1.4, 3.4, 32, 1, false, 0, Math.PI);
+        roofArchGeo.rotateX(-Math.PI / 2);
+        roofArchGeo.rotateZ(Math.PI / 2);
+        const roofArch = new THREE.Mesh(roofArchGeo, matRoofTiles);
+        roofArch.scale.set(1.0, 0.45, 1.0);
+        roofArch.position.set(0, 6.7, 0);
+        roofGroup.add(roofArch);
+
+        // Front Karahafu Arch Trim and Golden Onigawara / Kakegyo
+        const kakegyoGeo = new THREE.ConeGeometry(0.35, 0.6, 4);
+        kakegyoGeo.rotateX(Math.PI);
+        const kakegyo = new THREE.Mesh(kakegyoGeo, matGoldAccent);
+        kakegyo.position.set(0, 6.8, 1.72);
+        roofGroup.add(kakegyo);
+
+        // Roof under-eaves ceiling (Kōtenjō 格天井)
+        const eaveCeiling = new THREE.Mesh(new THREE.BoxGeometry(2.6, 0.1, 3.6), matKeyaki);
+        eaveCeiling.position.set(0, 6.6, 0);
+        roofGroup.add(eaveCeiling);
+
+        registerExplodeNode(roofGroup, new THREE.Vector3(0, 3.4, 0), 'roof');
+
+        // 6. LAYER: TEXTILES & CURTAINS (Mizuhiki-maku & Ōmaku 幕類)
+        const textileGroup = new THREE.Group();
+
+        // Ōmaku (大幕) Lower side curtains
+        const omakuGeoSide = new THREE.PlaneGeometry(3.6, 2.0);
+        const omakuLeft = new THREE.Mesh(omakuGeoSide, matCrimsonTextile);
+        omakuLeft.position.set(-1.18, 2.8, 0);
+        omakuLeft.rotation.y = Math.PI / 2;
+        textileGroup.add(omakuLeft);
+
+        const omakuRight = new THREE.Mesh(omakuGeoSide, matCrimsonTextile);
+        omakuRight.position.set(1.18, 2.8, 0);
+        omakuRight.rotation.y = -Math.PI / 2;
+        textileGroup.add(omakuRight);
+
+        // Ōmaku Rear Curtain
+        const omakuBack = new THREE.Mesh(new THREE.PlaneGeometry(2.2, 2.0), matCrimsonTextile);
+        omakuBack.position.set(0, 2.8, -1.88);
+        omakuBack.rotation.y = Math.PI;
+        textileGroup.add(omakuBack);
+
+        // Mizuhiki-maku (水引幕) Upper embroidered valence
+        const mizuGeoSide = new THREE.PlaneGeometry(2.2, 0.65);
+        const mizuL = new THREE.Mesh(mizuGeoSide, matCrimsonTextile);
+        mizuL.position.set(-0.92, 6.2, 0);
+        mizuL.rotation.y = Math.PI / 2;
+        textileGroup.add(mizuL);
+
+        const mizuR = new THREE.Mesh(mizuGeoSide, matCrimsonTextile);
+        mizuR.position.set(0.92, 6.2, 0);
+        mizuR.rotation.y = -Math.PI / 2;
+        textileGroup.add(mizuR);
+
+        const mizuFront = new THREE.Mesh(new THREE.PlaneGeometry(1.8, 0.65), matCrimsonTextile);
+        mizuFront.position.set(0, 6.2, 1.15);
+        textileGroup.add(mizuFront);
+
+        // Gold embroidery crests on curtains
+        const crestGeo = new THREE.CircleGeometry(0.3, 16);
+        const crestMesh = new THREE.Mesh(crestGeo, matGoldAccent);
+        crestMesh.position.set(0, 2.8, -1.9);
+        crestMesh.rotation.y = Math.PI;
+        textileGroup.add(crestMesh);
+
+        registerExplodeNode(textileGroup, new THREE.Vector3(0, 0.8, -1.0), 'textiles');
+
+        // --- Explode Logic Update ---
+        function applyExplode(factor) {
+            explodeNodes.forEach(node => {
+                const targetPos = node.basePos.clone().addScaledVector(node.explodeVec, factor);
+                node.object.position.copy(targetPos);
+            });
+        }
+
+        // --- Layer Visibility Matrix Update ---
+        function updateLayerVisibility() {
+            explodeNodes.forEach(node => {
+                const isVisible = state.layers[node.layer];
+                node.object.visible = isVisible !== undefined ? isVisible : true;
+            });
+        }
+
+        // --- UI Event Handlers ---
+        // Explode Slider
+        const sliderExplode = document.getElementById('slider-explode');
+        const valExplode = document.getElementById('val-explode');
+        sliderExplode.addEventListener('input', (e) => {
+            state.explodeFactor = parseFloat(e.target.value) / 100;
+            valExplode.textContent = `${e.target.value}%`;
+            applyExplode(state.explodeFactor);
+        });
+
+        // Clipping Toggle
+        const chkClipping = document.getElementById('chk-clipping');
+        const clippingControls = document.getElementById('clipping-controls');
+        chkClipping.addEventListener('change', (e) => {
+            state.clippingEnabled = e.target.checked;
+            clippingControls.style.opacity = state.clippingEnabled ? '1' : '0.5';
+            clippingControls.style.pointerEvents = state.clippingEnabled ? 'auto' : 'none';
+            updateClippingPlane();
+        });
+
+        // Clipping Axis Buttons
+        const btnClipX = document.getElementById('btn-clip-x');
+        const btnClipY = document.getElementById('btn-clip-y');
+        const btnClipZ = document.getElementById('btn-clip-z');
+        const valClipAxis = document.getElementById('val-clip-axis');
+
+        function setClipAxis(axis, btn, label) {
+            state.clipAxis = axis;
+            [btnClipX, btnClipY, btnClipZ].forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            valClipAxis.textContent = label;
+            updateClippingPlane();
+        }
+        btnClipX.addEventListener('click', () => setClipAxis('x', btnClipX, 'แกน X (ด้านข้าง)'));
+        btnClipY.addEventListener('click', () => setClipAxis('y', btnClipY, 'แกน Y (ผังแนวนอน)'));
+        btnClipZ.addEventListener('click', () => setClipAxis('z', btnClipZ, 'แกน Z (ด้านหน้า)'));
+
+        // Clipping Position Slider
+        const sliderClipPos = document.getElementById('slider-clip-pos');
+        const valClipPos = document.getElementById('val-clip-pos');
+        sliderClipPos.addEventListener('input', (e) => {
+            state.clipPosition = parseFloat(e.target.value);
+            valClipPos.textContent = `${state.clipPosition.toFixed(1)} m`;
+            updateClippingPlane();
+        });
+
+        // Flip & Reset Clip
+        document.getElementById('btn-clip-flip').addEventListener('click', () => {
+            state.clipNegated = !state.clipNegated;
+            updateClippingPlane();
+        });
+        document.getElementById('btn-clip-reset').addEventListener('click', () => {
+            sliderClipPos.value = 0;
+            state.clipPosition = 0;
+            state.clipNegated = false;
+            valClipPos.textContent = '0.0 m';
+            updateClippingPlane();
+        });
+
+        // Layer Toggles
+        const layerMap = {
+            'layer-frame': 'frame',
+            'layer-roof': 'roof',
+            'layer-wheels': 'wheels',
+            'layer-carvings': 'carvings',
+            'layer-textiles': 'textiles',
+            'layer-karakuri': 'karakuri'
+        };
+        Object.keys(layerMap).forEach(elemId => {
+            const chk = document.getElementById(elemId);
+            const layerKey = layerMap[elemId];
+            chk.addEventListener('change', (e) => {
+                state.layers[layerKey] = e.target.checked;
+                updateLayerVisibility();
+            });
+        });
+
+        // Camera Presets
+        document.getElementById('cam-iso').addEventListener('click', () => {
+            animateCamera(new THREE.Vector3(11, 7, 13), new THREE.Vector3(0, 3.5, 0));
+        });
+        document.getElementById('cam-front').addEventListener('click', () => {
+            animateCamera(new THREE.Vector3(0, 4, 15), new THREE.Vector3(0, 4, 0));
+        });
+        document.getElementById('cam-side').addEventListener('click', () => {
+            animateCamera(new THREE.Vector3(16, 4, 0), new THREE.Vector3(0, 4, 0));
+        });
+        document.getElementById('cam-top').addEventListener('click', () => {
+            animateCamera(new THREE.Vector3(0, 18, 0.1), new THREE.Vector3(0, 0, 0));
+        });
+
+        // Smooth Camera Transition
+        let camTween = null;
+        function animateCamera(targetPos, targetLookAt) {
+            const startPos = camera.position.clone();
+            const startTarget = controls.target.clone();
+            const duration = 600;
+            const startTime = performance.now();
+
+            function updateTween(now) {
+                const progress = Math.min((now - startTime) / duration, 1);
+                const ease = 0.5 - Math.cos(progress * Math.PI) / 2;
+                camera.position.lerpVectors(startPos, targetPos, ease);
+                controls.target.lerpVectors(startTarget, targetLookAt, ease);
+                controls.update();
+                if (progress < 1) {
+                    requestAnimationFrame(updateTween);
+                }
+            }
+            requestAnimationFrame(updateTween);
+        }
+
+        // Window Resize
+        window.addEventListener('resize', () => {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+        });
+
+        // Render Loop
+        function animate() {
+            requestAnimationFrame(animate);
+            controls.update();
+            renderer.render(scene, camera);
+        }
+        animate();
+    </script>
+</body>
+</html>

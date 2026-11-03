@@ -1,9 +1,9 @@
 {
   "name": "คลังงานวิจัย (Research Archive)",
   "baseUrl": "docs/",
-  "updatedAt": "2026-10-25T09:07:02.113Z",
-  "totalFiles": 9531,
-  "totalBytes": 1159402642,
+  "updatedAt": "2026-11-03T17:38:16.276Z",
+  "totalFiles": 9706,
+  "totalBytes": 1177040381,
   "files": [
     {
       "path": "00 - รวมแปลบทความวิชาการ/05+Ooi+Corrected+FINAL+version+August+14+2022_Embedded.md",
@@ -202,8 +202,868 @@
     },
     {
       "path": "00_MASTER_RESEARCH_DIRECTORY.md",
-      "size": 34384,
-      "mtime": 1788382189960
+      "size": 66063,
+      "mtime": 1793725926409
+    },
+    {
+      "path": "01 - HTR_Research/_archive/00_สารบัญแกนกลาง_Master_Index.md",
+      "size": 19119,
+      "mtime": 1780589650434
+    },
+    {
+      "path": "01 - HTR_Research/_archive/01_Introduction_Guides/1.1_ภาพรวมระบบนิเวศHTRและเป้าหมายโครงการ.md",
+      "size": 69522,
+      "mtime": 1780585415583
+    },
+    {
+      "path": "01 - HTR_Research/_archive/01_Introduction_Guides/1.2_เปรียบเทียบเครื่องมือHTRทั่วโลกและทำไมต้องKraken.md",
+      "size": 50104,
+      "mtime": 1780590045187
+    },
+    {
+      "path": "01 - HTR_Research/_archive/02_HTR_Theory_and_XML/2.1_ทฤษฎีการอ่านข้อความด้วยAIและกลไกCTC.md",
+      "size": 70933,
+      "mtime": 1780584862959
+    },
+    {
+      "path": "01 - HTR_Research/_archive/02_HTR_Theory_and_XML/2.2_มาตรฐานPAGE_XMLและALTO_XMLเชิงเปรียบเทียบ.md",
+      "size": 52771,
+      "mtime": 1780584855596
+    },
+    {
+      "path": "01 - HTR_Research/_archive/03_Image_Preprocessing/3.1_คู่มือการถ่ายภาพและสแกนใบลานกับสมุดพับ.md",
+      "size": 47091,
+      "mtime": 1780584852821
+    },
+    {
+      "path": "01 - HTR_Research/_archive/03_Image_Preprocessing/3.2_การประมวลผลภาพขั้นต้นเพื่อกำจัดคราบราและสัญญาณรบกวน.md",
+      "size": 41326,
+      "mtime": 1780590045189
+    },
+    {
+      "path": "01 - HTR_Research/_archive/04_Software_Guides/4.1_การใช้โปรแกรมเหมรังษีในการCropและกำหนดเส้นพื้นฐาน.md",
+      "size": 34735,
+      "mtime": 1780585293714
+    },
+    {
+      "path": "01 - HTR_Research/_archive/04_Software_Guides/4.2_การติดตั้งและตั้งค่าeScriptoriumผ่านDocker.md",
+      "size": 62368,
+      "mtime": 1780585293714
+    },
+    {
+      "path": "01 - HTR_Research/_archive/04_Software_Guides/4.3_การทำAnnotationบนeScriptoriumและการตรวจแก้Baseline.md",
+      "size": 47770,
+      "mtime": 1780590045191
+    },
+    {
+      "path": "01 - HTR_Research/_archive/04_Software_Guides/4.4_การสกัดและแปลงฐานข้อมูลเหมรังษีเป็นPAGE_XML.md",
+      "size": 27091,
+      "mtime": 1780589259610
+    },
+    {
+      "path": "01 - HTR_Research/_archive/05_Transcription_Rules/5.1_กฎการปริวรรตอักษรขอมโบราณและการใช้Unicode_Virama.md",
+      "size": 32669,
+      "mtime": 1780584840925
+    },
+    {
+      "path": "01 - HTR_Research/_archive/05_Transcription_Rules/5.2_แนวปฏิบัติในการควบคุมคุณภาพข้อมูลและการประเมินความสอดคล้องระหว่างผู้พิมพ์.md",
+      "size": 40883,
+      "mtime": 1780585293716
+    },
+    {
+      "path": "01 - HTR_Research/_archive/06_Kraken_Training/6.1_การติดตั้งKrakenแบบLocalและผ่านCLI.md",
+      "size": 42058,
+      "mtime": 1780590045193
+    },
+    {
+      "path": "01 - HTR_Research/_archive/06_Kraken_Training/6.2_คู่มือการเทรนโมเดลKrakenและการจูนพารามิเตอร์อย่างละเอียด.md",
+      "size": 50716,
+      "mtime": 1780585449391
+    },
+    {
+      "path": "01 - HTR_Research/_archive/07_Model_Evaluation/7.1_การประเมินความแม่นยำของโมเดลด้วยค่าCERและWER.md",
+      "size": 56155,
+      "mtime": 1780589682340
+    },
+    {
+      "path": "01 - HTR_Research/_archive/07_Model_Evaluation/7.2_การเพิ่มความแม่นยำด้วยโมเดลภาษาและการทำPost_Correction.md",
+      "size": 57724,
+      "mtime": 1780584875602
+    },
+    {
+      "path": "01 - HTR_Research/_archive/08_Case_Studies_and_Datasets/8.1_กรณีศึกษาการทำHTRเอกสารโบราณในภูมิภาคเอเชียและยุโรป.md",
+      "size": 66732,
+      "mtime": 1780584872246
+    },
+    {
+      "path": "01 - HTR_Research/_archive/08_Case_Studies_and_Datasets/8.2_สารบบแหล่งดาวน์โหลดDatasetและโมเดลอ้างอิงสาธารณะ.md",
+      "size": 48846,
+      "mtime": 1780589915756
+    },
+    {
+      "path": "01 - HTR_Research/_archive/final/00-สารบัญ.md",
+      "size": 5404,
+      "mtime": 1780683909254
+    },
+    {
+      "path": "01 - HTR_Research/_archive/final/01-บทนำ.md",
+      "size": 58167,
+      "mtime": 1780683929968
+    },
+    {
+      "path": "01 - HTR_Research/_archive/final/02-บทที่2.md",
+      "size": 57070,
+      "mtime": 1780683481699
+    },
+    {
+      "path": "01 - HTR_Research/_archive/final/03-บทที่3.md",
+      "size": 55440,
+      "mtime": 1780683616508
+    },
+    {
+      "path": "01 - HTR_Research/_archive/final/04-บทที่4.md",
+      "size": 55880,
+      "mtime": 1780685569656
+    },
+    {
+      "path": "01 - HTR_Research/_archive/final/05-บทที่5.md",
+      "size": 61438,
+      "mtime": 1780685529402
+    },
+    {
+      "path": "01 - HTR_Research/_archive/final/06-บทที่6.md",
+      "size": 63380,
+      "mtime": 1780685572186
+    },
+    {
+      "path": "01 - HTR_Research/_archive/final/07-บทที่7.md",
+      "size": 56622,
+      "mtime": 1780685548405
+    },
+    {
+      "path": "01 - HTR_Research/_archive/final/08-บทที่8.md",
+      "size": 62117,
+      "mtime": 1780685553686
+    },
+    {
+      "path": "01 - HTR_Research/_archive/final/09-บทที่9.md",
+      "size": 66631,
+      "mtime": 1780685065749
+    },
+    {
+      "path": "01 - HTR_Research/_archive/final/10-บทที่10.md",
+      "size": 54120,
+      "mtime": 1780685558256
+    },
+    {
+      "path": "01 - HTR_Research/_archive/final/11-บทที่11.md",
+      "size": 62271,
+      "mtime": 1780685271569
+    },
+    {
+      "path": "01 - HTR_Research/_archive/final/12-1-บทที่12-1.md",
+      "size": 62845,
+      "mtime": 1780683526882
+    },
+    {
+      "path": "01 - HTR_Research/_archive/final/12-2-บทที่12-2.md",
+      "size": 62240,
+      "mtime": 1780683598019
+    },
+    {
+      "path": "01 - HTR_Research/_archive/final/13-บทที่13.md",
+      "size": 64041,
+      "mtime": 1780685575705
+    },
+    {
+      "path": "01 - HTR_Research/_archive/final/14-บทที่14.md",
+      "size": 58788,
+      "mtime": 1780685675327
+    },
+    {
+      "path": "01 - HTR_Research/_archive/final/15-ภาคผนวก.md",
+      "size": 163375,
+      "mtime": 1780683649818
+    },
+    {
+      "path": "01 - HTR_Research/_archive/final/references.md",
+      "size": 11757,
+      "mtime": 1780684825259
+    },
+    {
+      "path": "01 - HTR_Research/_archive/GLOSSARY.md",
+      "size": 35928,
+      "mtime": 1780590149643
+    },
+    {
+      "path": "01 - HTR_Research/_archive/README.md",
+      "size": 866,
+      "mtime": 1781136921128
+    },
+    {
+      "path": "01 - HTR_Research/book/00_สารบัญและวิธีใช้คู่มือ.md",
+      "size": 15075,
+      "mtime": 1781135556131
+    },
+    {
+      "path": "01 - HTR_Research/book/_แผนหลอมรวมและErrata.md",
+      "size": 10830,
+      "mtime": 1781136731100
+    },
+    {
+      "path": "01 - HTR_Research/book/ภาคผนวก/ก_ประมวลเปเปอร์ตามสื่อ.md",
+      "size": 163658,
+      "mtime": 1781136671324
+    },
+    {
+      "path": "01 - HTR_Research/book/ภาคผนวก/ค_อภิธานศัพท์.md",
+      "size": 35928,
+      "mtime": 1781135810040
+    },
+    {
+      "path": "01 - HTR_Research/book/ภาคผนวก/ง_บรรณานุกรมรวม.md",
+      "size": 16954,
+      "mtime": 1781136560256
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน1_รากฐานและประวัติศาสตร์/01_บทนำและกรอบแนวคิด.md",
+      "size": 62250,
+      "mtime": 1781136050863
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน1_รากฐานและประวัติศาสตร์/02_ยุค_OCR_ดั้งเดิม.md",
+      "size": 57070,
+      "mtime": 1781135678454
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน1_รากฐานและประวัติศาสตร์/03_ยุค_DeepLearning_CTC.md",
+      "size": 55440,
+      "mtime": 1781136239046
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน1_รากฐานและประวัติศาสตร์/04_ยุค_Transformers.md",
+      "size": 55880,
+      "mtime": 1781135678481
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน1_รากฐานและประวัติศาสตร์/05_ยุค_VLM_LMM.md",
+      "size": 61438,
+      "mtime": 1781135678510
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน2_เทคนิคและมาตรฐาน/06_การฟื้นฟูภาพ.md",
+      "size": 63380,
+      "mtime": 1781135678594
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน2_เทคนิคและมาตรฐาน/07_การวิเคราะห์เลย์เอาต์.md",
+      "size": 56622,
+      "mtime": 1781135765113
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน2_เทคนิคและมาตรฐาน/08_มาตรฐาน_PAGE_ALTO_XML.md",
+      "size": 53069,
+      "mtime": 1781136671314
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน2_เทคนิคและมาตรฐาน/09_แพลตฟอร์มและการเลือก_Kraken.md",
+      "size": 67574,
+      "mtime": 1781136731100
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน3_ภาคปฏิบัติไทย/10_การถ่ายภาพและสแกน.md",
+      "size": 47272,
+      "mtime": 1781136671315
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน3_ภาคปฏิบัติไทย/11_เหมรังษี_ประมวลผลภาพ.md",
+      "size": 34461,
+      "mtime": 1781136671316
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน3_ภาคปฏิบัติไทย/12_ติดตั้ง_eScriptorium_Docker.md",
+      "size": 62117,
+      "mtime": 1781136671317
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน3_ภาคปฏิบัติไทย/13_Annotation_และส่งออก_PAGEXML.md",
+      "size": 74520,
+      "mtime": 1781136671318
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน3_ภาคปฏิบัติไทย/14_กฎปริวรรตและควบคุมคุณภาพ.md",
+      "size": 32962,
+      "mtime": 1781136671318
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน3_ภาคปฏิบัติไทย/15_ติดตั้ง_Kraken_CLI.md",
+      "size": 41754,
+      "mtime": 1781136671320
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน3_ภาคปฏิบัติไทย/16_เทรน_Kraken_และ_VGSL.md",
+      "size": 50288,
+      "mtime": 1781136671320
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน3_ภาคปฏิบัติไทย/17_ประเมินผล_CER_WER.md",
+      "size": 55819,
+      "mtime": 1781136671321
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน3_ภาคปฏิบัติไทย/18_LanguageModel_PostCorrection.md",
+      "size": 58087,
+      "mtime": 1781136671322
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน3_ภาคปฏิบัติไทย/19_ทางเลือก2026_สำหรับไทย.md",
+      "size": 13420,
+      "mtime": 1781136511456
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน4_กรณีศึกษาและอนาคต/20_กรณีศึกษา_Vesuvius.md",
+      "size": 66611,
+      "mtime": 1781135765110
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน4_กรณีศึกษาและอนาคต/21_กรณีศึกษา_ตะวันตก.md",
+      "size": 54120,
+      "mtime": 1781135881344
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน4_กรณีศึกษาและอนาคต/22_กรณีศึกษา_เอเชีย.md",
+      "size": 64981,
+      "mtime": 1781136405645
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน4_กรณีศึกษาและอนาคต/23_กรณีศึกษา_เกาหลีอียิปต์.md",
+      "size": 125386,
+      "mtime": 1781136281338
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน4_กรณีศึกษาและอนาคต/24_แหล่งข้อมูลและDataset.md",
+      "size": 113226,
+      "mtime": 1781136323354
+    },
+    {
+      "path": "01 - HTR_Research/book/ส่วน4_กรณีศึกษาและอนาคต/25_บทสรุปและอนาคต.md",
+      "size": 58788,
+      "mtime": 1781135765111
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_001_manuscripts_test.md",
+      "size": 28297,
+      "mtime": 1780243325087
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_002_ancient_mnist.md",
+      "size": 23691,
+      "mtime": 1780243498690
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_003_ancient_coins.md",
+      "size": 23467,
+      "mtime": 1780243614013
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_004_ancient_doc.md",
+      "size": 25346,
+      "mtime": 1780243657161
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_005_cot_ancient_past.md",
+      "size": 34070,
+      "mtime": 1780243871394
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_006_ancient3.md",
+      "size": 29353,
+      "mtime": 1780243935561
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_007_ancient_law.md",
+      "size": 31483,
+      "mtime": 1780244006679
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_008_seacrowd.md",
+      "size": 33274,
+      "mtime": 1780244306651
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_009_sleukrith_ocr.md",
+      "size": 44519,
+      "mtime": 1780245060998
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_010_tamily_1.md",
+      "size": 32870,
+      "mtime": 1780244792590
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_011_ancient_transcription_paradigm.md",
+      "size": 26539,
+      "mtime": 1780580165247
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_012_tridis_trocr.md",
+      "size": 43893,
+      "mtime": 1780580165303
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_013_cremma_medieval.md",
+      "size": 44782,
+      "mtime": 1780580165305
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_014_old_norse_bifrost.md",
+      "size": 43716,
+      "mtime": 1780259568061
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_015_distinguo_segmonto.md",
+      "size": 46277,
+      "mtime": 1780580165308
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_016_medieval_abbreviations.md",
+      "size": 42552,
+      "mtime": 1780258922898
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_017_muharaf_arabic.md",
+      "size": 39179,
+      "mtime": 1780580165311
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_018_hatformer_transformer.md",
+      "size": 39503,
+      "mtime": 1780580165314
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_019_cross_arabic_htr.md",
+      "size": 38714,
+      "mtime": 1780259541267
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_020_ottoman_riqa.md",
+      "size": 36990,
+      "mtime": 1780580165317
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_021_ajami_manuscripts.md",
+      "size": 50829,
+      "mtime": 1780259588679
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_022_lanna_palmleaf.md",
+      "size": 47036,
+      "mtime": 1780580165321
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_023_tamil_vit_htr.md",
+      "size": 49388,
+      "mtime": 1780259559660
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_024_platter_indic.md",
+      "size": 50995,
+      "mtime": 1780259578311
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_025_khmer_palmleaf_lm.md",
+      "size": 47551,
+      "mtime": 1780259593893
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_026_balinese_amadi.md",
+      "size": 51647,
+      "mtime": 1780580165328
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_027_anandasky_vlm.md",
+      "size": 30983,
+      "mtime": 1780259526427
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_028_dunhuang_chinese_htr.md",
+      "size": 31082,
+      "mtime": 1780259539580
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_029_kuzushiji_furigana.md",
+      "size": 29707,
+      "mtime": 1780259551443
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_030_tibschol_tibetan_htr.md",
+      "size": 30167,
+      "mtime": 1780259564541
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_031_joseon_dynasty_htr.md",
+      "size": 30875,
+      "mtime": 1780259577311
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_032_got_ocr.md",
+      "size": 41720,
+      "mtime": 1780581865145
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_033_colpali_vlm.md",
+      "size": 41300,
+      "mtime": 1780289839378
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_034_broadwell_arabic.md",
+      "size": 41960,
+      "mtime": 1780580165339
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_035_russian_manuscripts.md",
+      "size": 39589,
+      "mtime": 1780580165341
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_036_llm_benchmarking.md",
+      "size": 41490,
+      "mtime": 1780580165344
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_037_deeplontar_balinese.md",
+      "size": 42383,
+      "mtime": 1780580165347
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_038_dharma_project.md",
+      "size": 39301,
+      "mtime": 1780580165350
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_039_dasi_south_india.md",
+      "size": 37113,
+      "mtime": 1780580165353
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_040_kawi_script_htr.md",
+      "size": 36314,
+      "mtime": 1780580165369
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_041_efeo_khmer_epigraphy.md",
+      "size": 38589,
+      "mtime": 1780580165371
+    },
+    {
+      "path": "01 - HTR_Research/reference_papers/Report_Template.md",
+      "size": 13512,
+      "mtime": 1780243313736
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/assembled/ch01.md",
+      "size": 40123,
+      "mtime": 1791095463918
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/assembled/ch02.md",
+      "size": 35391,
+      "mtime": 1791095463924
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/assembled/ch03.md",
+      "size": 30500,
+      "mtime": 1791095463932
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/assembled/ch04.md",
+      "size": 29934,
+      "mtime": 1791095463940
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/assembled/ch05.md",
+      "size": 33056,
+      "mtime": 1791095463947
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/assembled/ch06.md",
+      "size": 18807,
+      "mtime": 1791095463953
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/drafting-progress.md",
+      "size": 3080,
+      "mtime": 1789813394537
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/sections/ch01_sec01.md",
+      "size": 14331,
+      "mtime": 1791095162969
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/sections/ch01_sec02.md",
+      "size": 11513,
+      "mtime": 1791095139193
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/sections/ch01_sec03.md",
+      "size": 14131,
+      "mtime": 1791095149957
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/sections/ch02_sec01.md",
+      "size": 12610,
+      "mtime": 1791095217741
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/sections/ch02_sec02.md",
+      "size": 11617,
+      "mtime": 1791095235835
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/sections/ch02_sec03.md",
+      "size": 11018,
+      "mtime": 1791095194994
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/sections/ch03_sec01.md",
+      "size": 10198,
+      "mtime": 1791095245613
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/sections/ch03_sec02.md",
+      "size": 9690,
+      "mtime": 1791095264960
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/sections/ch03_sec03.md",
+      "size": 10459,
+      "mtime": 1791095277520
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/sections/ch04_sec01.md",
+      "size": 9682,
+      "mtime": 1791095295401
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/sections/ch04_sec02.md",
+      "size": 10138,
+      "mtime": 1791095307181
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/sections/ch04_sec03.md",
+      "size": 9976,
+      "mtime": 1791095316232
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/sections/ch05_sec01.md",
+      "size": 9287,
+      "mtime": 1791095328594
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/sections/ch05_sec02.md",
+      "size": 11466,
+      "mtime": 1791095340934
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/sections/ch05_sec03.md",
+      "size": 12151,
+      "mtime": 1791095350413
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/sections/ch06_sec01.md",
+      "size": 8847,
+      "mtime": 1791095365567
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/drafts/sections/ch06_sec02.md",
+      "size": 9875,
+      "mtime": 1791095376834
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/final/00-สารบัญ.md",
+      "size": 10853,
+      "mtime": 1791095494441
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/final/01-บทที่หนึ่ง.md",
+      "size": 46570,
+      "mtime": 1791095590819
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/final/02-บทที่สอง.md",
+      "size": 40331,
+      "mtime": 1791095590827
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/final/03-บทที่สาม.md",
+      "size": 35705,
+      "mtime": 1791095590836
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/final/04-บทที่สี่.md",
+      "size": 34027,
+      "mtime": 1791095590844
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/final/05-บทที่ห้า.md",
+      "size": 33063,
+      "mtime": 1791095590847
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/final/06-บทส่งท้าย.md",
+      "size": 26826,
+      "mtime": 1791095590853
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/final/07-ภาคผนวกทัศนสารสนเทศและอินโฟกราฟิก.md",
+      "size": 24385,
+      "mtime": 1791095521100
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/final/references.md",
+      "size": 6125,
+      "mtime": 1791095535553
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/glossary.md",
+      "size": 12496,
+      "mtime": 1791094924203
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/outline-proposal.md",
+      "size": 24004,
+      "mtime": 1791094910780
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/project-plan.md",
+      "size": 9453,
+      "mtime": 1791094886142
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/research-notes/dossier-template.md",
+      "size": 3978,
+      "mtime": 1789813375374
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/research-notes/extracted-texts/carter_excavation_notes.md",
+      "size": 1351,
+      "mtime": 1791094997104
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/research-notes/extracted-texts/eaton_krauss_1993_sarcophagus.md",
+      "size": 1323,
+      "mtime": 1791094966779
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/research-notes/extracted-texts/eaton_krauss_2015_unknown_tut.md",
+      "size": 1852,
+      "mtime": 1791094962495
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/research-notes/extracted-texts/gabolde_1998_akhenaton.md",
+      "size": 1339,
+      "mtime": 1791094973231
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/research-notes/extracted-texts/gabolde_2015_toutankhamon.md",
+      "size": 1126,
+      "mtime": 1791094978425
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/research-notes/extracted-texts/harris_1973_nefernefruaten.md",
+      "size": 1241,
+      "mtime": 1791094993364
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/research-notes/extracted-texts/krauss_1978_amarnazeit.md",
+      "size": 1305,
+      "mtime": 1791094984397
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/research-notes/extracted-texts/loeben_1986_mdaik.md",
+      "size": 1342,
+      "mtime": 1791094987647
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/research-notes/extracted-texts/reeves_1990_complete_tut.md",
+      "size": 2738,
+      "mtime": 1791094956162
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/research-notes/extracted-texts/reeves_2015_mask.md",
+      "size": 4951,
+      "mtime": 1791094948639
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/research-notes/reading-progress.md",
+      "size": 2739,
+      "mtime": 1791095112981
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/research-notes/source-index.md",
+      "size": 3038,
+      "mtime": 1791095008030
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/research-notes/sources/S-1927-carter-tomb.md",
+      "size": 9628,
+      "mtime": 1791095097955
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/research-notes/sources/S-1973-harris-nefernefruaten.md",
+      "size": 9141,
+      "mtime": 1791095090988
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/research-notes/sources/S-1978-krauss-amarna.md",
+      "size": 10244,
+      "mtime": 1791095076947
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/research-notes/sources/S-1986-loeben-mdaik.md",
+      "size": 9786,
+      "mtime": 1791095084387
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/research-notes/sources/S-1990-reeves-complete.md",
+      "size": 12575,
+      "mtime": 1791095036002
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/research-notes/sources/S-1993-eatonkrauss-sarcophagus.md",
+      "size": 9058,
+      "mtime": 1791095052654
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/research-notes/sources/S-1998-gabolde-akhenaton.md",
+      "size": 9718,
+      "mtime": 1791095061214
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/research-notes/sources/S-2015-eatonkrauss-unknown.md",
+      "size": 12192,
+      "mtime": 1791095044219
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/research-notes/sources/S-2015-gabolde-toutankhamon.md",
+      "size": 8834,
+      "mtime": 1791095069671
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/research-notes/sources/S-2015-reeves-mask.md",
+      "size": 15610,
+      "mtime": 1791095019961
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/visual-assets/infographics/infographics_suite.md",
+      "size": 17017,
+      "mtime": 1791095397870
+    },
+    {
+      "path": "02 - tutankhamun-usurpation/visual-assets/photos/archaeological_photos_catalogue.md",
+      "size": 8061,
+      "mtime": 1791095406636
     },
     {
       "path": "2026-05-28_งานวิจัยทวีปานตระ/00/01_introduction.md",
@@ -47356,309 +48216,324 @@
       "mtime": 1792781115775
     },
     {
-      "path": "tutankhamun-usurpation/drafts/assembled/ch01.md",
-      "size": 40123,
-      "mtime": 1791095463918
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/drafts/assembled/ch01.md",
+      "size": 25654,
+      "mtime": 1793477814728
     },
     {
-      "path": "tutankhamun-usurpation/drafts/assembled/ch02.md",
-      "size": 35391,
-      "mtime": 1791095463924
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/drafts/assembled/ch02.md",
+      "size": 15146,
+      "mtime": 1793477814973
     },
     {
-      "path": "tutankhamun-usurpation/drafts/assembled/ch03.md",
-      "size": 30500,
-      "mtime": 1791095463932
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/drafts/assembled/ch03.md",
+      "size": 12255,
+      "mtime": 1793477815223
     },
     {
-      "path": "tutankhamun-usurpation/drafts/assembled/ch04.md",
-      "size": 29934,
-      "mtime": 1791095463940
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/drafts/assembled/ch04.md",
+      "size": 10754,
+      "mtime": 1793477815462
     },
     {
-      "path": "tutankhamun-usurpation/drafts/assembled/ch05.md",
-      "size": 33056,
-      "mtime": 1791095463947
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/drafts/assembled/ch05.md",
+      "size": 17472,
+      "mtime": 1793477815701
     },
     {
-      "path": "tutankhamun-usurpation/drafts/assembled/ch06.md",
-      "size": 18807,
-      "mtime": 1791095463953
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/drafts/assembled/ch06.md",
+      "size": 16154,
+      "mtime": 1793477815944
     },
     {
-      "path": "tutankhamun-usurpation/drafts/drafting-progress.md",
-      "size": 3080,
-      "mtime": 1789813394537
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/drafts/assembled/ch07.md",
+      "size": 8523,
+      "mtime": 1793477816179
     },
     {
-      "path": "tutankhamun-usurpation/drafts/sections/ch01_sec01.md",
-      "size": 14331,
-      "mtime": 1791095162969
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/drafts/assembled/ch08.md",
+      "size": 9094,
+      "mtime": 1793477816429
     },
     {
-      "path": "tutankhamun-usurpation/drafts/sections/ch01_sec02.md",
-      "size": 11513,
-      "mtime": 1791095139193
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/drafts/assembled/ch09.md",
+      "size": 10121,
+      "mtime": 1793477816724
     },
     {
-      "path": "tutankhamun-usurpation/drafts/sections/ch01_sec03.md",
-      "size": 14131,
-      "mtime": 1791095149957
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/drafts/assembled/ch10.md",
+      "size": 8836,
+      "mtime": 1793477817028
     },
     {
-      "path": "tutankhamun-usurpation/drafts/sections/ch02_sec01.md",
-      "size": 12610,
-      "mtime": 1791095217741
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/drafts/sections/ch01_sec01.md",
+      "size": 25702,
+      "mtime": 1793477786376
     },
     {
-      "path": "tutankhamun-usurpation/drafts/sections/ch02_sec02.md",
-      "size": 11617,
-      "mtime": 1791095235835
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/drafts/sections/ch02_sec01.md",
+      "size": 15194,
+      "mtime": 1793477730455
     },
     {
-      "path": "tutankhamun-usurpation/drafts/sections/ch02_sec03.md",
-      "size": 11018,
-      "mtime": 1791095194994
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/drafts/sections/ch03_sec01.md",
+      "size": 12303,
+      "mtime": 1793477730455
     },
     {
-      "path": "tutankhamun-usurpation/drafts/sections/ch03_sec01.md",
-      "size": 10198,
-      "mtime": 1791095245613
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/drafts/sections/ch04_sec01.md",
+      "size": 10802,
+      "mtime": 1793477730455
     },
     {
-      "path": "tutankhamun-usurpation/drafts/sections/ch03_sec02.md",
-      "size": 9690,
-      "mtime": 1791095264960
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/drafts/sections/ch05_sec01.md",
+      "size": 17520,
+      "mtime": 1793477730457
     },
     {
-      "path": "tutankhamun-usurpation/drafts/sections/ch03_sec03.md",
-      "size": 10459,
-      "mtime": 1791095277520
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/drafts/sections/ch06_sec01.md",
+      "size": 16202,
+      "mtime": 1793477730457
     },
     {
-      "path": "tutankhamun-usurpation/drafts/sections/ch04_sec01.md",
-      "size": 9682,
-      "mtime": 1791095295401
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/drafts/sections/ch07_sec01.md",
+      "size": 8571,
+      "mtime": 1793477730457
     },
     {
-      "path": "tutankhamun-usurpation/drafts/sections/ch04_sec02.md",
-      "size": 10138,
-      "mtime": 1791095307181
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/drafts/sections/ch08_sec01.md",
+      "size": 9142,
+      "mtime": 1793477730458
     },
     {
-      "path": "tutankhamun-usurpation/drafts/sections/ch04_sec03.md",
-      "size": 9976,
-      "mtime": 1791095316232
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/drafts/sections/ch09_sec01.md",
+      "size": 10169,
+      "mtime": 1793477730458
     },
     {
-      "path": "tutankhamun-usurpation/drafts/sections/ch05_sec01.md",
-      "size": 9287,
-      "mtime": 1791095328594
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/drafts/sections/ch10_sec01.md",
+      "size": 8884,
+      "mtime": 1793477730459
     },
     {
-      "path": "tutankhamun-usurpation/drafts/sections/ch05_sec02.md",
-      "size": 11466,
-      "mtime": 1791095340934
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/final/00-สารบัญ.md",
+      "size": 16596,
+      "mtime": 1793477840943
     },
     {
-      "path": "tutankhamun-usurpation/drafts/sections/ch05_sec03.md",
-      "size": 12151,
-      "mtime": 1791095350413
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/final/01-บทที่หนึ่ง_ปฐมบทแห่งเทศกาลรถแห่โทโคนาเมะ.md",
+      "size": 25654,
+      "mtime": 1793477814728
     },
     {
-      "path": "tutankhamun-usurpation/drafts/sections/ch06_sec01.md",
-      "size": 8847,
-      "mtime": 1791095365567
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/final/02-บทที่สอง_นิรุกติศาสตร์และคลังศัพท์เชิงวิชาการ.md",
+      "size": 15146,
+      "mtime": 1793477814973
     },
     {
-      "path": "tutankhamun-usurpation/drafts/sections/ch06_sec02.md",
-      "size": 9875,
-      "mtime": 1791095376834
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/final/03-บทที่สาม_ภูมิทัศนวัฒนธรรมและนิเวศวิทยาเชิงพื้นที่.md",
+      "size": 12255,
+      "mtime": 1793477815223
     },
     {
-      "path": "tutankhamun-usurpation/final/00-สารบัญ.md",
-      "size": 10853,
-      "mtime": 1791095494441
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/final/04-บทที่สี่_ภพภูมิศักดิ์สิทธิ์และทวยเทพ.md",
+      "size": 10754,
+      "mtime": 1793477815462
     },
     {
-      "path": "tutankhamun-usurpation/final/01-บทที่หนึ่ง.md",
-      "size": 46570,
-      "mtime": 1791095590819
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/final/05-บทที่ห้า_สถาปัตยกรรมและกายวิภาคของรถแห่.md",
+      "size": 17472,
+      "mtime": 1793477815701
     },
     {
-      "path": "tutankhamun-usurpation/final/02-บทที่สอง.md",
-      "size": 40331,
-      "mtime": 1791095590827
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/final/06-บทที่หก_วิจิตรศิลป์และการประดับตกแต่ง.md",
+      "size": 16154,
+      "mtime": 1793477815944
     },
     {
-      "path": "tutankhamun-usurpation/final/03-บทที่สาม.md",
-      "size": 35705,
-      "mtime": 1791095590836
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/final/07-บทที่เจ็ด_วิศวกรรมการซ่อมสร้างและสถาปัตยกรรมโรงเก็บรถแห่.md",
+      "size": 8523,
+      "mtime": 1793477816179
     },
     {
-      "path": "tutankhamun-usurpation/final/04-บทที่สี่.md",
-      "size": 34027,
-      "mtime": 1791095590844
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/final/08-บทที่แปด_พลวัตแห่งการเคลื่อนขนและนาฏยพิธีกรรม.md",
+      "size": 9094,
+      "mtime": 1793477816429
     },
     {
-      "path": "tutankhamun-usurpation/final/05-บทที่ห้า.md",
-      "size": 33063,
-      "mtime": 1791095590847
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/final/09-บทที่เก้า_วิกฤติการณ์และการต่อรองกับสังคมสมัยใหม่.md",
+      "size": 10121,
+      "mtime": 1793477816724
     },
     {
-      "path": "tutankhamun-usurpation/final/06-บทส่งท้าย.md",
-      "size": 26826,
-      "mtime": 1791095590853
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/final/10-บทที่สิบ_การสืบทอดมรดกวัฒนธรรมและทิศทางในอนาคต.md",
+      "size": 8836,
+      "mtime": 1793477817028
     },
     {
-      "path": "tutankhamun-usurpation/final/07-ภาคผนวกทัศนสารสนเทศและอินโฟกราฟิก.md",
-      "size": 24385,
-      "mtime": 1791095521100
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/final/references.md",
+      "size": 16428,
+      "mtime": 1793477962286
     },
     {
-      "path": "tutankhamun-usurpation/final/references.md",
-      "size": 6125,
-      "mtime": 1791095535553
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/images/img01_tokoname_dashi_panorama.jpg",
+      "size": 1160591,
+      "mtime": 1793476507039
     },
     {
-      "path": "tutankhamun-usurpation/glossary.md",
-      "size": 12496,
-      "mtime": 1791094924203
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/images/img02_dokanzaka_procession.jpg",
+      "size": 1305556,
+      "mtime": 1793476528692
     },
     {
-      "path": "tutankhamun-usurpation/outline-proposal.md",
-      "size": 24004,
-      "mtime": 1791094910780
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/images/img03_donden_maneuver_action.jpg",
+      "size": 1030891,
+      "mtime": 1793476549362
     },
     {
-      "path": "tutankhamun-usurpation/project-plan.md",
-      "size": 9453,
-      "mtime": 1791094886142
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/images/img04_yoimiya_lantern_float.jpg",
+      "size": 1063173,
+      "mtime": 1793476569357
     },
     {
-      "path": "tutankhamun-usurpation/research-notes/dossier-template.md",
-      "size": 3978,
-      "mtime": 1789813375374
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/images/img05_horitsune_wood_carving_danbako.jpg",
+      "size": 1000134,
+      "mtime": 1793476591742
     },
     {
-      "path": "tutankhamun-usurpation/research-notes/extracted-texts/carter_excavation_notes.md",
-      "size": 1351,
-      "mtime": 1791094997104
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/images/img06_karakuri_ningyo_hanare.jpg",
+      "size": 1016200,
+      "mtime": 1793476616012
     },
     {
-      "path": "tutankhamun-usurpation/research-notes/extracted-texts/eaton_krauss_1993_sarcophagus.md",
-      "size": 1323,
-      "mtime": 1791094966779
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/images/img07_karakuri_ranryo_mask_dance.jpg",
+      "size": 955450,
+      "mtime": 1793476652225
     },
     {
-      "path": "tutankhamun-usurpation/research-notes/extracted-texts/eaton_krauss_2015_unknown_tut.md",
-      "size": 1852,
-      "mtime": 1791094962495
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/images/img08_dashigura_storehouse_architecture.jpg",
+      "size": 908212,
+      "mtime": 1793476680444
     },
     {
-      "path": "tutankhamun-usurpation/research-notes/extracted-texts/gabolde_1998_akhenaton.md",
-      "size": 1339,
-      "mtime": 1791094973231
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/images/img09_gold_embroidery_mizuhikimaku.jpg",
+      "size": 1071746,
+      "mtime": 1793476707339
     },
     {
-      "path": "tutankhamun-usurpation/research-notes/extracted-texts/gabolde_2015_toutankhamon.md",
-      "size": 1126,
-      "mtime": 1791094978425
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/images/img10_ono_port_seaside_procession.jpg",
+      "size": 1111710,
+      "mtime": 1793476734561
     },
     {
-      "path": "tutankhamun-usurpation/research-notes/extracted-texts/harris_1973_nefernefruaten.md",
-      "size": 1241,
-      "mtime": 1791094993364
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/images/img11_hayashikata_musicians_inside_float.jpg",
+      "size": 968732,
+      "mtime": 1793476764884
     },
     {
-      "path": "tutankhamun-usurpation/research-notes/extracted-texts/krauss_1978_amarnazeit.md",
-      "size": 1305,
-      "mtime": 1791094984397
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/images/svg01_tokoname_procession_map.svg",
+      "size": 8045,
+      "mtime": 1793477479047
     },
     {
-      "path": "tutankhamun-usurpation/research-notes/extracted-texts/loeben_1986_mdaik.md",
-      "size": 1342,
-      "mtime": 1791094987647
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/images/svg02_dashi_section_elevation.svg",
+      "size": 8227,
+      "mtime": 1793477479047
     },
     {
-      "path": "tutankhamun-usurpation/research-notes/extracted-texts/reeves_1990_complete_tut.md",
-      "size": 2738,
-      "mtime": 1791094956162
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/images/svg03_donden_mechanics_physics.svg",
+      "size": 5817,
+      "mtime": 1793477479048
     },
     {
-      "path": "tutankhamun-usurpation/research-notes/extracted-texts/reeves_2015_mask.md",
-      "size": 4951,
-      "mtime": 1791094948639
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/images/svg04_karakuri_automata_anatomy.svg",
+      "size": 8066,
+      "mtime": 1793477479049
     },
     {
-      "path": "tutankhamun-usurpation/research-notes/reading-progress.md",
-      "size": 2739,
-      "mtime": 1791095112981
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/images/svg05_decorative_art_blueprint.svg",
+      "size": 7537,
+      "mtime": 1793477479049
     },
     {
-      "path": "tutankhamun-usurpation/research-notes/source-index.md",
-      "size": 3038,
-      "mtime": 1791095008030
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/models/dashi_3d_viewer.html",
+      "size": 38749,
+      "mtime": 1793476743284
     },
     {
-      "path": "tutankhamun-usurpation/research-notes/sources/S-1927-carter-tomb.md",
-      "size": 9628,
-      "mtime": 1791095097955
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/outline-proposal.md",
+      "size": 58827,
+      "mtime": 1793476632825
     },
     {
-      "path": "tutankhamun-usurpation/research-notes/sources/S-1973-harris-nefernefruaten.md",
-      "size": 9141,
-      "mtime": 1791095090988
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/project-plan.md",
+      "size": 19572,
+      "mtime": 1793476603677
     },
     {
-      "path": "tutankhamun-usurpation/research-notes/sources/S-1978-krauss-amarna.md",
-      "size": 10244,
-      "mtime": 1791095076947
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/research-notes/extracted-texts/1978-aichi-pref-owari-dashi.md",
+      "size": 7337,
+      "mtime": 1793477304044
     },
     {
-      "path": "tutankhamun-usurpation/research-notes/sources/S-1986-loeben-mdaik.md",
-      "size": 9786,
-      "mtime": 1791095084387
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/research-notes/extracted-texts/1983-gifu-otani-houraisha.md",
+      "size": 6799,
+      "mtime": 1793477145882
     },
     {
-      "path": "tutankhamun-usurpation/research-notes/sources/S-1990-reeves-complete.md",
-      "size": 12575,
-      "mtime": 1791095036002
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/research-notes/extracted-texts/1984-tomiyama-dashi-kozo.md",
+      "size": 7233,
+      "mtime": 1793477147015
     },
     {
-      "path": "tutankhamun-usurpation/research-notes/sources/S-1993-eatonkrauss-sarcophagus.md",
-      "size": 9058,
-      "mtime": 1791095052654
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/research-notes/extracted-texts/1987-tokoname-city-minsoku.md",
+      "size": 10178,
+      "mtime": 1793477148642
     },
     {
-      "path": "tutankhamun-usurpation/research-notes/sources/S-1998-gabolde-akhenaton.md",
-      "size": 9718,
-      "mtime": 1791095061214
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/research-notes/extracted-texts/1999-aoi-tomiyama-danbako.md",
+      "size": 6767,
+      "mtime": 1793477149834
     },
     {
-      "path": "tutankhamun-usurpation/research-notes/sources/S-2015-eatonkrauss-unknown.md",
-      "size": 12192,
-      "mtime": 1791095044219
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/research-notes/extracted-texts/2020-aichi-dashi-gandai-kadai.md",
+      "size": 7216,
+      "mtime": 1793477151148
     },
     {
-      "path": "tutankhamun-usurpation/research-notes/sources/S-2015-gabolde-toutankhamon.md",
-      "size": 8834,
-      "mtime": 1791095069671
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/research-notes/source-index.md",
+      "size": 3394,
+      "mtime": 1793477169153
     },
     {
-      "path": "tutankhamun-usurpation/research-notes/sources/S-2015-reeves-mask.md",
-      "size": 15610,
-      "mtime": 1791095019961
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/research-notes/sources/S-1978-aichi-pref-owari-dashi.md",
+      "size": 6021,
+      "mtime": 1793477309739
     },
     {
-      "path": "tutankhamun-usurpation/visual-assets/infographics/infographics_suite.md",
-      "size": 17017,
-      "mtime": 1791095397870
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/research-notes/sources/S-1983-gifu-otani-houraisha.md",
+      "size": 5912,
+      "mtime": 1793477309738
     },
     {
-      "path": "tutankhamun-usurpation/visual-assets/photos/archaeological_photos_catalogue.md",
-      "size": 8061,
-      "mtime": 1791095406636
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/research-notes/sources/S-1984-tomiyama-dashi-kozo.md",
+      "size": 5948,
+      "mtime": 1793477309738
+    },
+    {
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/research-notes/sources/S-1987-tokoname-city-minsoku.md",
+      "size": 6500,
+      "mtime": 1793477309737
+    },
+    {
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/research-notes/sources/S-1999-aoi-tomiyama-danbako.md",
+      "size": 5874,
+      "mtime": 1793477309738
+    },
+    {
+      "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/research-notes/sources/S-2020-aichi-dashi-gandai-kadai.md",
+      "size": 6096,
+      "mtime": 1793477309739
     }
   ]
 }

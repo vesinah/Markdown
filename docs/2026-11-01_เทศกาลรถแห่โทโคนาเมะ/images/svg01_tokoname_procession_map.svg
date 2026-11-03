@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="100%" height="100%">
+  <defs>
+    <linearGradient id="seaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="landGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="700" fill="#0b0f17"/>
+  <!-- Sea: Ise Bay -->
+  <path d="M 0,0 L 320,0 Q 280,350 350,700 L 0,700 Z" fill="url(#seaGrad)" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="120" y="320" fill="#38bdf8" font-size="22" font-weight="bold" font-family="sans-serif" letter-spacing="3">อ่าวอิเสะ (伊勢湾)</text>
+  <text x="100" y="350" fill="#94a3b8" font-size="13" font-family="sans-serif">เส้นทางเรือสินค้าโบราณไคเซ็ง (廻船航路)</text>
+  <!-- Land: Tokoname Peninsula Coast -->
+  <path d="M 320,0 Q 280,350 350,700 L 1000,700 L 1000,0 Z" fill="url(#landGrad)"/>
+  
+  <!-- Title Header -->
+  <rect x="360" y="25" width="610" height="65" rx="8" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+  <text x="380" y="52" fill="#f8fafc" font-size="18" font-weight="bold" font-family="sans-serif">แผนที่ภูมิทัศน์วัฒนธรรมและเส้นทางขบวนแห่เมืองโทโคนาเมะ (常滑巡行絵図)</text>
+  <text x="380" y="74" fill="#38bdf8" font-size="12" font-family="sans-serif">ความสัมพันธ์เชิงพื้นที่: ชุมชนเตาเผา เนินท่อดินเผา ชายฝั่งทะเล และ 6 โรงเก็บรถแห่ศูนย์กลาง</text>
+
+  <!-- Topographic Contour Lines -->
+  <path d="M 450,120 Q 550,150 700,100 T 950,140" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="2,2"/>
+  <path d="M 420,260 Q 580,290 730,220 T 960,250" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="2,2"/>
+  <path d="M 460,420 Q 600,450 780,380 T 980,410" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="2,2"/>
+  <path d="M 480,580 Q 630,610 820,540 T 990,570" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="2,2"/>
+  
+  <!-- Sacred Shrine: Tokoname Jinja on Sannozan -->
+  <circle cx="580" cy="220" r="28" fill="#dc2626" opacity="0.2"/>
+  <circle cx="580" cy="220" r="14" fill="#dc2626"/>
+  <text x="605" y="215" fill="#fca5a5" font-size="15" font-weight="bold" font-family="sans-serif">ศาลเจ้าโทโคนาเมะ (常滑神社)</text>
+  <text x="605" y="235" fill="#cbd5e1" font-size="11" font-family="sans-serif">เขาซันโนซัง (山王山) - ศูนย์กลางการรวมพลบวงสรวง</text>
+
+  <!-- Dokanzaka Ceramic Slope -->
+  <path d="M 500,280 L 620,380" stroke="#f59e0b" stroke-width="6" stroke-linecap="round"/>
+  <text x="440" y="340" fill="#fbbf24" font-size="13" font-weight="bold" font-family="sans-serif">เนินท่อดินเผา (土管坂)</text>
+  <text x="430" y="358" fill="#94a3b8" font-size="10" font-family="sans-serif">เส้นทางลาดชันเตาเผาโบราณ</text>
+
+  <!-- 6 Dashi Storehouses (山車蔵) -->
+  <!-- 1. Kitajo -->
+  <rect x="420" y="140" width="18" height="18" fill="#38bdf8" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="445" y="154" fill="#e2e8f0" font-size="12" font-family="sans-serif">北条 (Kitajō): 神明車</text>
+  <!-- 2. Segi -->
+  <rect x="680" y="150" width="18" height="18" fill="#38bdf8" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="705" y="164" fill="#e2e8f0" font-size="12" font-family="sans-serif">瀬木 (Segi): 世楽車</text>
+  <!-- 3. Okujo -->
+  <rect x="760" y="270" width="18" height="18" fill="#38bdf8" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="785" y="284" fill="#e2e8f0" font-size="12" font-family="sans-serif">奥条 (Okujō): 常石車</text>
+  <!-- 4. Yamakata -->
+  <rect x="440" y="440" width="18" height="18" fill="#38bdf8" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="465" y="454" fill="#e2e8f0" font-size="12" font-family="sans-serif">山方 (Yamakata): 常山車</text>
+  <!-- 5. Ichiba -->
+  <rect x="580" y="480" width="18" height="18" fill="#38bdf8" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="605" y="494" fill="#e2e8f0" font-size="12" font-family="sans-serif">市場 (Ichiba): 常磐車</text>
+  <!-- 6. Hoji -->
+  <rect x="710" y="560" width="18" height="18" fill="#38bdf8" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="735" y="574" fill="#e2e8f0" font-size="12" font-family="sans-serif">保示 (Hōji): 保楽車</text>
+
+  <!-- Procession Main Route (Red arterial line) -->
+  <path d="M 430,160 L 510,240 L 580,220 L 630,350 L 590,480 L 520,530 L 410,500 L 360,420 L 400,320 Z" 
+        fill="none" stroke="#ef4444" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="8,4"/>
+  
+  <!-- Donden Pivot Turn Hotspots -->
+  <polygon points="510,230 520,245 500,245" fill="#f59e0b"/>
+  <text x="525" y="245" fill="#fbbf24" font-size="11" font-weight="bold" font-family="sans-serif">จุดดอนเต็น 180°</text>
+
+  <polygon points="630,340 640,355 620,355" fill="#f59e0b"/>
+  <text x="645" y="355" fill="#fbbf24" font-size="11" font-weight="bold" font-family="sans-serif">จุดดอนเต็น 360°</text>
+
+  <!-- Ono Port Inset -->
+  <rect x="40" y="40" width="230" height="140" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="55" y="65" fill="#f1f5f9" font-size="13" font-weight="bold" font-family="sans-serif">เขตเหนือ: ท่าเรือโอโนะ (大野湊)</text>
+  <text x="55" y="85" fill="#94a3b8" font-size="10.5" font-family="sans-serif">• ศาลเจ้าคาโมะ (鴨神社) &amp; มัตสึบาระ</text>
+  <text x="55" y="105" fill="#94a3b8" font-size="10.5" font-family="sans-serif">• รถแห่คาราโกชะ (唐子車 ค.ศ. 1741)</text>
+  <text x="55" y="125" fill="#94a3b8" font-size="10.5" font-family="sans-serif">• รถแห่ไบเอชะ (梅榮車 สกุลช่างนาโกยา)</text>
+  <text x="55" y="145" fill="#94a3b8" font-size="10.5" font-family="sans-serif">• เรือมากิวาระบุเนะ กอนมารุ (権丸)</text>
+  <text x="55" y="165" fill="#38bdf8" font-size="10" font-family="sans-serif">จุดเชื่อมต่อพาณิชย์นาวีอ่าวอิเสะ</text>
+
+  <!-- Legend Box -->
+  <rect x="40" y="530" width="260" height="135" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="55" y="555" fill="#e2e8f0" font-size="12" font-weight="bold" font-family="sans-serif">สัญลักษณ์แผนที่ (凡例):</text>
+  <circle cx="65" cy="575" r="6" fill="#dc2626"/>
+  <text x="82" y="579" fill="#cbd5e1" font-size="11" font-family="sans-serif">ศาลเจ้าประธาน (常滑神社)</text>
+  <rect x="58" y="593" width="14" height="14" fill="#38bdf8"/>
+  <text x="82" y="604" fill="#cbd5e1" font-size="11" font-family="sans-serif">โรงเก็บรถแห่ (山車蔵 6 แห่ง)</text>
+  <line x1="56" y1="623" x2="76" y2="623" stroke="#ef4444" stroke-width="3" stroke-dasharray="4,2"/>
+  <text x="82" y="626" fill="#cbd5e1" font-size="11" font-family="sans-serif">เส้นทางขบวนแห่หลัก (巡行路)</text>
+  <polygon points="66,638 73,650 59,650" fill="#f59e0b"/>
+  <text x="82" y="648" fill="#cbd5e1" font-size="11" font-family="sans-serif">จุดหมุนเลี้ยวฉับพลัน (どんでん)</text>
+</svg>
