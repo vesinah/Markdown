@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="100%" height="auto" font-family="'Sarabun', 'Noto Sans Thai', 'Leelawadee UI', sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="goldLeaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="50%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.35"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="720" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Header -->
+  <text x="600" y="45" text-anchor="middle" fill="#f8fafc" font-size="24" font-weight="bold">
+    กายวิภาค 6 ชั้นแนวดิ่งของอักษรขอม (Khom 6-Tier Vertical Stacking Geometry)
+  </text>
+  <text x="600" y="74" text-anchor="middle" fill="#94a3b8" font-size="15">
+    เปรียบเทียบโครงสร้างการซ้อนชั้นใน 1 คอลัมน์แนวดิ่ง (Akshara Column) และความละเอียดภาพ H=48 px เทียบกับ H=64–80 px
+  </text>
+
+  <!-- Left Panel: The 6 Vertical Tiers Diagram -->
+  <g transform="translate(40, 100)" filter="url(#shadow)">
+    <rect width="680" height="580" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+    <text x="340" y="34" text-anchor="middle" fill="#e2e8f0" font-size="18" font-weight="bold">
+      โครงสร้าง 1 คอลัมน์อักขระขอม (มองรวมทั้งเสาเป็น 1 คลัสเตอร์)
+    </text>
+
+    <!-- Vertical Column Highlight Box -->
+    <rect x="40" y="55" width="170" height="495" rx="10" fill="#0f172a" stroke="#f59e0b" stroke-width="2" stroke-dasharray="6,4"/>
+    <text x="125" y="78" text-anchor="middle" fill="#fbbf24" font-size="13" font-weight="bold">1 คอลัมน์ (กว้าง ~16-24 px)</text>
+
+    <!-- Tier 1: Top Marks -->
+    <rect x="55" y="92" width="140" height="62" rx="8" fill="#451a03" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="125" y="120" text-anchor="middle" fill="#fcd34d" font-size="22" font-weight="bold">ํ / ่ ้ / ์ / ๎</text>
+    <text x="125" y="142" text-anchor="middle" fill="#fde68a" font-size="12">ชั้นที่ 1: บนสุด</text>
+
+    <rect x="230" y="92" width="425" height="62" rx="8" fill="#0f172a" stroke="#f59e0b" stroke-width="1"/>
+    <text x="245" y="118" fill="#fbbf24" font-size="15" font-weight="bold">ชั้นที่ 1: นิคหิต / วรรณยุกต์ / ทัณฑฆาต / ยามักการ</text>
+    <text x="245" y="140" fill="#cbd5e1" font-size="13">ลอยอยู่เหนือสระบน เช่น นิคหิตในคำว่า &quot;ตสฺมิํ&quot; หรือวรรณยุกต์ในขอมไทย</text>
+
+    <!-- Tier 2: Upper Vowels -->
+    <rect x="55" y="168" width="140" height="68" rx="8" fill="#083344" stroke="#06b6d4" stroke-width="1.5"/>
+    <text x="125" y="200" text-anchor="middle" fill="#67e8f9" font-size="24" font-weight="bold">ั  ิ  ี  ึ  ื</text>
+    <text x="125" y="224" text-anchor="middle" fill="#a5f3fc" font-size="12">ชั้นที่ 2: สระบน</text>
+
+    <rect x="230" y="168" width="425" height="68" rx="8" fill="#0f172a" stroke="#06b6d4" stroke-width="1"/>
+    <text x="245" y="195" fill="#22d3ee" font-size="15" font-weight="bold">ชั้นที่ 2: สระบน (Upper Vowels)</text>
+    <text x="245" y="218" fill="#cbd5e1" font-size="13">วางสวมทับบนศกของพยัญชนะตัวตั้ง (เช่น สระอิ/อี ใน &quot;นฺตฺรี&quot;, &quot;อิติปิ&quot;)</text>
+
+    <!-- Tier 3: Base Consonant (Main Baseline) -->
+    <line x1="25" y1="330" x2="660" y2="330" stroke="#10b981" stroke-width="2" stroke-dasharray="8,4"/>
+    <text x="655" y="324" text-anchor="end" fill="#34d399" font-size="11" font-weight="bold">เส้นฐานบรรทัดหลัก (Baseline)</text>
+
+    <rect x="55" y="250" width="140" height="80" rx="8" fill="#064e3b" stroke="#10b981" stroke-width="2"/>
+    <text x="125" y="292" text-anchor="middle" fill="#6ee7b7" font-size="26" font-weight="bold">ก ข ต ท น ส</text>
+    <text x="125" y="318" text-anchor="middle" fill="#a7f3d0" font-size="12">ชั้นที่ 3: พยัญชนะตัวตั้ง</text>
+
+    <rect x="230" y="250" width="425" height="72" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+    <text x="245" y="276" fill="#34d399" font-size="15" font-weight="bold">ชั้นที่ 3: พยัญชนะตัวตั้ง (Base Consonant) หรือ สระลอย</text>
+    <text x="245" y="298" fill="#cbd5e1" font-size="13">แกนหลักของบรรทัด (สูง 100% ของตัวอักษรปกติ) ทำหน้าที่เป็นเสายึดชั้นอื่น</text>
+
+    <!-- Tier 4: Coeng Tier 1 -->
+    <rect x="55" y="344" width="140" height="68" rx="8" fill="#2e1065" stroke="#a855f7" stroke-width="1.5"/>
+    <text x="125" y="376" text-anchor="middle" fill="#d8b4fe" font-size="22" font-weight="bold">ฺก  ฺต  ฺท  ฺน  ฺม</text>
+    <text x="125" y="400" text-anchor="middle" fill="#e9d5ff" font-size="12">ชั้นที่ 4: เชิงชั้นที่ 1</text>
+
+    <rect x="230" y="344" width="425" height="68" rx="8" fill="#0f172a" stroke="#a855f7" stroke-width="1"/>
+    <text x="245" y="370" fill="#c084fc" font-size="15" font-weight="bold">ชั้นที่ 4: เชิงพยัญชนะชั้นที่ 1 (Subscript Coeng Tier 1)</text>
+    <text x="245" y="393" fill="#cbd5e1" font-size="13">ตัวสะกดหรือตัวตามที่ลดรูปเป็นเชิงห้อยอยู่ใต้ตัวตั้ง (ใน Unicode แทนด้วย ฺ + ตัวตาม)</text>
+
+    <!-- Tier 5: Coeng Tier 2 -->
+    <rect x="55" y="424" width="140" height="62" rx="8" fill="#4c0519" stroke="#f43f5e" stroke-width="1.5"/>
+    <text x="125" y="454" text-anchor="middle" fill="#fda4af" font-size="22" font-weight="bold">ฺร   ฺย   ฺว   ฺล</text>
+    <text x="125" y="476" text-anchor="middle" fill="#fecdd3" font-size="12">ชั้นที่ 5: เชิงชั้นที่ 2</text>
+
+    <rect x="230" y="424" width="425" height="62" rx="8" fill="#0f172a" stroke="#f43f5e" stroke-width="1"/>
+    <text x="245" y="450" fill="#fb7185" font-size="15" font-weight="bold">ชั้นที่ 5: เชิงพยัญชนะชั้นที่ 2 (Multi-Tier Coeng Tier 2)</text>
+    <text x="245" y="472" fill="#cbd5e1" font-size="13">เชิงควบกล้ำที่ซ้อนลงมาใต้เชิงชั้นแรกอีกที เช่น &quot;นฺตฺร&quot;, &quot;สฺตฺร&quot;, &quot;คฺนฺธ&quot;</text>
+
+    <!-- Tier 6: Lower Vowels -->
+    <rect x="55" y="498" width="140" height="44" rx="8" fill="#172554" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="125" y="525" text-anchor="middle" fill="#93c5fd" font-size="18" font-weight="bold">ุ / ู (ชั้นที่ 6: สระล่าง)</text>
+
+    <rect x="230" y="498" width="425" height="44" rx="8" fill="#0f172a" stroke="#3b82f6" stroke-width="1"/>
+    <text x="245" y="525" fill="#60a5fa" font-size="14" font-weight="bold">ชั้นที่ 6: สระล่าง (ุ, ู) ที่ห้อยต่อลงมาจากชั้นเชิงอักษรอีกทอดหนึ่ง</text>
+  </g>
+
+  <!-- Right Panel: Pixel Resolution Comparison (H=48 vs H=64/80) -->
+  <g transform="translate(745, 100)" filter="url(#shadow)">
+    <rect width="415" height="580" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+    <text x="207" y="34" text-anchor="middle" fill="#e2e8f0" font-size="17" font-weight="bold">
+      ทำไมโมเดลขอมต้องใช้ความสูง H = 64–80 px?
+    </text>
+
+    <!-- Case 1: H=48 px (AksonOCR-Lite Default for Thai) -->
+    <rect x="22" y="55" width="370" height="220" rx="10" fill="#0f172a" stroke="#ef4444" stroke-width="1.5"/>
+    <text x="207" y="82" text-anchor="middle" fill="#f87171" font-size="15" font-weight="bold">
+      ❌ หากใช้ H = 48 px (ค่าเริ่มต้นของภาษาไทย)
+    </text>
+    <text x="207" y="104" text-anchor="middle" fill="#94a3b8" font-size="12">
+      เมื่อมีอักษรขอมซ้อน 5–6 ชั้น ความสูง 48 px จะถูกหารเฉลี่ยเหลือเพียง:
+    </text>
+
+    <rect x="45" y="118" width="324" height="22" rx="4" fill="#450a0a"/>
+    <text x="207" y="134" text-anchor="middle" fill="#fca5a5" font-size="12">ชั้นสระบน + นิคหิต: เหลือพื้นที่เพียง ~8 พิกเซล</text>
+
+    <rect x="45" y="144" width="324" height="34" rx="4" fill="#064e3b"/>
+    <text x="207" y="165" text-anchor="middle" fill="#6ee7b7" font-size="12">ชั้นพยัญชนะตัวตั้ง: ~16 พิกเซล (พออ่านออก)</text>
+
+    <rect x="45" y="182" width="324" height="22" rx="4" fill="#450a0a"/>
+    <text x="207" y="198" text-anchor="middle" fill="#fca5a5" font-size="12">เชิงชั้นที่ 1 + เชิงชั้นที่ 2 + สระล่าง: เบียดกันใน 14 px!</text>
+
+    <text x="207" y="232" text-anchor="middle" fill="#fda4af" font-size="13" font-weight="bold">
+      ผลเสีย: เส้นขีดของเชิงชั้นที่ 2 เบลอติดกันเป็นก้อนดำ!
+    </text>
+    <text x="207" y="254" text-anchor="middle" fill="#cbd5e1" font-size="12">
+      แยกความต่างระหว่าง เชิง ต (ฺต) กับ เชิง ถ (ฺถ) หรือ สระอู (ู) แทบไม่ได้
+    </text>
+
+    <!-- Case 2: H=64 or 80 px (Our Khom Architecture) -->
+    <rect x="22" y="295" width="370" height="260" rx="10" fill="#0f172a" stroke="#10b981" stroke-width="2"/>
+    <text x="207" y="322" text-anchor="middle" fill="#34d399" font-size="15" font-weight="bold">
+      ✅ เมื่อขยายเป็น H = 64 px (หรือ 80 px สำหรับขอม)
+    </text>
+    <text x="207" y="344" text-anchor="middle" fill="#94a3b8" font-size="12">
+      เพิ่มจำนวนพิกเซลแนวตั้งให้ทุกชั้นเห็นร่องเส้นจารชัดเจน:
+    </text>
+
+    <rect x="45" y="358" width="324" height="28" rx="4" fill="#083344"/>
+    <text x="207" y="376" text-anchor="middle" fill="#67e8f9" font-size="12">ชั้นบน (สระบน + นิคหิต): ~14–16 พิกเซล (เห็นวงกลมนิคหิตชัด)</text>
+
+    <rect x="45" y="390" width="324" height="40" rx="4" fill="#064e3b"/>
+    <text x="207" y="414" text-anchor="middle" fill="#6ee7b7" font-size="12">ชั้นตัวตั้ง (Base): ~24 พิกเซล (เห็นศกและหัวอักษรครบ)</text>
+
+    <rect x="45" y="434" width="324" height="32" rx="4" fill="#2e1065"/>
+    <text x="207" y="454" text-anchor="middle" fill="#d8b4fe" font-size="12">ชั้นเชิงที่ 1: ~14–16 พิกเซล (แยกหัวเชิงชัดเจน)</text>
+
+    <rect x="45" y="470" width="324" height="32" rx="4" fill="#4c0519"/>
+    <text x="207" y="490" text-anchor="middle" fill="#fda4af" font-size="12">ชั้นเชิงที่ 2 + สระล่าง: ~12–16 พิกเซล (ไม่เบลอรวมกัน!)</text>
+
+    <text x="207" y="528" text-anchor="middle" fill="#6ee7b7" font-size="13" font-weight="bold">
+      ผลดี: โมเดลจำแนกคลัสเตอร์ซ้อนเชิง 5,500 ตัวได้แม่นยำ!
+    </text>
+    <text x="207" y="546" text-anchor="middle" fill="#cbd5e1" font-size="12">
+      โดยใช้เวลาประมวลผลบน CPU เพิ่มขึ้นเพียง ~3 มิลลิวินาทีเท่านั้น
+    </text>
+  </g>
+</svg>

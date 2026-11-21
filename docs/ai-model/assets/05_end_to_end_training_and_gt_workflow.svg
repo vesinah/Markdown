@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="100%" height="auto" font-family="'Sarabun', 'Noto Sans Thai', 'Leelawadee UI', sans-serif">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <filter id="sh5" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="720" rx="16" fill="url(#bg5)"/>
+
+  <!-- Header -->
+  <text x="600" y="42" text-anchor="middle" fill="#f8fafc" font-size="22" font-weight="bold">
+    แผนผังปฏิบัติการครบวงจร: จากการเตรียม Ground Truth สู่การเทรนโมเดลและใช้งานจริงในเหมรังษี
+  </text>
+  <text x="600" y="70" text-anchor="middle" fill="#94a3b8" font-size="14.5">
+    คู่มือภาพรวม 5 ระยะ (Step-by-Step Roadmap) สำหรับผู้เริ่มต้นวางแผนสร้าง AI อ่านอักษรขอมตั้งแต่ศูนย์
+  </text>
+
+  <!-- 5 Phases Horizontal/Grid Flow -->
+  <!-- Phase 1 -->
+  <g transform="translate(40, 95)" filter="url(#sh5)">
+    <rect width="350" height="265" rx="12" fill="#1e293b" stroke="#06b6d4" stroke-width="2"/>
+    <rect width="350" height="38" rx="12" fill="#083344"/>
+    <text x="175" y="25" text-anchor="middle" fill="#67e8f9" font-size="15.5" font-weight="bold">
+      ระยะที่ 1: สร้างพจนานุกรมคลัสเตอร์
+    </text>
+    <text x="20" y="64" fill="#fbbf24" font-size="13.5" font-weight="bold">📍 ทำที่ไหน: สคริปต์ Python (01_build_khom_charset.py)</text>
+    <text x="20" y="92" fill="#e2e8f0" font-size="13">1. นำรูปแบบการประสมอักษร ~4,000 รูปแบบของคุณ</text>
+    <text x="20" y="114" fill="#e2e8f0" font-size="13">2. รวมกับพยัญชนะเดี่ยว สระลอย ตัวเลข เครื่องหมาย</text>
+    <text x="20" y="136" fill="#e2e8f0" font-size="13">3. จัดระเบียบลำดับรหัส Unicode มาตรฐานเดียว</text>
+    <rect x="20" y="158" width="310" height="85" rx="8" fill="#0f172a" stroke="#06b6d4"/>
+    <text x="175" y="185" text-anchor="middle" fill="#22d3ee" font-size="14" font-weight="bold">📦 ผลลัพธ์ที่ได้:</text>
+    <text x="175" y="208" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="bold">ไฟล์ khom_rec_charset.json</text>
+    <text x="175" y="228" text-anchor="middle" fill="#94a3b8" font-size="12">(บรรจุคลัสเตอร์สำเร็จรูป ~5,000–6,000 ตัว)</text>
+  </g>
+
+  <!-- Phase 2 -->
+  <g transform="translate(425, 95)" filter="url(#sh5)">
+    <rect width="350" height="265" rx="12" fill="#1e293b" stroke="#a855f7" stroke-width="2"/>
+    <rect width="350" height="38" rx="12" fill="#3b0764"/>
+    <text x="175" y="25" text-anchor="middle" fill="#e9d5ff" font-size="15.5" font-weight="bold">
+      ระยะที่ 2: สร้างภาพสังเคราะห์ปูพื้น
+    </text>
+    <text x="20" y="64" fill="#fbbf24" font-size="13.5" font-weight="bold">📍 ทำที่ไหน: สคริปต์ Python (03_generate_synthetic.py)</text>
+    <text x="20" y="92" fill="#e2e8f0" font-size="13">1. ใช้ฟอนต์ขอม + ชิ้นส่วนอักษรตัดจากใบลานจริง</text>
+    <text x="20" y="114" fill="#e2e8f0" font-size="13">2. ประกอบร่างให้ครบทุกคลัสเตอร์ใน JSON 100%</text>
+    <text x="20" y="136" fill="#e2e8f0" font-size="13">3. วางบนพื้นผิวใบลาน/สมุดไทย + จำลองคราบและรอยจาร</text>
+    <rect x="20" y="158" width="310" height="85" rx="8" fill="#0f172a" stroke="#a855f7"/>
+    <text x="175" y="185" text-anchor="middle" fill="#c084fc" font-size="14" font-weight="bold">📦 ผลลัพธ์ที่ได้:</text>
+    <text x="175" y="208" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="bold">ภาพบรรทัดสังเคราะห์ 300,000–500,000 ภาพ</text>
+    <text x="175" y="228" text-anchor="middle" fill="#94a3b8" font-size="12">(การันตีว่าไม่มีคำซ้อนเชิงตัวใดที่โมเดลไม่เคยเห็น!)</text>
+  </g>
+
+  <!-- Phase 3 -->
+  <g transform="translate(810, 95)" filter="url(#sh5)">
+    <rect width="350" height="265" rx="12" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+    <rect width="350" height="38" rx="12" fill="#78350f"/>
+    <text x="175" y="25" text-anchor="middle" fill="#fef3c7" font-size="15.5" font-weight="bold">
+      ระยะที่ 3: เตรียม Ground Truth ใบลานจริง
+    </text>
+    <text x="20" y="64" fill="#fbbf24" font-size="13.5" font-weight="bold">📍 ทำที่ไหน: โปรแกรมเหมรังษี (CloudAuto + Parivat)</text>
+    <text x="20" y="92" fill="#e2e8f0" font-size="13">1. ตัดภาพบรรทัดใบลาน (เผื่อขอบบน +25%, ขอบล่าง +40%)</text>
+    <text x="20" y="114" fill="#e2e8f0" font-size="13">2. พิมพ์คำอ่านปริวรรตให้ตรงตามรูปอักษรที่เห็นในภาพ</text>
+    <text x="20" y="136" fill="#e2e8f0" font-size="13">3. เริ่มต้นเพียง 2,000–3,000 บรรทัดจริง (~500 หน้าใบลาน)</text>
+    <rect x="20" y="158" width="310" height="85" rx="8" fill="#0f172a" stroke="#f59e0b"/>
+    <text x="175" y="185" text-anchor="middle" fill="#fbbf24" font-size="14" font-weight="bold">📦 ผลลัพธ์ที่ได้:</text>
+    <text x="175" y="208" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="bold">โฟลเดอร์ images/ + ไฟล์ train_lines.tsv</text>
+    <text x="175" y="228" text-anchor="middle" fill="#94a3b8" font-size="12">(ข้อสอบจริงจากผู้เชี่ยวชาญสำหรับขัดเกลาโมเดล)</text>
+  </g>
+
+  <!-- Phase 4 -->
+  <g transform="translate(40, 395)" filter="url(#sh5)">
+    <rect width="540" height="285" rx="12" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
+    <rect width="540" height="38" rx="12" fill="#065f46"/>
+    <text x="270" y="25" text-anchor="middle" fill="#d1fae5" font-size="16" font-weight="bold">
+      ระยะที่ 4: การฝึกสอนโมเดล 2 ขั้นตอน (2-Stage Training บน GPU)
+    </text>
+    <text x="25" y="66" fill="#fbbf24" font-size="13.5" font-weight="bold">📍 ทำที่ไหน: คอมพิวเตอร์ที่มีการ์ดจอ NVIDIA (RTX 3060/4070 ขึ้นไป) หรือ Google Colab</text>
+    
+    <rect x="25" y="82" width="490" height="68" rx="8" fill="#0f172a" stroke="#38bdf8"/>
+    <text x="40" y="106" fill="#38bdf8" font-size="14" font-weight="bold">Stage 1 (Pre-train ด้วยภาพสังเคราะห์ 500,000 บรรทัด):</text>
+    <text x="40" y="130" fill="#cbd5e1" font-size="13">สอนโครงข่าย SVTR_LCNet (H=64) ให้จำรูปทรงคลัสเตอร์ทั้ง 5,500 ตัวได้ครบทุกช่อง</text>
+
+    <rect x="25" y="160" width="490" height="68" rx="8" fill="#0f172a" stroke="#10b981"/>
+    <text x="40" y="184" fill="#34d399" font-size="14" font-weight="bold">Stage 2 (Fine-tune ด้วยใบลานจริง 80% + ภาพคำหายาก 20%):</text>
+    <text x="40" y="208" fill="#cbd5e1" font-size="13">ปรับสายตาโมเดลให้คุ้นเคยกับรอยจารจริง เสี้ยนใบลาน และลายมือคนจาร โดยไม่ลืมคำหายาก</text>
+
+    <text x="270" y="258" text-anchor="middle" fill="#fde68a" font-size="14.5" font-weight="bold">
+      🎯 ส่งออกผลลัพธ์เป็นไฟล์: khom_rec.onnx (~8–12 MB) พร้อมใช้งานทันที!
+    </text>
+  </g>
+
+  <!-- Phase 5 -->
+  <g transform="translate(620, 395)" filter="url(#sh5)">
+    <rect width="540" height="285" rx="12" fill="#1e293b" stroke="#3b82f6" stroke-width="2"/>
+    <rect width="540" height="38" rx="12" fill="#1e3a8a"/>
+    <text x="270" y="25" text-anchor="middle" fill="#dbeafe" font-size="16" font-weight="bold">
+      ระยะที่ 5: นำเข้าเหมรังษี &amp; วงจร Active Learning (เก่งขึ้นเรื่อยๆ)
+    </text>
+    <text x="25" y="66" fill="#fbbf24" font-size="13.5" font-weight="bold">📍 ทำที่ไหน: โปรแกรมเหมรังษี (รันผ่าน ONNX Runtime บน CPU ไม่ต้องใช้การ์ดจอ)</text>
+
+    <rect x="25" y="82" width="490" height="146" rx="8" fill="#0f172a" stroke="#3b82f6"/>
+    <text x="40" y="110" fill="#60a5fa" font-size="14" font-weight="bold">🔄 วงจรทุ่นแรงนักวิจัย 10 เท่า (Human-in-the-Loop):</text>
+    <text x="40" y="136" fill="#e2e8f0" font-size="13">1. นักวิจัยเปิดหน้าใบลานใหม่ ➔ โมเดลรุ่นที่ 1 ช่วยอ่านร่างแรกขึ้นมาให้ทันที (ถูก ~85–90%)</text>
+    <text x="40" y="160" fill="#e2e8f0" font-size="13">2. นักวิจัยเพียงแค่ตรวจทานและแก้คำที่ผิดเล็กน้อยในหน้าจอปริวรรต (ไม่ต้องพิมพ์ใหม่ทั้งหมด!)</text>
+    <text x="40" y="184" fill="#e2e8f0" font-size="13">3. ระบบบันทึกบรรทัดที่ตรวจแก้แล้วเข้าสู่คลัง Ground Truth สะสมเป็น 10,000–30,000 บรรทัด</text>
+    <text x="40" y="208" fill="#6ee7b7" font-size="13" font-weight="bold">4. นำไปเทรนอัปเกรดเป็นโมเดลรุ่นที่ 2 และ 3 ที่แม่นยำระดับผู้เชี่ยวชาญ (CER &lt; 1–2%)!</text>
+
+    <text x="270" y="258" text-anchor="middle" fill="#93c5fd" font-size="14" font-weight="bold">
+      ⚡ ความเร็วในการอ่านจริงบนคอมพิวเตอร์ทั่วไป: ~10–15 มิลลิวินาทีต่อบรรทัดใบลาน
+    </text>
+  </g>
+</svg>

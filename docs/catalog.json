@@ -1,9 +1,9 @@
 {
   "name": "คลังงานวิจัย (Research Archive)",
   "baseUrl": "docs/",
-  "updatedAt": "2026-11-03T17:38:16.276Z",
-  "totalFiles": 9706,
-  "totalBytes": 1177040381,
+  "updatedAt": "2026-11-21T16:14:18.716Z",
+  "totalFiles": 9755,
+  "totalBytes": 1183106424,
   "files": [
     {
       "path": "00 - รวมแปลบทความวิชาการ/05+Ooi+Corrected+FINAL+version+August+14+2022_Embedded.md",
@@ -48534,6 +48534,251 @@
       "path": "2026-11-01_เทศกาลรถแห่โทโคนาเมะ/research-notes/sources/S-2020-aichi-dashi-gandai-kadai.md",
       "size": 6096,
       "mtime": 1793477309739
+    },
+    {
+      "path": "ai-model/archive/1_solution_evaluation.md",
+      "size": 11852,
+      "mtime": 1780241751184
+    },
+    {
+      "path": "ai-model/archive/2_hemrangsri_ecosystem_assessment.md",
+      "size": 13321,
+      "mtime": 1780257992664
+    },
+    {
+      "path": "ai-model/archive/3_master_plan.md",
+      "size": 11766,
+      "mtime": 1780241186750
+    },
+    {
+      "path": "ai-model/archive/4_phase1_implementation.md",
+      "size": 10845,
+      "mtime": 1780241764376
+    },
+    {
+      "path": "ai-model/archive/5_data_preparation_guideline.md",
+      "size": 34977,
+      "mtime": 1792688390861
+    },
+    {
+      "path": "ai-model/archive/6_long_term_roadmap.md",
+      "size": 11249,
+      "mtime": 1780241771416
+    },
+    {
+      "path": "ai-model/assets/01_khom_6tier_anatomy.svg",
+      "size": 12971,
+      "mtime": 1794970936882
+    },
+    {
+      "path": "ai-model/assets/02_char_ctc_vs_cluster_ctc.svg",
+      "size": 11635,
+      "mtime": 1794970938135
+    },
+    {
+      "path": "ai-model/assets/03_kraken_vs_akson_hybrid.svg",
+      "size": 10310,
+      "mtime": 1794971077959
+    },
+    {
+      "path": "ai-model/assets/04_charset_dictionary_and_rare_coeng.svg",
+      "size": 14707,
+      "mtime": 1794971079797
+    },
+    {
+      "path": "ai-model/assets/05_end_to_end_training_and_gt_workflow.svg",
+      "size": 11284,
+      "mtime": 1794971081177
+    },
+    {
+      "path": "ai-model/images/media__1780237188122.png",
+      "size": 28184,
+      "mtime": 1780237334437
+    },
+    {
+      "path": "ai-model/images/media__1780237675020.jpg",
+      "size": 86746,
+      "mtime": 1780237740840
+    },
+    {
+      "path": "ai-model/images/media__1780237690419.png",
+      "size": 421567,
+      "mtime": 1780237740842
+    },
+    {
+      "path": "ai-model/images/media__1780237699567.jpg",
+      "size": 125569,
+      "mtime": 1780237740845
+    },
+    {
+      "path": "ai-model/images/media__1780237705669.png",
+      "size": 646604,
+      "mtime": 1780237740848
+    },
+    {
+      "path": "ai-model/images/media__1780237712826.jpg",
+      "size": 75315,
+      "mtime": 1780237740850
+    },
+    {
+      "path": "ai-model/images/media__1780237756269.jpg",
+      "size": 237409,
+      "mtime": 1780237811940
+    },
+    {
+      "path": "ai-model/images/media__1780237764370.png",
+      "size": 937143,
+      "mtime": 1780237811941
+    },
+    {
+      "path": "ai-model/images/media__1780237774107.jpg",
+      "size": 318029,
+      "mtime": 1780237811944
+    },
+    {
+      "path": "ai-model/images/media__1780237781084.jpg",
+      "size": 292963,
+      "mtime": 1780237811946
+    },
+    {
+      "path": "ai-model/images/media__1780237791731.jpg",
+      "size": 292569,
+      "mtime": 1780237811948
+    },
+    {
+      "path": "ai-model/images/media__1780237845495.jpg",
+      "size": 82058,
+      "mtime": 1780237908678
+    },
+    {
+      "path": "ai-model/images/media__1780237855770.jpg",
+      "size": 142165,
+      "mtime": 1780237908680
+    },
+    {
+      "path": "ai-model/images/media__1780237872584.jpg",
+      "size": 132493,
+      "mtime": 1780237908689
+    },
+    {
+      "path": "ai-model/images/media__1780237879033.jpg",
+      "size": 106435,
+      "mtime": 1780237908692
+    },
+    {
+      "path": "ai-model/images/media__1780237885108.jpg",
+      "size": 134016,
+      "mtime": 1780237908695
+    },
+    {
+      "path": "ai-model/images/media__1780237928530.jpg",
+      "size": 233421,
+      "mtime": 1780237983822
+    },
+    {
+      "path": "ai-model/images/media__1780237928542.jpg",
+      "size": 256046,
+      "mtime": 1780237983828
+    },
+    {
+      "path": "ai-model/images/media__1780237943791.jpg",
+      "size": 274604,
+      "mtime": 1780237983836
+    },
+    {
+      "path": "ai-model/images/media__1780237952093.jpg",
+      "size": 240153,
+      "mtime": 1780237983846
+    },
+    {
+      "path": "ai-model/images/media__1780237960757.jpg",
+      "size": 144714,
+      "mtime": 1780237983847
+    },
+    {
+      "path": "ai-model/khom_ocr_akson_cluster_blueprint.md",
+      "size": 179496,
+      "mtime": 1794971527492
+    },
+    {
+      "path": "ai-model/kraken-7.0-manual/1_introduction_to_atr.md",
+      "size": 6745,
+      "mtime": 1780241864248
+    },
+    {
+      "path": "ai-model/kraken-7.0-manual/2_getting_started.md",
+      "size": 7325,
+      "mtime": 1780241870183
+    },
+    {
+      "path": "ai-model/kraken-7.0-manual/3_practical_dataset_preparation.md",
+      "size": 24972,
+      "mtime": 1780258322538
+    },
+    {
+      "path": "ai-model/Reports/Report_001_manuscripts_test.md",
+      "size": 28297,
+      "mtime": 1780243325087
+    },
+    {
+      "path": "ai-model/Reports/Report_002_ancient_mnist.md",
+      "size": 23691,
+      "mtime": 1780243498690
+    },
+    {
+      "path": "ai-model/Reports/Report_003_ancient_coins.md",
+      "size": 23467,
+      "mtime": 1780243614013
+    },
+    {
+      "path": "ai-model/Reports/Report_004_ancient_doc.md",
+      "size": 25346,
+      "mtime": 1780243657161
+    },
+    {
+      "path": "ai-model/Reports/Report_005_cot_ancient_past.md",
+      "size": 34070,
+      "mtime": 1780243871394
+    },
+    {
+      "path": "ai-model/Reports/Report_006_ancient3.md",
+      "size": 29353,
+      "mtime": 1780243935561
+    },
+    {
+      "path": "ai-model/Reports/Report_007_ancient_law.md",
+      "size": 31483,
+      "mtime": 1780244006679
+    },
+    {
+      "path": "ai-model/Reports/Report_008_seacrowd.md",
+      "size": 33274,
+      "mtime": 1780244306651
+    },
+    {
+      "path": "ai-model/Reports/Report_009_sleukrith_ocr.md",
+      "size": 44519,
+      "mtime": 1780245060998
+    },
+    {
+      "path": "ai-model/Reports/Report_010_tamily_1.md",
+      "size": 32870,
+      "mtime": 1780244792590
+    },
+    {
+      "path": "ai-model/Reports/Report_011_ancient_transcription_paradigm.md",
+      "size": 26532,
+      "mtime": 1780247522858
+    },
+    {
+      "path": "ai-model/Reports/Report_Template.md",
+      "size": 13512,
+      "mtime": 1780243313736
+    },
+    {
+      "path": "ai-model/research_thai_khmer_ocr_htr_6months_2026.md",
+      "size": 137971,
+      "mtime": 1794991878616
     }
   ]
 }

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 740" width="100%" height="auto" font-family="'Sarabun', 'Noto Sans Thai', 'Leelawadee UI', sans-serif">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <filter id="sh3" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="740" rx="16" fill="url(#bg3)"/>
+
+  <!-- Header -->
+  <text x="600" y="44" text-anchor="middle" fill="#f8fafc" font-size="23" font-weight="bold">
+    การผสานจุดแข็ง: การตัดบรรทัดเส้นโค้งแบบ Kraken (blla) + ตัวอ่านกลุ่มอักขระแบบ AksonOCR-Lite
+  </text>
+  <text x="600" y="72" text-anchor="middle" fill="#94a3b8" font-size="15">
+    เปรียบเทียบทำไมกรอบสี่เหลี่ยม DBNet จึงตัดเชิงอักษรใบลานแหว่ง และทำไมการรวมร่าง Kraken + AksonOCR-Lite จึงสมบูรณ์แบบที่สุด
+  </text>
+
+  <!-- Left Box: DBNet Rectangular / Quad Problem on Curved Palm Leaf -->
+  <g transform="translate(45, 95)" filter="url(#sh3)">
+    <rect width="540" height="310" rx="12" fill="#1e293b" stroke="#ef4444" stroke-width="2"/>
+    <rect width="540" height="38" rx="12" fill="#7f1d1d"/>
+    <text x="270" y="25" text-anchor="middle" fill="#fecaca" font-size="15.5" font-weight="bold">
+      ❌ ปัญหาของกรอบสี่เหลี่ยม 4 มุม (DBNet ใน AksonOCR-Lite) บนใบลาน
+    </text>
+
+    <!-- Curved Palm Leaf Illustration -->
+    <path d="M 30 95 Q 270 55 510 95 L 510 215 Q 270 175 30 215 Z" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <!-- Cord Hole -->
+    <circle cx="195" cy="135" r="18" fill="#1e293b" stroke="#92400e" stroke-width="3"/>
+    <text x="195" y="140" text-anchor="middle" fill="#fbbf24" font-size="10">รูร้อยลาน</text>
+
+    <!-- Curved text lines -->
+    <path d="M 50 120 Q 270 85 490 120" fill="none" stroke="#1c1917" stroke-width="3"/>
+    <path d="M 50 165 Q 270 130 490 165" fill="none" stroke="#1c1917" stroke-width="3"/>
+
+    <!--Rigid Rectangular DBNet Box cutting across curve -->
+    <rect x="45" y="92" width="450" height="34" fill="#ef4444" fill-opacity="0.22" stroke="#ef4444" stroke-width="2" stroke-dasharray="6,3"/>
+    
+    <text x="25" y="245" fill="#fca5a5" font-size="13.5" font-weight="bold">
+      1. กรอบสี่เหลี่ยมตรงๆ ไม่โค้งตามใบลานที่โก่งเป็นรูปคันธนู
+    </text>
+    <text x="25" y="268" fill="#cbd5e1" font-size="13">
+      2. หางเชิงอักษรชั้นที่ 2 ด้านล่างถูกตีกรอบตัดขาด หรือไปกินสระอิของบรรทัดล่าง
+    </text>
+    <text x="25" y="291" fill="#cbd5e1" font-size="13">
+      3. รูร้อยสายสนอง (◯) คั่นกลางบรรทัดทำให้โมเดลสับสนเป็นตัวอักษรประหลาด
+    </text>
+  </g>
+
+  <!-- Right Box: Kraken Polygon / Seam Segmentation Strength -->
+  <g transform="translate(615, 95)" filter="url(#sh3)">
+    <rect width="540" height="310" rx="12" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
+    <rect width="540" height="38" rx="12" fill="#065f46"/>
+    <text x="270" y="25" text-anchor="middle" fill="#d1fae5" font-size="15.5" font-weight="bold">
+      ✅ การสกัดบรรทัดด้วย Baseline + Polygon Seam (แนวทาง Kraken / CloudAuto)
+    </text>
+
+    <!-- Curved Palm Leaf Illustration -->
+    <path d="M 30 95 Q 270 55 510 95 L 510 215 Q 270 175 30 215 Z" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <circle cx="195" cy="135" r="18" fill="#1e293b" stroke="#92400e" stroke-width="3"/>
+
+    <!-- Curved Polygon following baseline and protecting deep coeng -->
+    <path d="M 45 102 Q 270 66 495 102 L 495 142 Q 270 106 45 142 Z" fill="#10b981" fill-opacity="0.28" stroke="#059669" stroke-width="2"/>
+    <!-- Baseline -->
+    <path d="M 45 120 Q 270 84 495 120" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="5,3"/>
+
+    <text x="25" y="245" fill="#6ee7b7" font-size="13.5" font-weight="bold">
+      1. ลากเส้นฐาน (Baseline สีน้ำเงิน) เกาะตามความโค้งจริงของแต่ละบรรทัด
+    </text>
+    <text x="25" y="268" fill="#cbd5e1" font-size="13">
+      2. ขยายกรอบ Polygon ด้านบน +25% และด้านล่าง +40% คุ้มครองเชิงอักษร 2 ชั้นครบ
+    </text>
+    <text x="25" y="291" fill="#cbd5e1" font-size="13">
+      3. คลี่บรรทัดที่โค้งให้กลับมาเป็นแถบตรง (Dewarped Strip) สูง H=64 px พร้อมอ่านทันที!
+    </text>
+  </g>
+
+  <!-- Bottom Box: The Ultimate Hybrid Architecture for Hemrangsri -->
+  <g transform="translate(45, 428)" filter="url(#sh3)">
+    <rect width="1110" height="278" rx="14" fill="#0f172a" stroke="#f59e0b" stroke-width="2"/>
+    <rect width="1110" height="42" rx="14" fill="#78350f"/>
+    <text x="555" y="27" text-anchor="middle" fill="#fef3c7" font-size="17" font-weight="bold">
+      🏆 สถาปัตยกรรมลูกผสมที่ดีที่สุดสำหรับเหมรังษี (Hemrangsri Hybrid Khom-OCR Pipeline)
+    </text>
+
+    <!-- Step 1 -->
+    <rect x="25" y="65" width="240" height="145" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="145" y="92" text-anchor="middle" fill="#38bdf8" font-size="15" font-weight="bold">ขั้นที่ 1: ตัดและดัดบรรทัดใบลาน</text>
+    <text x="145" y="118" text-anchor="middle" fill="#e2e8f0" font-size="13">ใช้ Polygon Seam / Baseline</text>
+    <text x="145" y="140" text-anchor="middle" fill="#94a3b8" font-size="12">(จุดแข็งของ Kraken + CloudAuto)</text>
+    <text x="145" y="165" text-anchor="middle" fill="#fde68a" font-size="12" font-weight="bold">เผื่อขอบบน +25% / ขอบล่าง +40%</text>
+    <text x="145" y="186" text-anchor="middle" fill="#fde68a" font-size="12">ไม่ให้เชิงอักษรชั้นที่ 2 แหว่ง</text>
+
+    <!-- Arrow 1 -->
+    <text x="282" y="142" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">➔</text>
+
+    <!-- Step 2 -->
+    <rect x="300" y="65" width="240" height="145" rx="10" fill="#1e293b" stroke="#a855f7" stroke-width="1.5"/>
+    <text x="420" y="92" text-anchor="middle" fill="#c084fc" font-size="15" font-weight="bold">ขั้นที่ 2: จัดกลุ่มความกว้างภาพ</text>
+    <text x="420" y="118" text-anchor="middle" fill="#e2e8f0" font-size="13">ปรับความสูง H = 64 px คงที่</text>
+    <text x="420" y="140" text-anchor="middle" fill="#94a3b8" font-size="12">(จุดแข็งของ AksonOCR-Lite)</text>
+    <text x="420" y="165" text-anchor="middle" fill="#e9d5ff" font-size="12" font-weight="bold">Width-Bucketed Batching (16px)</text>
+    <text x="420" y="186" text-anchor="middle" fill="#e9d5ff" font-size="12">ป้องกัน Padding กวน Global Attention</text>
+
+    <!-- Arrow 2 -->
+    <text x="557" y="142" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">➔</text>
+
+    <!-- Step 3 -->
+    <rect x="575" y="65" width="250" height="145" rx="10" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
+    <text x="700" y="92" text-anchor="middle" fill="#34d399" font-size="15" font-weight="bold">ขั้นที่ 3: สมองอ่าน SVTR_LCNet</text>
+    <text x="700" y="118" text-anchor="middle" fill="#e2e8f0" font-size="13">โมเดล khom_rec.onnx (~8 MB)</text>
+    <text x="700" y="140" text-anchor="middle" fill="#94a3b8" font-size="12">(เทรนด้วยครูฝึก GTC ของ PP-OCRv6)</text>
+    <text x="700" y="165" text-anchor="middle" fill="#6ee7b7" font-size="12" font-weight="bold">ทายก้อนคลัสเตอร์แนวดิ่งใน 10 ms</text>
+    <text x="700" y="186" text-anchor="middle" fill="#6ee7b7" font-size="12">บน CPU ผ่าน ONNX Runtime</text>
+
+    <!-- Arrow 3 -->
+    <text x="842" y="142" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">➔</text>
+
+    <!-- Step 4 -->
+    <rect x="860" y="65" width="225" height="145" rx="10" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+    <text x="972" y="92" text-anchor="middle" fill="#fbbf24" font-size="15" font-weight="bold">ขั้นที่ 4: ถอดรหัสคลัสเตอร์</text>
+    <text x="972" y="118" text-anchor="middle" fill="#e2e8f0" font-size="13">khom_rec_charset.json</text>
+    <text x="972" y="140" text-anchor="middle" fill="#94a3b8" font-size="12">(ฐานข้อมูล 5,000–6,000 ก้อน)</text>
+    <text x="972" y="165" text-anchor="middle" fill="#fde68a" font-size="12" font-weight="bold">ได้คำอ่านอักษรขอมเรียงลำดับ</text>
+    <text x="972" y="186" text-anchor="middle" fill="#fde68a" font-size="12">Unicode ถูกต้อง 100% ทันที!</text>
+
+    <!-- Summary Footer -->
+    <text x="555" y="246" text-anchor="middle" fill="#fcd34d" font-size="14.5" font-weight="bold">
+      สรุป: ได้ทั้งความแม่นยำในการตัดเส้นโค้งใบลานแบบ Kraken + ความแม่นยำระดับก้อนอักขระและความเร็วสูงแบบ AksonOCR-Lite
+    </text>
+  </g>
+</svg>
