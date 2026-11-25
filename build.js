@@ -171,6 +171,7 @@ ${faviconData ? `<link rel="icon" type="image/png" href="${faviconData}">` : ''}
 <style>
 ${combinedCss}
 </style>
+</head>
 <body>
 <script>
 (function() {

@@ -114,7 +114,7 @@ const server = http.createServer((req, res) => {
         'Content-Length': chunkSize,
         'Content-Type': contentType,
         'Access-Control-Allow-Origin': '*',
-        'Cache-Control': 'no-cache'
+        'Cache-Control': 'no-store'
       });
 
       if (req.method === 'HEAD') return res.end();
@@ -130,7 +130,7 @@ const server = http.createServer((req, res) => {
       'Content-Type': contentType,
       'Accept-Ranges': 'bytes',
       'Access-Control-Allow-Origin': '*',
-      'Cache-Control': 'no-cache'
+      'Cache-Control': 'no-store'
     });
 
     if (req.method === 'HEAD') return res.end();

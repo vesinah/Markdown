@@ -85,6 +85,8 @@ export function getNodeDate(node) {
 
 export function cmpNodes(a, b, sortBy = 'name', sortOrder = 'asc') {
   if (a.kind !== b.kind) return (a.kind === 'directory' || a.kind === 'root') ? -1 : 1;
+  const nameA = String((a && a.name) || '');
+  const nameB = String((b && b.name) || '');
   let res = 0;
   if (sortBy === 'date') {
     const da = getNodeDate(a);
@@ -92,10 +94,10 @@ export function cmpNodes(a, b, sortBy = 'name', sortOrder = 'asc') {
     if (da !== db) {
       res = (da < db) ? -1 : 1;
     } else {
-      res = a.name.localeCompare(b.name, 'th', { numeric: true });
+      res = nameA.localeCompare(nameB, 'th', { numeric: true });
     }
   } else {
-    res = a.name.localeCompare(b.name, 'th', { numeric: true });
+    res = nameA.localeCompare(nameB, 'th', { numeric: true });
   }
   return sortOrder === 'desc' ? -res : res;
 }

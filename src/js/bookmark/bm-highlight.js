@@ -185,7 +185,15 @@ async function saveAnnotation(kind, comment) {
 }
 
 function activeRootName() {
-  try { return State.roots[State.current.rootIdx] ? State.roots[State.current.rootIdx].name : ''; } catch (e) { return ''; }
+  try {
+    const cur = State.current;
+    if (!cur) return '';
+    const rootNode = State.flat && State.flat.find(n => n.kind === 'root' && n.rootIdx === cur.rootIdx);
+    if (rootNode) return rootNode.name;
+    const localRoot = State.roots && State.roots.find(r => r && r.rootIdx === cur.rootIdx);
+    if (localRoot) return localRoot.name;
+    return State.roots[cur.rootIdx] ? State.roots[cur.rootIdx].name : '';
+  } catch (e) { return ''; }
 }
 
 function findSectionId(range) {

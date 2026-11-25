@@ -43,28 +43,32 @@ export const Store = {
         }
       }
       try {
+        let settled = false;
+        const finish = (val) => {
+          if (settled) return;
+          settled = true;
+          res(val);
+        };
+        const fallbackLocal = () => {
+          try {
+            const raw = localStorage.getItem('mdbrowse_' + key);
+            finish(raw ? JSON.parse(raw) : undefined);
+          } catch (e) {
+            finish(undefined);
+          }
+        };
         const tx = Store.db.transaction('kv', 'readonly');
         const rq = tx.objectStore('kv').get(key);
         rq.onsuccess = () => {
           if (rq.result !== undefined) {
-            res(rq.result);
+            finish(rq.result);
           } else {
-            try {
-              const raw = localStorage.getItem('mdbrowse_' + key);
-              res(raw ? JSON.parse(raw) : undefined);
-            } catch (e) {
-              res(undefined);
-            }
+            fallbackLocal();
           }
         };
-        rq.onerror = () => {
-          try {
-            const raw = localStorage.getItem('mdbrowse_' + key);
-            res(raw ? JSON.parse(raw) : undefined);
-          } catch (e) {
-            res(undefined);
-          }
-        };
+        rq.onerror = fallbackLocal;
+        tx.onabort = fallbackLocal;
+        tx.onerror = fallbackLocal;
       } catch (e) {
         try {
           const raw = localStorage.getItem('mdbrowse_' + key);
@@ -97,10 +101,14 @@ export const Store = {
     return new Promise(res => {
       if (!Store.db) return res(false);
       try {
+        let settled = false;
+        const finish = (ok) => { if (!settled) { settled = true; res(ok); } };
         const tx = Store.db.transaction('kv', 'readwrite');
         const rq = tx.objectStore('kv').put(val, key);
-        rq.onsuccess = () => res(true);
-        rq.onerror = () => res(false);
+        rq.onsuccess = () => finish(true);
+        rq.onerror = () => finish(false);
+        tx.onabort = () => finish(false);
+        tx.onerror = () => finish(false);
       } catch (e) {
         res(false);
       }
@@ -116,10 +124,14 @@ export const Store = {
     return new Promise(res => {
       if (!Store.db) return res(false);
       try {
+        let settled = false;
+        const finish = (ok) => { if (!settled) { settled = true; res(ok); } };
         const tx = Store.db.transaction('kv', 'readwrite');
         const rq = tx.objectStore('kv').delete(key);
-        rq.onsuccess = () => res(true);
-        rq.onerror = () => res(false);
+        rq.onsuccess = () => finish(true);
+        rq.onerror = () => finish(false);
+        tx.onabort = () => finish(false);
+        tx.onerror = () => finish(false);
       } catch (e) {
         res(false);
       }

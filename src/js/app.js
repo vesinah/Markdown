@@ -58,7 +58,7 @@ function hideLoading() {
 }
 
 async function saveWorkspace() {
-  const roots = State.roots.filter(r => !r.isRemote).map(r => ({
+  const roots = State.roots.filter(r => !r.isRemote && !r.isMemoryOnly).map(r => ({
     name: r.name,
     handle: r.handle,
     addedAt: r.addedAt || Date.now()
@@ -153,7 +153,7 @@ function updateStat(currentFile) {
   const progressBar = document.getElementById('sb-progress-bar');
 
   if (statTitle) {
-    if (!State.roots.length) {
+    if (!State.roots.length && !State.remoteCatalog) {
       statTitle.textContent = 'ยังไม่ได้เพิ่มโฟลเดอร์';
     } else if (State.filters && State.filters.types && State.filters.types.size === 0) {
       statTitle.textContent = 'ไม่ได้เลือกชนิดไฟล์';
@@ -203,9 +203,12 @@ export async function removeWorkspaceRoot(rootIdx) {
   const rootNode = State.flat.find(n => n.kind === 'root' && n.rootIdx === i);
   if (rootNode && rootNode.isRemote) {
     State.remoteCatalog = null;
-  }
-  if (i < State.roots.length) {
-    State.roots.splice(i, 1);
+  } else {
+    const localIdx = State.roots.findIndex(r => r && r.rootIdx === i);
+    const spliceIdx = localIdx !== -1 ? localIdx : (i < State.roots.length ? i : -1);
+    if (spliceIdx !== -1) {
+      State.roots.splice(spliceIdx, 1);
+    }
   }
 
   await rescanWorkspaces();
@@ -232,12 +235,15 @@ export async function unlockAndReloadWorkspace(rootIdx) {
     return false;
   }
   showLoading('กำลังสแกนไฟล์...');
-  await rescanWorkspaces();
-  expandOnlyFinal();
-  hideLoading();
-  renderTree(D.tree);
-  updateStat();
-  await saveWorkspace();
+  try {
+    await rescanWorkspaces();
+    expandOnlyFinal();
+    renderTree(D.tree);
+    updateStat();
+    await saveWorkspace();
+  } finally {
+    hideLoading();
+  }
 
   const lastPath = await Store.get('lastFile');
   if (lastPath && !State.current) {
@@ -274,13 +280,13 @@ export async function refreshWorkspaces(targetRootIdx = null) {
       }
     }
 
-    if (targetRootIdx !== null && State.roots[targetRootIdx]) {
-      const r = State.roots[targetRootIdx];
-      if (!r.isRemote && r.isLocked) await requestRootPermission(targetRootIdx);
+    if (targetRootIdx !== null) {
+      const r = State.roots.find(x => x && x.rootIdx === targetRootIdx) || State.roots[targetRootIdx];
+      if (r && !r.isRemote && r.isLocked) await requestRootPermission(r.rootIdx !== undefined ? r.rootIdx : targetRootIdx);
     } else {
       for (let i = 0; i < State.roots.length; i++) {
         const r = State.roots[i];
-        if (!r.isRemote && r.isLocked) await requestRootPermission(i);
+        if (r && !r.isRemote && r.isLocked) await requestRootPermission(r.rootIdx !== undefined ? r.rootIdx : i);
       }
     }
 
@@ -325,29 +331,108 @@ export async function refreshWorkspaces(targetRootIdx = null) {
   }
 }
 
-async function addFolder() {
-  if (!State.hasFSA) {
-    alert('เบราว์เซอร์นี้ไม่รองรับ File System Access API — กรุณาใช้ Google Chrome');
-    return;
-  }
-  try {
-    const h = await window.showDirectoryPicker({ mode: 'read' });
-    for (const r of State.roots) {
-      try { if (await r.handle.isSameEntry(h)) return; } catch (e) { console.warn('[app] isSameEntry check failed:', e.message); }
+function buildVirtualDirectoryHandle(fileList) {
+  const files = Array.from(fileList || []);
+  if (!files.length) return null;
+
+  const firstRel = (files[0].webkitRelativePath || files[0].name).replace(/\\/g, '/');
+  const rootName = firstRel.split('/')[0] || 'โฟลเดอร์ที่เลือก';
+
+  const makeDir = (name) => ({
+    kind: 'directory',
+    name,
+    _children: new Map(),
+    async queryPermission() { return 'granted'; },
+    async requestPermission() { return 'granted'; },
+    async *values() {
+      for (const child of this._children.values()) {
+        yield child;
+      }
     }
-    State.roots.push({ handle: h, name: h.name, addedAt: Date.now(), isLocked: false, permission: 'granted' });
+  });
+
+  const rootDir = makeDir(rootName);
+  for (const file of files) {
+    const rel = (file.webkitRelativePath || `${rootName}/${file.name}`).replace(/\\/g, '/');
+    const parts = rel.split('/').filter(Boolean);
+    if (!parts.length) continue;
+    const relParts = parts[0] === rootName ? parts.slice(1) : parts;
+    const fileName = relParts.pop();
+    if (!fileName) continue;
+
+    let cur = rootDir;
+    for (const seg of relParts) {
+      if (!cur._children.has(seg)) {
+        cur._children.set(seg, makeDir(seg));
+      }
+      cur = cur._children.get(seg);
+    }
+    cur._children.set(fileName, {
+      kind: 'file',
+      name: fileName,
+      async getFile() { return file; }
+    });
+  }
+  return { name: rootName, handle: rootDir };
+}
+
+function pickFolderFallback() {
+  return new Promise(resolve => {
+    const input = document.createElement('input');
+    input.type = 'file';
+    input.webkitdirectory = true;
+    input.multiple = true;
+    input.style.display = 'none';
+    document.body.appendChild(input);
+
+    let done = false;
+    const finish = (val) => {
+      if (done) return;
+      done = true;
+      input.remove();
+      resolve(val);
+    };
+
+    input.addEventListener('change', () => {
+      finish(input.files && input.files.length ? buildVirtualDirectoryHandle(input.files) : null);
+    });
+    input.addEventListener('cancel', () => finish(null));
+    input.click();
+  });
+}
+
+async function addFolder() {
+  try {
+    let addedRoot = null;
+    if (State.hasFSA) {
+      const h = await window.showDirectoryPicker({ mode: 'read' });
+      for (const r of State.roots) {
+        try { if (r.handle && typeof r.handle.isSameEntry === 'function' && await r.handle.isSameEntry(h)) return; } catch (e) { console.warn('[app] isSameEntry check failed:', e.message); }
+      }
+      addedRoot = { handle: h, name: h.name, addedAt: Date.now(), isLocked: false, permission: 'granted', isMemoryOnly: false };
+    } else {
+      const picked = await pickFolderFallback();
+      if (!picked) return;
+      addedRoot = { handle: picked.handle, name: picked.name, addedAt: Date.now(), isLocked: false, permission: 'granted', isMemoryOnly: true };
+    }
+
+    State.roots.push(addedRoot);
     showLoading('กำลังสแกนไฟล์...');
-    await rescanWorkspaces();
-    SearchEngine.clearCache();
-    expandOnlyFinal();
-    hideLoading();
-    renderTree(D.tree);
-    updateStat();
+    try {
+      await rescanWorkspaces();
+      SearchEngine.clearCache();
+      expandOnlyFinal();
+      renderTree(D.tree);
+      updateStat();
+    } finally {
+      hideLoading();
+    }
 
     const first = State.flat.find(n => n.kind === 'file' && isDoc(n.name));
     if (first && !State.current) openFile(first, { silent: true });
     await saveWorkspace();
   } catch (err) {
+    hideLoading();
     if (err && err.name !== 'AbortError') console.warn(err);
   }
 }
@@ -949,43 +1034,95 @@ export async function initApp() {
 
   // 3. Rescan workspaces if we have remote catalog OR local roots
   if (State.remoteCatalog || State.roots.length > 0) {
-    showLoading('กำลังจัดเตรียมเอกสาร...');
-    await rescanWorkspaces();
-    updateStat();
-
-    if (rec && rec.expanded && rec.expanded.length) {
-      State.expanded = new Set(rec.expanded.filter(p => State.byPath.has(p)));
-      State.collapsed = new Set((rec.collapsed || []).filter(p => State.byPath.has(p)));
-    } else {
-      State.expanded = getFinalExpandedPaths();
-    }
-    hideLoading();
-    renderTree(D.tree);
-
-    // Reopen last read file on this device
-    const lastPath = await Store.get('lastFile');
-    if (lastPath) {
-      const n = State.byPath.get(lastPath);
-      if (n && n.kind === 'file') {
-        openFile(n, { silent: true });
-        return;
+    const applyExpandedState = (mergeOnly = false) => {
+      if (rec && rec.expanded && rec.expanded.length) {
+        if (!mergeOnly) {
+          State.expanded = new Set(rec.expanded.filter(p => State.byPath.has(p)));
+          State.collapsed = new Set((rec.collapsed || []).filter(p => State.byPath.has(p)));
+        } else {
+          for (const p of rec.expanded) {
+            if (State.byPath.has(p) && !State.collapsed.has(p)) State.expanded.add(p);
+          }
+        }
+      } else {
+        const finalExp = getFinalExpandedPaths();
+        if (!mergeOnly) {
+          State.expanded = finalExp;
+        } else {
+          for (const p of finalExp) {
+            if (!State.collapsed.has(p)) State.expanded.add(p);
+          }
+        }
       }
-    }
+    };
 
-    // Default to 00_MASTER_RESEARCH_DIRECTORY.md or first available document
-    const masterDoc = State.flat.find(n => n.kind === 'file' && n.name.includes('00_MASTER_RESEARCH_DIRECTORY'));
-    if (masterDoc) {
-      openFile(masterDoc, { silent: true });
-      return;
-    }
-    const first = State.flat.find(n => n.kind === 'file' && isDoc(n.name));
-    if (first) {
-      openFile(first, { silent: true });
-      return;
+    const tryOpenInitialDoc = async (allowMasterFallback = true) => {
+      if (State.current) return true;
+      const lastPath = await Store.get('lastFile');
+      if (lastPath) {
+        const n = State.byPath.get(lastPath);
+        if (n && n.kind === 'file') {
+          openFile(n, { silent: true });
+          return true;
+        }
+      }
+      if (!allowMasterFallback) return false;
+
+      const masterDoc = State.flat.find(n => n.kind === 'file' && n.name.includes('00_MASTER_RESEARCH_DIRECTORY'));
+      if (masterDoc) {
+        openFile(masterDoc, { silent: true });
+        return true;
+      }
+      const first = State.flat.find(n => n.kind === 'file' && isDoc(n.name));
+      if (first) {
+        openFile(first, { silent: true });
+        return true;
+      }
+      return false;
+    };
+
+    showLoading('กำลังจัดเตรียมเอกสาร...');
+    try {
+      // If both remote catalog and local roots exist, render remote catalog immediately
+      // so slow/locked/broken local folder handles never block initial UI startup.
+      if (State.remoteCatalog && State.roots.length > 0) {
+        await rescanWorkspaces({ includeLocalWalk: false });
+        updateStat();
+        applyExpandedState(false);
+        hideLoading();
+        renderTree(D.tree);
+        await tryOpenInitialDoc(false);
+
+        const prevCount = State.flat.length;
+        await rescanWorkspaces({ includeLocalWalk: true });
+        if (State.flat.length !== prevCount || State.roots.some(r => !r.isLocked)) {
+          updateStat();
+          applyExpandedState(true);
+          renderTree(D.tree);
+        }
+        const opened = await tryOpenInitialDoc(true);
+        if (opened) return;
+      } else {
+        await rescanWorkspaces({ includeLocalWalk: true });
+        updateStat();
+        applyExpandedState(false);
+        hideLoading();
+        renderTree(D.tree);
+        const opened = await tryOpenInitialDoc(true);
+        if (opened) return;
+      }
+    } catch (err) {
+      console.error('[app] Workspace initialization failed:', err);
+      renderTree(D.tree);
+      updateStat();
+    } finally {
+      hideLoading();
     }
   }
 
-  switchView('empty');
+  if (!State.current) {
+    switchView('empty');
+  }
 }
 
 if (typeof window !== 'undefined' && typeof document !== 'undefined') {

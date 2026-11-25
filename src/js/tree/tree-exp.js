@@ -19,10 +19,10 @@ export function getFilterVisiblePaths(activeTypes) {
     }
   }
 
-  if (State.roots) {
-    for (const r of State.roots) {
-      if (hasMatchingFile || r.isLocked) {
-        visible.add(r.name);
+  if (State.flat) {
+    for (const r of State.flat) {
+      if (r.kind === 'root' && (hasMatchingFile || r.isLocked)) {
+        visible.add(r.path);
       }
     }
   }
@@ -32,7 +32,16 @@ export function getFilterVisiblePaths(activeTypes) {
 
 export function getFinalExpandedPaths() {
   const expanded = new Set();
-  for (const r of State.roots) expanded.add(r.name);
+  if (State.flat) {
+    for (const r of State.flat) {
+      if (r.kind === 'root') expanded.add(r.path);
+    }
+  }
+  if (State.roots) {
+    for (const r of State.roots) {
+      if (r && r.name) expanded.add(r.name);
+    }
+  }
 
   const finalNodes = State.flat.filter(n => (n.kind === 'directory' || n.kind === 'root') && n.name.toLowerCase() === 'final');
   
@@ -57,9 +66,14 @@ export function expandOnlyFinal(saveWsCallback) {
 
 export function collapseAllTruly(saveWsCallback) {
   State.expanded.clear();
+  if (State.flat) {
+    for (const r of State.flat) {
+      if (r.kind === 'root') State.expanded.add(r.path);
+    }
+  }
   if (State.roots) {
     for (const r of State.roots) {
-      State.expanded.add(r.name);
+      if (r && r.name) State.expanded.add(r.name);
     }
   }
   State.collapsed.clear();

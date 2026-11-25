@@ -17,10 +17,14 @@ function Test-PortListening {
 # 1. Start offline server if not already running
 if (-not (Test-PortListening 8080)) {
     $serveScript = Join-Path $ROOT 'scripts\serve.js'
-    if (Test-Path $serveScript) {
-        Start-Process -FilePath 'node' -ArgumentList "`"$serveScript`"" -WorkingDirectory $ROOT -WindowStyle Hidden
+    $nodeExe = (Get-Command 'node' -ErrorAction SilentlyContinue | Select-Object -First 1 -ExpandProperty Source)
+    if (-not $nodeExe -and (Test-Path 'C:\Program Files\nodejs\node.exe')) {
+        $nodeExe = 'C:\Program Files\nodejs\node.exe'
+    }
+    if ($nodeExe -and (Test-Path $serveScript)) {
+        Start-Process -FilePath $nodeExe -ArgumentList "`"$serveScript`"" -WorkingDirectory $ROOT -WindowStyle Hidden
         $retries = 0
-        while (-not (Test-PortListening 8080) -and $retries -lt 20) {
+        while (-not (Test-PortListening 8080) -and $retries -lt 30) {
             Start-Sleep -Milliseconds 100
             $retries++
         }

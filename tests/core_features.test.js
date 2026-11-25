@@ -415,10 +415,98 @@ test('ImageViewer: Correctly updates scale, rotation and reset states', () => {
   assert.strictEqual(ImageViewer.viewMode, 'vector');
 });
 
-console.log('==============================================================================');
-console.log(`Execution Summary: ${passed} passed, ${failed} failed`);
-console.log('==============================================================================');
+// 15. Offline Workspace Resilience & Performance Regression Tests
+test('cmpNodes: Safely handles undefined/null names without throwing', () => {
+  const a = { kind: 'root', name: undefined };
+  const b = { kind: 'root', name: 'docs' };
+  assert.doesNotThrow(() => cmpNodes(a, b, 'name', 'asc'));
+  assert.doesNotThrow(() => cmpNodes(b, a, 'date', 'desc'));
+});
 
-if (failed > 0) {
-  process.exit(1);
-}
+(async () => {
+  const { checkRootPermission, rescanWorkspaces, findLocalRoot } = require('../src/js/core/fs.js');
+  const { State: RealState } = require('../src/js/core/state.js');
+  const { getFinalExpandedPaths, collapseAllTruly, getFilterVisiblePaths } = require('../src/js/tree/tree-exp.js');
+
+  // Test hanging handle timeout in checkRootPermission
+  try {
+    const hangingRoot = { name: 'HangingDrive', handle: { queryPermission: () => new Promise(() => {}) } };
+    const perm = await checkRootPermission(hangingRoot, 40);
+    assert.strictEqual(perm, 'prompt');
+    assert.strictEqual(hangingRoot.isLocked, true);
+    console.log('  [PASS] checkRootPermission: Times out cleanly on hanging handle');
+    passed++;
+  } catch (err) {
+    console.error('  [FAIL] checkRootPermission timeout:', err.message);
+    failed++;
+  }
+
+  // Test walkDirectory skips node_modules, skips eager getFile() in name sort, and maps rootIdx cleanly
+  try {
+    let getFileCalls = 0;
+    const fakeDir = {
+      kind: 'directory',
+      name: 'MyWorkspace',
+      async queryPermission() { return 'granted'; },
+      async *values() {
+        yield {
+          kind: 'directory',
+          name: 'node_modules',
+          async *values() {
+            yield { kind: 'file', name: 'heavy.js', async getFile() { getFileCalls++; return { lastModified: 1, size: 1 }; } };
+          }
+        };
+        yield {
+          kind: 'directory',
+          name: 'final',
+          async *values() {
+            yield { kind: 'file', name: 'report.md', async getFile() { getFileCalls++; return { lastModified: 1000, size: 50 }; } };
+          }
+        };
+      }
+    };
+    RealState.remoteCatalog = { name: 'Research Archive', baseUrl: 'docs/', files: [{ path: 'final/index.md', size: 10, mtime: 100 }] };
+    RealState.roots = [{ name: 'MyWorkspace', handle: fakeDir, isLocked: false }];
+    RealState.sort = { by: 'name', order: 'asc' };
+
+    await rescanWorkspaces({ includeLocalWalk: true });
+    assert.strictEqual(getFileCalls, 0, 'Name sort must not eagerly call getFile()');
+    assert(!RealState.byPath.has('MyWorkspace/node_modules'), 'Must skip node_modules');
+    assert(RealState.byPath.has('MyWorkspace/final/report.md'), 'Must include docs inside final');
+    const localRootNode = RealState.flat.find(n => n.kind === 'root' && !n.isRemote);
+    assert.strictEqual(localRootNode.rootIdx, 1);
+    assert.strictEqual(findLocalRoot(localRootNode.rootIdx).name, 'MyWorkspace');
+    console.log('  [PASS] rescanWorkspaces: Skips node_modules, avoids eager getFile(), maps rootIdx safely');
+    passed++;
+  } catch (err) {
+    console.error('  [FAIL] rescanWorkspaces local walk:', err.message);
+    failed++;
+  }
+
+  // Test tree-exp works with remote catalog when State.roots is empty
+  try {
+    RealState.roots = [];
+    RealState.remoteCatalog = { name: 'Research Archive', baseUrl: 'docs/', files: [{ path: 'sec/final/paper.md', size: 10, mtime: 100 }] };
+    await rescanWorkspaces();
+    const exp = getFinalExpandedPaths();
+    assert(exp.has('Research Archive'), 'Final expansion includes remote root');
+    assert(exp.has('Research Archive/sec/final'), 'Final expansion includes nested final dir');
+    const vis = getFilterVisiblePaths(new Set(['md']));
+    assert(vis.has('Research Archive'), 'Filter visibility includes remote root');
+    collapseAllTruly();
+    assert(RealState.expanded.has('Research Archive'), 'collapseAllTruly preserves remote root');
+    console.log('  [PASS] tree-exp: Handles remote catalog roots cleanly when State.roots is empty');
+    passed++;
+  } catch (err) {
+    console.error('  [FAIL] tree-exp remote root:', err.message);
+    failed++;
+  }
+
+  console.log('==============================================================================');
+  console.log(`Execution Summary: ${passed} passed, ${failed} failed`);
+  console.log('==============================================================================');
+
+  if (failed > 0) {
+    process.exit(1);
+  }
+})();
