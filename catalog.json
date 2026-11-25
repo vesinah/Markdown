@@ -1,9 +1,9 @@
 {
   "name": "คลังงานวิจัย (Research Archive)",
   "baseUrl": "docs/",
-  "updatedAt": "2026-11-21T16:14:18.716Z",
-  "totalFiles": 9755,
-  "totalBytes": 1183106424,
+  "updatedAt": "2026-11-25T07:15:02.587Z",
+  "totalFiles": 9756,
+  "totalBytes": 1183162590,
   "files": [
     {
       "path": "00 - รวมแปลบทความวิชาการ/05+Ooi+Corrected+FINAL+version+August+14+2022_Embedded.md",
@@ -48779,6 +48779,11 @@
       "path": "ai-model/research_thai_khmer_ocr_htr_6months_2026.md",
       "size": 137971,
       "mtime": 1794991878616
+    },
+    {
+      "path": "research_kindaichi_bilibili_list.md",
+      "size": 56166,
+      "mtime": 1795555141938
     }
   ]
 }
