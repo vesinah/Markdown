@@ -1,9 +1,9 @@
 {
   "name": "คลังงานวิจัย (Research Archive)",
   "baseUrl": "docs/",
-  "updatedAt": "2026-11-27T12:33:24.999Z",
-  "totalFiles": 10826,
-  "totalBytes": 1547505933,
+  "updatedAt": "2026-11-27T13:30:30.629Z",
+  "totalFiles": 10870,
+  "totalBytes": 1565970834,
   "files": [
     {
       "path": "00 - รวมแปลบทความวิชาการ/05+Ooi+Corrected+FINAL+version+August+14+2022_Embedded.md",
@@ -51562,8 +51562,8 @@
     },
     {
       "path": "ai-model/00_MASTER_ROADMAP_INDEX.md",
-      "size": 36736,
-      "mtime": 1795625222422
+      "size": 37128,
+      "mtime": 1795784994566
     },
     {
       "path": "ai-model/01_2026_OCR_HTR_STATE_OF_THE_ART_SURVEY.md",
@@ -51592,8 +51592,8 @@
     },
     {
       "path": "ai-model/06_PROFESSIONAL_ARCHIVAL_HTR_AND_METADATA_STANDARD.md",
-      "size": 29742,
-      "mtime": 1795625703685
+      "size": 36105,
+      "mtime": 1795784995979
     },
     {
       "path": "ai-model/07_HEMRANGSRI_TODAY_PRACTITIONER_SOP.md",
@@ -51862,13 +51862,13 @@
     },
     {
       "path": "ai-model/RESEARCHER_ILLUSTRATED_HANDBOOK.html",
-      "size": 216153,
-      "mtime": 1795631959543
+      "size": 219627,
+      "mtime": 1795785047551
     },
     {
       "path": "ai-model/RESEARCHER_ILLUSTRATED_HANDBOOK.md",
-      "size": 98336,
-      "mtime": 1795629377072
+      "size": 100999,
+      "mtime": 1795785003118
     },
     {
       "path": "ai-model/research-library/docs/14_augraphy/article.md",
@@ -52111,14 +52111,184 @@
       "mtime": 1795602601841
     },
     {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/article.md",
+      "size": 61651,
+      "mtime": 1795784840123
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/article.th.md",
+      "size": 142305,
+      "mtime": 1795784841687
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_01.jpg",
+      "size": 72593,
+      "mtime": 1795784510611
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_02.png",
+      "size": 82758,
+      "mtime": 1795784511162
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_03.jpg",
+      "size": 134410,
+      "mtime": 1795784512260
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_04.jpg",
+      "size": 112478,
+      "mtime": 1795784513009
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_05.jpg",
+      "size": 125432,
+      "mtime": 1795784513527
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_06.jpg",
+      "size": 153351,
+      "mtime": 1795784514625
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_07.jpg",
+      "size": 169412,
+      "mtime": 1795784515169
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_08.jpg",
+      "size": 69268,
+      "mtime": 1795784516060
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_09.jpg",
+      "size": 71403,
+      "mtime": 1795784516730
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_10.jpg",
+      "size": 77856,
+      "mtime": 1795784517235
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_11.jpg",
+      "size": 58459,
+      "mtime": 1795784517755
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_12.jpg",
+      "size": 68564,
+      "mtime": 1795784518281
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_13.jpg",
+      "size": 63370,
+      "mtime": 1795784518839
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_14.jpg",
+      "size": 115343,
+      "mtime": 1795784519418
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_15.jpg",
+      "size": 116311,
+      "mtime": 1795784519944
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_16.jpg",
+      "size": 169926,
+      "mtime": 1795784520500
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_17.jpg",
+      "size": 155938,
+      "mtime": 1795784521457
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_18.jpg",
+      "size": 135121,
+      "mtime": 1795784521984
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_19.jpg",
+      "size": 244791,
+      "mtime": 1795784522884
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_20.jpg",
+      "size": 17568,
+      "mtime": 1795784523399
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_21.jpg",
+      "size": 12681,
+      "mtime": 1795784523969
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_22.jpg",
+      "size": 121780,
+      "mtime": 1795784524484
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_23.jpg",
+      "size": 123761,
+      "mtime": 1795784525039
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_24.jpg",
+      "size": 22027,
+      "mtime": 1795784525544
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_25.jpg",
+      "size": 24936,
+      "mtime": 1795784526081
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_26.jpg",
+      "size": 21004,
+      "mtime": 1795784526571
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_27.jpg",
+      "size": 13236,
+      "mtime": 1795784527045
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_28.jpg",
+      "size": 489621,
+      "mtime": 1795784527929
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_29.jpg",
+      "size": 86123,
+      "mtime": 1795784528440
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_30.jpg",
+      "size": 44781,
+      "mtime": 1795784528962
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_31.jpg",
+      "size": 29779,
+      "mtime": 1795784529458
+    },
+    {
+      "path": "ai-model/research-library/docs/22_kblab_parchment_to_pixel/images/doc_32.svg",
+      "size": 3448,
+      "mtime": 1795784530006
+    },
+    {
       "path": "ai-model/research-library/INDEX.md",
-      "size": 9586,
-      "mtime": 1795613796733
+      "size": 10488,
+      "mtime": 1795785063809
     },
     {
       "path": "ai-model/research-library/_manifest.json",
-      "size": 4391,
-      "mtime": 1795613795600
+      "size": 4837,
+      "mtime": 1795784986723
     },
     {
       "path": "ai-model/research-library/papers/01_unilipi_2608.28195/article.md",
@@ -54129,6 +54299,56 @@
       "path": "ai-model/research-library/papers/13_unlimited_ocr2_2610.39308/images/pdf_p08_img13.jpeg",
       "size": 1549,
       "mtime": 1795602565677
+    },
+    {
+      "path": "ai-model/research-library/papers/21_collaborative_htr_johd2025/article.md",
+      "size": 59761,
+      "mtime": 1795783739850
+    },
+    {
+      "path": "ai-model/research-library/papers/21_collaborative_htr_johd2025/article.th.md",
+      "size": 143582,
+      "mtime": 1795783864728
+    },
+    {
+      "path": "ai-model/research-library/papers/21_collaborative_htr_johd2025/images/pdf_fig_01.png",
+      "size": 989321,
+      "mtime": 1795783719185
+    },
+    {
+      "path": "ai-model/research-library/papers/21_collaborative_htr_johd2025/images/pdf_fig_02.png",
+      "size": 1151872,
+      "mtime": 1795783719405
+    },
+    {
+      "path": "ai-model/research-library/papers/21_collaborative_htr_johd2025/images/pdf_fig_03.png",
+      "size": 650421,
+      "mtime": 1795783719577
+    },
+    {
+      "path": "ai-model/research-library/papers/21_collaborative_htr_johd2025/images/pdf_fig_04.png",
+      "size": 6986907,
+      "mtime": 1795783720335
+    },
+    {
+      "path": "ai-model/research-library/papers/21_collaborative_htr_johd2025/images/pdf_fig_05.png",
+      "size": 610240,
+      "mtime": 1795783720530
+    },
+    {
+      "path": "ai-model/research-library/papers/21_collaborative_htr_johd2025/images/pdf_fig_06.png",
+      "size": 241414,
+      "mtime": 1795783720599
+    },
+    {
+      "path": "ai-model/research-library/papers/21_collaborative_htr_johd2025/images/pdf_fig_07.png",
+      "size": 615382,
+      "mtime": 1795783720699
+    },
+    {
+      "path": "ai-model/research-library/papers/21_collaborative_htr_johd2025/images/pdf_fig_08.png",
+      "size": 3590276,
+      "mtime": 1795783721114
     },
     {
       "path": "research_kindaichi_bilibili_list.md",

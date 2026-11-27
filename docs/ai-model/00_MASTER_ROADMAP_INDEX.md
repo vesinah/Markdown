@@ -25,7 +25,7 @@
 
 ### ขั้นที่ 3: กำหนดมาตรฐานการเตรียม Ground Truth (ต้องอ่านก่อนผลิตหรือ Export ข้อมูลจริง)
 5. **อ่านคู่มือมาตรฐาน GT (SSOT):** [02_KHOM_GROUND_TRUTH_PREPARATION_STANDARD.md](02_KHOM_GROUND_TRUTH_PREPARATION_STANDARD.md) — ศึกษามติปิดข้อขัดแย้ง 4 ข้อ, การปรับบรรทัดฐาน 6 ชั้น, กฎแปลงไวยากรณ์ปริวรรต (รวมลูกศร 6 ทิศ), นโยบาย **5 พื้นผิวและขั้วสี (สมุดไทยดำ/ขาว-ใบลาน)**, มาตรฐานมุม `0°–360°`, สเปกไฟล์ส่งออก 4 รูปแบบ และด่าน QA 7 ข้อ
-   - *เอกสารต้นฉบับประกอบ:* [DocRes (ลดแสงเงาพื้นผิว)](research-library/papers/08_docres_2405.04408/article.md) และ [UVDoc (ผลแสงเงาต่อ CER)](research-library/papers/09_uvdoc_2302.02887/article.md)
+   - *เอกสารต้นฉบับประกอบ:* [DocRes (ลดแสงเงาพื้นผิว)](research-library/papers/08_docres_2405.04408/article.md), [UVDoc (ผลแสงเงาต่อ CER)](research-library/papers/09_uvdoc_2302.02887/article.md), [Meelen & Griffiths (JOHD 2025 — เวิร์กโฟลว์ตรวจทาน GT 3 ชั้น & IAA)](research-library/papers/21_collaborative_htr_johd2025/article.th.md), และ [KBLab (2025 — เปรียบเทียบ Kraken/Transkribus/YOLO+TrOCR และปัญหา Layout 2 คอลัมน์)](research-library/docs/22_kblab_parchment_to_pixel/article.th.md)
 
 ### ขั้นที่ 4: วางแผนโรงงานข้อมูลสังเคราะห์และการเทรนโมเดล AI HTR
 6. **อ่านคู่มือเทรนโมเดล AI HTR:** [03_KHOM_HTR_MODEL_TRAINING_PLAYBOOK.md](03_KHOM_HTR_MODEL_TRAINING_PLAYBOOK.md) — ออกแบบ `khom_rec_charset.json` + 3 ชั้นแก้ปัญหา Long-Tail, โรงงานสังเคราะห์ (`CURIO` + `UniLipi` + `Augraphy` + `Intranetr`), คอนฟิกแยก Track A (`PP-OCRv6 Small`) / Track B (`OpenOCR SVTRv2` & `Kraken 7.2`) / Track C (VLM & Routed ONNX), ชั้นภาษาศาสตร์ 2 เอาต์พุต (`KenLM` ไม่แก้ต้นฉบับ) และ ONNX Inference Guardrails
@@ -141,4 +141,4 @@ flowchart TD
 | [09_TEACHING_CURRICULUM_LABS_AND_RUBRICS.md](09_TEACHING_CURRICULUM_LABS_AND_RUBRICS.md) | หลักสูตรสอน 4 ระดับ + **Labs 1–6** คู่กับโฟลเดอร์ชุดตัวอย่าง [labs/](labs/README.md) + เฉลยและเกณฑ์ให้คะแนน Rubric 0–3 | อาจารย์ผู้สอน, หัวหน้าโครงการ |
 | [10_KHOM_AND_ANCIENT_THAI_MULTISCRIPT_SPEC.md](10_KHOM_AND_ANCIENT_THAI_MULTISCRIPT_SPEC.md) | สเปกพหุอักษร (ขอม + สุโขทัย/ฝักขาม/ไทยน้อย/ไทยย่อ), `Logical vs Visual`, โค้ด Python 3.12 ผ่านรันจริง, สีรงทอง RGB, `dict.txt`, `UTN #61`, Backlog โค้ด | วิศวกร AI, นักอักขรวิทยาเชิงคำนวณ |
 | [11_BEGINNER_SETUP_ENVIRONMENT_AND_GLOSSARY.md](11_BEGINNER_SETUP_ENVIRONMENT_AND_GLOSSARY.md) | คู่มือตั้งค่าบน Windows 3 ระดับ (`GUI / Colab / WSL2`), สเปกเครื่อง, แก้ปัญหาเบื้องต้น, และพจนานุกรม 30 คำ | ผู้ไม่มีพื้นฐานด้านโปรแกรมมิ่ง |
-| [research-library/INDEX.md](research-library/INDEX.md) | **คลังบทความวิจัยและเอกสารเทคนิคออฟไลน์ (20 รายการ — แปลไทยสมบูรณ์ `article.th.md` ครบ 20/20):** PDF ต้นฉบับ (13 ฉบับ) + บทความ + ภาพประกอบ **410 ภาพ** | ทุกบทบาท (อ่านอ้างอิงต้นฉบับแบบออฟไลน์) |
+| [research-library/INDEX.md](research-library/INDEX.md) | **คลังบทความวิจัยและเอกสารเทคนิคออฟไลน์ (22 รายการ — แปลไทยสมบูรณ์ `article.th.md` ครบ 22/22):** PDF ต้นฉบับ (14 ฉบับ) + บทความ + ภาพประกอบ **450 ภาพ** | ทุกบทบาท (อ่านอ้างอิงต้นฉบับแบบออฟไลน์) |

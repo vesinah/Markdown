@@ -178,5 +178,23 @@
     "md_bytes": 72740,
     "th_md_bytes": 125167,
     "images": 3
+  },
+  {
+    "key": "21_collaborative_htr_johd2025",
+    "group": "papers",
+    "method": "Official PDF + PyMuPDF Extraction",
+    "pdf_bytes": 1175741,
+    "md_bytes": 59761,
+    "th_md_bytes": 143582,
+    "images": 8
+  },
+  {
+    "key": "22_kblab_parchment_to_pixel",
+    "group": "docs",
+    "method": "KBLab Quarto Blog + Local Images",
+    "pdf_bytes": 0,
+    "md_bytes": 61651,
+    "th_md_bytes": 142305,
+    "images": 32
   }
 ]
