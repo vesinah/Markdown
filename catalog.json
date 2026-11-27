@@ -1,9 +1,9 @@
 {
   "name": "คลังงานวิจัย (Research Archive)",
   "baseUrl": "docs/",
-  "updatedAt": "2026-11-27T11:45:54.213Z",
+  "updatedAt": "2026-11-27T12:33:24.999Z",
   "totalFiles": 10826,
-  "totalBytes": 1547505756,
+  "totalBytes": 1547505933,
   "files": [
     {
       "path": "00 - รวมแปลบทความวิชาการ/05+Ooi+Corrected+FINAL+version+August+14+2022_Embedded.md",
@@ -51587,8 +51587,8 @@
     },
     {
       "path": "ai-model/05_CONTEMPORARY_AND_THAI_DOCUMENT_OCR_GUIDE.md",
-      "size": 35797,
-      "mtime": 1795629374313
+      "size": 35967,
+      "mtime": 1795632048285
     },
     {
       "path": "ai-model/06_PROFESSIONAL_ARCHIVAL_HTR_AND_METADATA_STANDARD.md",
@@ -51612,8 +51612,8 @@
     },
     {
       "path": "ai-model/10_KHOM_AND_ANCIENT_THAI_MULTISCRIPT_SPEC.md",
-      "size": 27112,
-      "mtime": 1795625218586
+      "size": 27115,
+      "mtime": 1795632601237
     },
     {
       "path": "ai-model/11_BEGINNER_SETUP_ENVIRONMENT_AND_GLOSSARY.md",
@@ -51712,63 +51712,63 @@
     },
     {
       "path": "ai-model/assets/19_three_domains_decision_tree.svg",
-      "size": 12598,
-      "mtime": 1795625891337
+      "size": 12597,
+      "mtime": 1795631933993
     },
     {
       "path": "ai-model/assets/20_pdf_four_types_triage.svg",
-      "size": 8344,
-      "mtime": 1795631050915
+      "size": 8343,
+      "mtime": 1795631935381
     },
     {
       "path": "ai-model/assets/21_archival_standards_ecosystem.svg",
-      "size": 10338,
-      "mtime": 1795625893998
+      "size": 10337,
+      "mtime": 1795631937179
     },
     {
       "path": "ai-model/assets/22_segmonto_zones_and_lines_anatomy.svg",
-      "size": 9215,
-      "mtime": 1795625895236
+      "size": 9214,
+      "mtime": 1795631938601
     },
     {
       "path": "ai-model/assets/23_thai_optical_resolution_xheight.svg",
-      "size": 7636,
-      "mtime": 1795631014751
+      "size": 7635,
+      "mtime": 1795631940368
     },
     {
       "path": "ai-model/assets/24_error_propagation_4_stages.svg",
-      "size": 8772,
-      "mtime": 1795625897733
+      "size": 8771,
+      "mtime": 1795631941897
     },
     {
       "path": "ai-model/assets/25_thai_unicode_pitfalls_normalization.svg",
-      "size": 8063,
-      "mtime": 1795626002833
+      "size": 8062,
+      "mtime": 1795631943794
     },
     {
       "path": "ai-model/assets/26_thai_logical_vs_visual_khom_bridge.svg",
-      "size": 11068,
-      "mtime": 1795626004588
+      "size": 11067,
+      "mtime": 1795631945639
     },
     {
       "path": "ai-model/assets/27_ancient_scripts_lineage_taxonomy.svg",
-      "size": 10303,
-      "mtime": 1795631016063
+      "size": 10302,
+      "mtime": 1795631947468
     },
     {
       "path": "ai-model/assets/28_cer_gcer_confusion_matrix_walkthrough.svg",
-      "size": 11523,
-      "mtime": 1795626007641
+      "size": 11522,
+      "mtime": 1795631949408
     },
     {
       "path": "ai-model/assets/29_hemarangsri_today_vs_gt_studio_roadmap.svg",
-      "size": 10341,
-      "mtime": 1795631052140
+      "size": 10340,
+      "mtime": 1795631951340
     },
     {
       "path": "ai-model/assets/30_pdpa_pii_privacy_and_qa_shield.svg",
-      "size": 8180,
-      "mtime": 1795626010906
+      "size": 8179,
+      "mtime": 1795631952591
     },
     {
       "path": "ai-model/khom_ocr_akson_cluster_blueprint.md",
@@ -51797,8 +51797,8 @@
     },
     {
       "path": "ai-model/labs/lab02_table_teds_and_pdpa/sample_synthetic_gov_notice.svg",
-      "size": 5001,
-      "mtime": 1795626086566
+      "size": 4999,
+      "mtime": 1795631953871
     },
     {
       "path": "ai-model/labs/lab03_archival_segmonto_pagexml/bad_segmonto_example.xml",
@@ -51817,8 +51817,8 @@
     },
     {
       "path": "ai-model/labs/lab03_archival_segmonto_pagexml/sample_archival_folio.svg",
-      "size": 3107,
-      "mtime": 1795626092635
+      "size": 3106,
+      "mtime": 1795631955521
     },
     {
       "path": "ai-model/labs/lab03_archival_segmonto_pagexml/sample_archival_folio_tei.xml",
@@ -51832,8 +51832,8 @@
     },
     {
       "path": "ai-model/labs/lab04_khom_and_ancient_thai/synthetic_khom_pali_leaf.svg",
-      "size": 2251,
-      "mtime": 1795626100276
+      "size": 2250,
+      "mtime": 1795631957279
     },
     {
       "path": "ai-model/labs/lab05_evaluation_cer_gcer/gt_eval_batch.tsv",
@@ -51847,8 +51847,8 @@
     },
     {
       "path": "ai-model/labs/lab06_synthetic_samut_thai/samut_thai_black_gold_sim.svg",
-      "size": 2011,
-      "mtime": 1795626106552
+      "size": 2010,
+      "mtime": 1795631958461
     },
     {
       "path": "ai-model/labs/lab06_synthetic_samut_thai/synthesis_recipe_sample.json",
@@ -51862,8 +51862,8 @@
     },
     {
       "path": "ai-model/RESEARCHER_ILLUSTRATED_HANDBOOK.html",
-      "size": 216132,
-      "mtime": 1795630858590
+      "size": 216153,
+      "mtime": 1795631959543
     },
     {
       "path": "ai-model/RESEARCHER_ILLUSTRATED_HANDBOOK.md",

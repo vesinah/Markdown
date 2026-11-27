@@ -197,7 +197,7 @@ def export_paddle_dict_pair(ordered_chars: list[str], json_out: Path, txt_out: P
 
 ---
 
-## 5. แผนยกระดับโหมด `khmer-unicode` ตามมาตรฐาน `Unicode UTN #61` และ Backlog ซอร์สโค้ดจริง
+## 5. แผนปรับปรุงโหมด `khmer-unicode` ตามมาตรฐาน `Unicode UTN #61` และ Backlog ซอร์สโค้ดจริง
 
 ### 5.1 มาตรฐานเขมร Unicode (`UTN #61 / khnormal`)
 จากการทวนสอบมาตรฐาน **Unicode Technical Note #61 (*Khmer Encoding Structure*)** การปรับลำดับรหัสอักษรเขมรที่สมบูรณ์ต้องเรียงทุกพยางค์ตามลำดับ:

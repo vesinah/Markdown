@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="100%" height="100%" font-family="'Noto Sans Thai', 'Sarabun', 'Segoe UI', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" font-family="'Noto Sans Thai', 'Sarabun', 'Segoe UI', sans-serif">
   <rect width="1200" height="620" rx="16" fill="#f8fafc"/>
   <text x="600" y="44" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">กฎการแพร่ความผิดพลาด 4 ด่าน (End-to-End Error Propagation)</text>
   <text x="600" y="72" text-anchor="middle" font-size="14" fill="#475569">แม้ใช้ตัวรู้จำ AI ตัวเดิมที่แม่น 95% แต่ถ้าภาพ/โครงร่าง/การตัดบรรทัดพลาดทีละนิด ความแม่นยำรวมจะร่วงเหลือ 64% (CER ~36%)!</text>

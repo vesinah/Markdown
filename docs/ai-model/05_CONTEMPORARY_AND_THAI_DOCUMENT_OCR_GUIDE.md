@@ -14,7 +14,11 @@
 3. **ละเลยความแม่นยำเฉพาะทางของโมเดล (Domain Mismatch & Negative Transfer):** งานวิจัยล่าสุดในปี 2026 (เช่น `Xiaomi-OCR-0` และ `OpenThai2.1`) ยืนยันตรงกันว่า โมเดลความเร็วสูงบน CPU อย่าง `OpenThai2.1-OCR-Text` อ่านเอกสารศาลไทยตัวพิมพ์ได้ถึง **97.0%** แต่กลับอ่านลายมือเขียนได้เพียง **10.3%** และการฝืนฝึกโมเดลเดียวให้เก่งทุกแนวแบบไม่แยกเส้นทางอาจเกิดภาวะดึงคะแนนกันเอง (**Negative Transfer −0.330**)
 4. **ส่งข้อมูลส่วนบุคคลอ่อนไหวขึ้น Cloud API โดยไม่กรอง (`PDPA Blind Spot`):** อัปโหลดสำเนาบัตรประชาชน สลิปเงินเดือน เวชระเบียน หรือคำพิพากษาฉบับเต็มขึ้นเว็บสาธิตหรือ API ภายนอกโดยไม่ปกปิดข้อมูลส่วนบุคคล (`PII Masking`) ก่อน
 
-แผนภาพเส้นทางตัดสินใจต่อไปนี้ช่วยคัดแยกเอกสารร่วมสมัยตั้งแต่ด่านแรก (ดูภาพรวม 3 สายงานประกอบได้ใน [./assets/19_three_domains_decision_tree.svg](./assets/19_three_domains_decision_tree.svg) และเจาะลึกหลักการคัดแยก PDF ใน [./assets/20_pdf_four_types_triage.svg](./assets/20_pdf_four_types_triage.svg) หลังสร้างชุดภาพครบ):
+แผนภาพเส้นทางตัดสินใจต่อไปนี้ช่วยคัดแยกเอกสารร่วมสมัยตั้งแต่ด่านแรก (ดูภาพรวม 3 สายงานประกอบใน [./assets/19_three_domains_decision_tree.svg](./assets/19_three_domains_decision_tree.svg) และเจาะลึกหลักการคัดแยก PDF ใน [./assets/20_pdf_four_types_triage.svg](./assets/20_pdf_four_types_triage.svg)):
+
+![แผนผังตัดสินใจ 3 สายงาน](./assets/19_three_domains_decision_tree.svg)
+
+![จำแนกไฟล์ PDF 4 ประเภทก่อนรัน OCR](./assets/20_pdf_four_types_triage.svg)
 
 ```text
 ไฟล์นำเข้า (PDF / ภาพถ่ายเอกสารไทยร่วมสมัย)
