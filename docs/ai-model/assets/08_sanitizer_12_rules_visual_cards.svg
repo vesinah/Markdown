@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1E293B" flood-opacity="0.09"/>
+    </filter>
+    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#78350F"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="#FAF8F3" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#hdrGrad)"/>
+  <text x="48" y="50" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF">ภาพที่ 8: คู่มือภาพแปลงคำปริวรรต 13 กรณี (Diplomatic Layer → HTR Pixel Truth)</text>
+  <text x="48" y="77" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="14" fill="#FEF3C7">กฎทอง: "ซื่อตรงต่อรอยจารบนพิกเซล 100%" — ข้อมูลต้นฉบับของนักอักขรวิทยายังอยู่ครบ ระบบจะแปลงเฉพาะสำเนาที่ใช้สอน AI อัตโนมัติ</text>
+
+  <!-- 12 Visual Cards in 3 columns x 4 rows -->
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(24, 110)">
+    <!-- Row 1 -->
+    <!-- Card 1 -->
+    <rect x="0" y="0" width="372" height="148" rx="10" fill="#FFFFFF" stroke="#E2D9C8" filter="url(#shadow)"/>
+    <rect x="12" y="10" width="30" height="24" rx="6" fill="#0EA5E9"/><text x="27" y="27" text-anchor="middle" font-size="13" font-weight="700" fill="#FFF">1</text>
+    <text x="50" y="27" font-size="14" font-weight="700" fill="#0F172A">รหัสจัดรูปแบบของตัวพิมพ์เว็บ (DOM)</text>
+    <text x="14" y="54" font-size="13" fill="#64748B">ต้นฉบับ: &lt;b&gt;นโม&lt;/b&gt;&lt;sup&gt;๑&lt;/sup&gt;&lt;br&gt;</text>
+    <rect x="14" y="68" width="344" height="34" rx="6" fill="#ECFDF5"/><text x="24" y="90" font-size="13.5" font-weight="700" fill="#065F46">→ ส่งสอน AI: "นโม๑" (ล้างแท็กออกก่อน)</text>
+    <text x="14" y="128" font-size="12" fill="#475569">สถานะ: ✅ ปกติ (ระบบทำอัตโนมัติขั้นตอนแรก)</text>
+
+    <!-- Card 2 -->
+    <rect x="390" y="0" width="372" height="148" rx="10" fill="#FFFFFF" stroke="#E2D9C8" filter="url(#shadow)"/>
+    <rect x="402" y="10" width="30" height="24" rx="6" fill="#0EA5E9"/><text x="417" y="27" text-anchor="middle" font-size="13" font-weight="700" fill="#FFF">2</text>
+    <text x="440" y="27" font-size="14" font-weight="700" fill="#0F172A">หมายเหตุผู้วิจัย / เลขหน้า / หมุดเชื่อม</text>
+    <text x="404" y="54" font-size="13" fill="#64748B">ต้นฉบับ: ||1r|| |1| นโม {{แปลว่านอบน้อม}} [anchor:g1]</text>
+    <rect x="404" y="68" width="344" height="34" rx="6" fill="#ECFDF5"/><text x="414" y="90" font-size="13.5" font-weight="700" fill="#065F46">→ ส่งสอน AI: "นโม" (ลบทิ้งทั้งหมด)</text>
+    <text x="404" y="128" font-size="12" fill="#475569">เหตุผล: ข้อความใน {{...}} และเลขกำกับไม่มีรอยจารในภาพ</text>
+
+    <!-- Card 3 -->
+    <rect x="780" y="0" width="372" height="148" rx="10" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="792" y="10" width="30" height="24" rx="6" fill="#D97706"/><text x="807" y="27" text-anchor="middle" font-size="13" font-weight="700" fill="#FFF">3</text>
+    <text x="830" y="27" font-size="14" font-weight="700" fill="#92400E">คำจารผิด + คำเสนอแก้ {ผิด ?ถูก}</text>
+    <text x="794" y="54" font-size="13" fill="#64748B">ต้นฉบับ: {พุทโธ ?พุทฺโธ} (บนใบลานลืมจารเชิง ธ)</text>
+    <rect x="794" y="68" width="344" height="34" rx="6" fill="#FEF3C7"/><text x="804" y="90" font-size="13.5" font-weight="700" fill="#78350F">→ ส่งสอน AI: "พุทโธ" (เก็บตามภาพจริง!)</text>
+    <text x="794" y="128" font-size="12" fill="#B45309">สำคัญ: ห้ามส่ง "?พุทฺโธ" เพราะบนใบลานไม่มีเชิง ธ จริง</text>
+
+    <!-- Row 2 -->
+    <!-- Card 4 -->
+    <rect x="0" y="164" width="372" height="148" rx="10" fill="#FFFFFF" stroke="#E2D9C8" filter="url(#shadow)"/>
+    <rect x="12" y="174" width="30" height="24" rx="6" fill="#0EA5E9"/><text x="27" y="191" text-anchor="middle" font-size="13" font-weight="700" fill="#FFF">4</text>
+    <text x="50" y="191" font-size="14" font-weight="700" fill="#0F172A">คำเกินที่ไม่ควรมี {-คำ}</text>
+    <text x="14" y="218" font-size="13" fill="#64748B">ต้นฉบับ: นโม {-นโม} ตสฺส (จารซ้ำเกินมา)</text>
+    <rect x="14" y="232" width="344" height="34" rx="6" fill="#ECFDF5"/><text x="24" y="254" font-size="13.5" font-weight="700" fill="#065F46">→ ส่งสอน AI: "นโม นโม ตสฺส" (คงคำไว้)</text>
+    <text x="14" y="292" font-size="12" fill="#475569">เหตุผล: แม้ผู้วิจัยเห็นว่าเกิน แต่บนใบลานมีรอยจารจริง</text>
+
+    <!-- Card 5 -->
+    <rect x="390" y="164" width="372" height="148" rx="10" fill="#FFFFFF" stroke="#EAB308" filter="url(#shadow)"/>
+    <rect x="402" y="174" width="30" height="24" rx="6" fill="#CA8A04"/><text x="417" y="191" text-anchor="middle" font-size="13" font-weight="700" fill="#FFF">5</text>
+    <text x="440" y="191" font-size="14" font-weight="700" fill="#854D0E">ขีดฆ่าแล้วแก้ &lt;&lt;-เดิม +แก้&gt;&gt;</text>
+    <text x="404" y="218" font-size="13" fill="#64748B">ต้นฉบับ: &lt;&lt;-สํฆ +ธมฺม&gt;&gt; (ขีดฆ่า สํฆ เขียน ธมฺม)</text>
+    <rect x="404" y="232" width="344" height="34" rx="6" fill="#FEF9C3"/><text x="414" y="254" font-size="13.5" font-weight="700" fill="#713F12">→ ค่าเริ่มต้นเก็บ "ธมฺม" + ติดธง needs_review</text>
+    <text x="404" y="292" font-size="12" fill="#A16207">หากขีดฆ่าทับเละจนอ่านยาก ผู้ตรวจกดข้ามได้</text>
+
+    <!-- Card 6 -->
+    <rect x="780" y="164" width="372" height="148" rx="10" fill="#FFFFFF" stroke="#EF4444" filter="url(#shadow)"/>
+    <rect x="792" y="174" width="30" height="24" rx="6" fill="#DC2626"/><text x="807" y="191" text-anchor="middle" font-size="13" font-weight="700" fill="#FFF">6</text>
+    <text x="830" y="191" font-size="14" font-weight="700" fill="#991B1B">ขีดฆ่าทิ้งไม่มีคำใหม่ &lt;&lt;-คำ&gt;&gt;</text>
+    <text x="794" y="218" font-size="13" fill="#64748B">ต้นฉบับ: &lt;&lt;-ปุพฺเพ&gt;&gt; หรือ &lt;&lt;-?คำ&gt;&gt;</text>
+    <rect x="794" y="232" width="344" height="34" rx="6" fill="#FEE2E2"/><text x="804" y="254" font-size="13.5" font-weight="700" fill="#991B1B">→ ระยะ 1–2 คัดออก: damaged_skip</text>
+    <text x="794" y="292" font-size="12" fill="#B91C1C">อนาคตหากเก็บจะใช้สัญลักษณ์เดี่ยว Ø แทน</text>
+
+    <!-- Row 3 -->
+    <!-- Card 7 -->
+    <rect x="0" y="328" width="372" height="148" rx="10" fill="#FFFFFF" stroke="#E2D9C8" filter="url(#shadow)"/>
+    <rect x="12" y="338" width="30" height="24" rx="6" fill="#0EA5E9"/><text x="27" y="355" text-anchor="middle" font-size="13" font-weight="700" fill="#FFF">7</text>
+    <text x="50" y="355" font-size="14" font-weight="700" fill="#0F172A">เติมแทรก / เลือนราง [[ ]] [ ] (?)</text>
+    <text x="14" y="382" font-size="13" fill="#64748B">ต้นฉบับ: &lt;&lt;+↘พุทธ&gt;&gt;, [ธมฺม], (?สํฆ)</text>
+    <rect x="14" y="396" width="344" height="34" rx="6" fill="#ECFDF5"/><text x="24" y="418" font-size="13.5" font-weight="700" fill="#065F46">→ ส่งสอน AI: ถอดวงเล็บ &amp; ลูกศรออก → "พุทธ ธมฺม"</text>
+    <text x="14" y="456" font-size="12" fill="#475569">หมายเหตุ: ถ้าเป็น ((?คำ)) ให้ตรวจภาพว่าพอเห็นร่องรอยไหม</text>
+
+    <!-- Card 8 -->
+    <rect x="390" y="328" width="372" height="148" rx="10" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="402" y="338" width="30" height="24" rx="6" fill="#7C3AED"/><text x="417" y="355" text-anchor="middle" font-size="13" font-weight="700" fill="#FFF">8</text>
+    <text x="440" y="355" font-size="14" font-weight="700" fill="#5B21B6">แทรกระหว่างบรรทัด &lt;&lt;++&gt;&gt; ลูกศร 6 ทิศ</text>
+    <text x="404" y="382" font-size="12.5" fill="#64748B">ต้นฉบับ: &lt;&lt;++↑คำ&gt;&gt;, &lt;&lt;++?คำ&gt;&gt; (ลูกศร ↖ ↑ ↗ ↙ ↓ ↘)</text>
+    <rect x="404" y="396" width="344" height="34" rx="6" fill="#F5F3FF"/><text x="414" y="418" font-size="13" font-weight="700" fill="#5B21B6">→ แยกเป็น InterlinearLine (+ตรวจภาพกรณี ?)</text>
+    <text x="404" y="456" font-size="12" fill="#6D28D9">พร้อมผูก parentLineId (ห้ามปนในบรรทัดหลัก!)</text>
+
+    <!-- Card 9 -->
+    <rect x="780" y="328" width="372" height="148" rx="10" fill="#FFFFFF" stroke="#E2D9C8" filter="url(#shadow)"/>
+    <rect x="792" y="338" width="30" height="24" rx="6" fill="#0EA5E9"/><text x="807" y="355" text-anchor="middle" font-size="13" font-weight="700" fill="#FFF">9</text>
+    <text x="830" y="355" font-size="14" font-weight="700" fill="#0F172A">สัญลักษณ์ไปยาล / ดอกไม้คั่น /ปย/</text>
+    <text x="794" y="382" font-size="13" fill="#64748B">ต้นฉบับ: นโม ตสฺส /ปย/ (สัญลักษณ์คั่นคัมภีร์)</text>
+    <rect x="794" y="396" width="344" height="34" rx="6" fill="#ECFDF5"/><text x="804" y="418" font-size="13.5" font-weight="700" fill="#065F46">→ ส่งสอน AI: แปลงเป็น 1 สัญลักษณ์ (เช่น ฯ / ๏)</text>
+    <text x="794" y="456" font-size="12" fill="#475569">ห้ามปล่อยอักษร 4 ตัว "/ปย/" เข้าไปให้ AI งง</text>
+
+    <!-- Row 4 -->
+    <!-- Card 10 -->
+    <rect x="0" y="492" width="372" height="148" rx="10" fill="#FFFFFF" stroke="#EAB308" filter="url(#shadow)"/>
+    <rect x="12" y="502" width="30" height="24" rx="6" fill="#CA8A04"/><text x="27" y="519" text-anchor="middle" font-size="13" font-weight="700" fill="#FFF">10</text>
+    <text x="50" y="519" font-size="14" font-weight="700" fill="#854D0E">เขียนซ้อน 2–3 แถว ^{บน/ล่าง^ / ^บน/ล่าง}^</text>
+    <text x="14" y="546" font-size="13" fill="#64748B">ต้นฉบับ: ^{แถวบน/แถวกลาง/แถวล่าง^ (หรือ }^ / ^...^)</text>
+    <rect x="14" y="560" width="344" height="34" rx="6" fill="#FEF9C3"/><text x="24" y="582" font-size="13.5" font-weight="700" fill="#713F12">→ ติดธง needs_review: ห้ามส่งอ่านบรรทัดเดียว</text>
+    <text x="14" y="620" font-size="12" fill="#A16207">ต้องตัดภาพแยกทีละแถวย่อยก่อน (เพราะ CTC อ่านซ้าย→ขวา)</text>
+
+    <!-- Card 11 -->
+    <rect x="390" y="492" width="372" height="148" rx="10" fill="#FFFFFF" stroke="#10B981" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="402" y="502" width="30" height="24" rx="6" fill="#059669"/><text x="417" y="519" text-anchor="middle" font-size="13" font-weight="700" fill="#FFF">11</text>
+    <text x="440" y="519" font-size="14" font-weight="700" fill="#065F46">รูร้อยสายสนองกลางใบลาน ( ◯ )</text>
+    <text x="404" y="546" font-size="13" fill="#64748B">ต้นฉบับ: ภควโต ◯ อรหโต (รูเจาะคั่นกลาง)</text>
+    <rect x="404" y="560" width="344" height="34" rx="6" fill="#ECFDF5"/><text x="414" y="582" font-size="13.5" font-weight="700" fill="#065F46">→ ค่าเริ่มต้น: ตัดแบ่งเป็นซีกซ้าย &amp; ซีกขวา (Split)</text>
+    <text x="404" y="620" font-size="12" fill="#047857">ไม่มี ◯ เหลือในข้อความสอน AI เพื่อไม่ให้ช่องว่างกวนใจ</text>
+
+    <!-- Card 12 -->
+    <rect x="780" y="492" width="372" height="148" rx="10" fill="#FFFFFF" stroke="#EF4444" filter="url(#shadow)"/>
+    <rect x="792" y="502" width="30" height="24" rx="6" fill="#DC2626"/><text x="807" y="519" text-anchor="middle" font-size="13" font-weight="700" fill="#FFF">12</text>
+    <text x="830" y="519" font-size="14" font-weight="700" fill="#991B1B">เนื้อลานแตก / มอดกิน + .. … ///</text>
+    <text x="794" y="546" font-size="13" fill="#64748B">ต้นฉบับ: นโม ... ภควโต (อักษรขาดหายอ่านไม่ได้)</text>
+    <rect x="794" y="560" width="344" height="34" rx="6" fill="#FEE2E2"/><text x="804" y="582" font-size="13.5" font-weight="700" fill="#991B1B">→ ติดธงคัดออก: damaged_skip</text>
+    <text x="794" y="620" font-size="12" fill="#B91C1C">ไม่ป้อนภาพขาดให้ AI ทายมั่วจนสมองรวนในระยะแรก</text>
+  </g>
+
+  <!-- Bottom Safety Note -->
+  <rect x="24" y="756" width="1152" height="30" rx="6" fill="#1E293B"/>
+  <text x="600" y="776" text-anchor="middle" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="13.5" font-weight="700" fill="#FDE68A">🔒 สบายใจได้ 100%: ข้อมูล Diplomatic Layer เชิงวิชาการของนักวิจัยไม่ถูกลบหรือแก้ไข — ระบบแยกเก็บเป็น 2 ชั้นคู่ขนานเสมอ</text>
+</svg>

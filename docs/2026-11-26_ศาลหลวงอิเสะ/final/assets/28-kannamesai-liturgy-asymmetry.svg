@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#8B261D"/>
+    </marker>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9A7222"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 21.5px; font-weight: 700; fill: #FAF7F0; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 500; fill: #F5E6D3; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 700; fill: #26221C; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 10.6px; font-weight: 400; fill: #595248; }
+  </style>
+
+  <rect width="1200" height="840" fill="url(#bgGrad)"/>
+  <rect x="20" y="18" width="1160" height="804" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="1160" height="70" rx="10" fill="#8B261D"/>
+  <text x="46" y="48" class="title">แผนผัง 7.2: โครงสร้างมหาพิธี ซันเซ็ทไซ (三節祭), จุดสุดยอด คังนาเมไซ และความต่างระหว่างไนกู–เกกู</text>
+  <text x="46" y="70" class="subtitle">จาก โอคิทามะชินไซ–มิอูระ (อุโซะบุกิ &amp; ฮาราเอะริมน้ำ) สู่ ยุยคิ โนะ โอมิเคะ 22:00 / 02:00 น., โฮเฮ 12:00 น., และวงจรข้าว นุอิโบะ</text>
+
+  <!-- Top Strip: 5 Sequential Ritual Stages of Kannamesai / Sansetsusai -->
+  <rect x="42" y="106" width="1116" height="296" rx="8" fill="#FFFFFF" stroke="#9A7222" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="106" width="1116" height="34" rx="7" fill="#9A7222"/>
+  <text x="600" y="128" text-anchor="middle" class="boxTitle">1. ลำดับโครงสร้างปฏิบัติการในสามมหาพิธี ซันเซ็ทไซ (ทสึคินามิไซ มิ.ย./ธ.ค. และ คังนาเมไซ 15–25 ต.ค.)</text>
+
+  <!-- 5 cards horizontally -->
+  <rect x="60" y="156" width="198" height="228" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <rect x="60" y="156" width="198" height="26" rx="5" fill="#1F3A52"/>
+  <text x="159" y="174" text-anchor="middle" class="boxTitle" style="font-size:12px;">1. เตรียมการ (คืนวันที่ 15)</text>
+  <text x="72" y="200" class="bodyBold" style="fill:#1F3A52;">โอคิทามะชินไซ &amp; มิอูระ</text>
+  <text x="72" y="218" class="small">• สักการะเทพพิทักษ์พื้นที่</text>
+  <text x="72" y="235" class="small">• เสี่ยงทาย มิอูระ เวลา อิ</text>
+  <text x="72" y="252" class="small">  ณ ประตูที่ 2: มิคันนางิ (อิโซเบะ)</text>
+  <text x="72" y="269" class="small">  ดีดพิณ โทบิโนะโอโกโตะ</text>
+  <text x="72" y="286" class="small">• โอโมโนะอิมิ โนะ จิจิ ขานนาม</text>
+  <text x="72" y="303" class="small">  แล้วเป่าเสียงหวีด อุโซะบุกิ:</text>
+  <text x="72" y="320" class="small">  มีเสียง = บริสุทธิ์ / เงียบ = มลทิน</text>
+  <text x="72" y="340" class="small">(สมัยไซโอ: ไซกูเสด็จ ริคีวอิน)</text>
+
+  <line x1="260" y1="270" x2="278" y2="270" stroke="#9A7222" stroke-width="2" marker-end="url(#arrowGold)"/>
+
+  <rect x="280" y="156" width="198" height="228" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.2"/>
+  <rect x="280" y="156" width="198" height="26" rx="5" fill="#2D5A3C"/>
+  <text x="379" y="174" text-anchor="middle" class="boxTitle" style="font-size:12px;">2. ชำระมลทิน (เช้าวันที่ 16)</text>
+  <text x="292" y="200" class="bodyBold" style="fill:#2D5A3C;">หาด คาวาอิ โนะ คาวาระ</text>
+  <text x="292" y="218" class="small">• นักบวชไนกูรวมตัวฝั่งตะวันตก</text>
+  <text x="292" y="235" class="small">  แม่น้ำอิซุซุ ถือป่าน นุซะ โนะ อาซะ</text>
+  <text x="292" y="252" class="small">• สารภาพบาป–มลทินของตนและ</text>
+  <text x="292" y="269" class="small">  ครัวเรือน (โคะเคะ) แล้วลอยน้ำ</text>
+  <text x="292" y="286" class="bodyBold">• พุทธ→ชินโต (Tsuda 1993):</text>
+  <text x="292" y="303" class="small">  ซึมซับเทคนิค เคะกะ (悔過)</text>
+  <text x="292" y="320" class="small">  เข้าสู่พิธี คงไว้ใน กิชิกิโจ</text>
+  <text x="292" y="340" class="small">(ไซโอเสด็จเกกู 16 &amp; แจกทาน)</text>
+
+  <line x1="480" y1="270" x2="498" y2="270" stroke="#8B261D" stroke-width="2" marker-end="url(#arrowRed)"/>
+
+  <rect x="500" y="156" width="212" height="228" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.4"/>
+  <rect x="500" y="156" width="212" height="26" rx="5" fill="#8B261D"/>
+  <text x="606" y="174" text-anchor="middle" class="boxTitle" style="font-size:12px;">3. ยุยคิ โนะ โอมิเคะ (กลางคืน)</text>
+  <text x="512" y="200" class="bodyBold" style="fill:#8B261D;">22:00 น. (ค่ำ) &amp; 02:00 น. (รุ่งสาง)</text>
+  <text x="512" y="218" class="small">• พระกระยาหารบริสุทธิ์สูงสุด 2 รอบ</text>
+  <text x="512" y="235" class="small">  ใต้แสงคบเพลิง คางาริบิ</text>
+  <text x="512" y="252" class="small">• รายการอาหารมงคล ~30 รายการ</text>
+  <text x="512" y="269" class="small">  (แครอทแดง โคราฟุกุ ฯลฯ)</text>
+  <text x="512" y="286" class="small">• ปูใบ อาคาเมงาชิวะ (มิ.ย. &amp; ต.ค.)</text>
+  <text x="512" y="303" class="small">• สาเก 4 ชนิด (ชิโรกิ, คุโรกิ,</text>
+  <text x="512" y="320" class="small">  เรชุ, เซชุ) ริน 3 ครั้งท้ายพิธี</text>
+  <text x="512" y="337" class="small">• หอยเป๋าฮื้อคุซากิ + ปลาไทชิโนะจิมะ</text>
+
+  <line x1="714" y1="270" x2="732" y2="270" stroke="#9A7222" stroke-width="2" marker-end="url(#arrowGold)"/>
+
+  <rect x="734" y="156" width="206" height="228" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <rect x="734" y="156" width="206" height="26" rx="5" fill="#9A7222"/>
+  <text x="837" y="174" text-anchor="middle" class="boxTitle" style="font-size:12px;">4. โฮเฮ &amp; ซาคากิ (12:00 น.)</text>
+  <text x="746" y="200" class="bodyBold" style="fill:#9A7222;">ราชทูต โจคุชิ ถวายเครื่องรัฐ</text>
+  <text x="746" y="218" class="small">• ไดจิงงูจิ ร่วมเฉพาะภาค โฮเฮ</text>
+  <text x="746" y="235" class="small">• กิ่ง ฟุโตะทามางูชิ 16 กิ่ง:</text>
+  <text x="746" y="252" class="small">  ไซไนชินโน 2, ไดกูจิ 2,</text>
+  <text x="746" y="269" class="small">  เนงิ 4, อุจิโออุจินโดะ 8</text>
+  <text x="746" y="286" class="small">• กิ่ง ยาเองาคิ 64 กิ่ง (ประตูชั้นใน)</text>
+  <text x="746" y="303" class="small">  + อาเมะ โนะ ยาเอะซาคากิ (ไนกู)</text>
+  <text x="746" y="320" class="small">• Nitta (2013): จำลองถ้ำสวรรค์</text>
+  <text x="746" y="337" class="small">  อัญเชิญสู่แท่น ชินซะ ระยะประชิด</text>
+
+  <line x1="942" y1="270" x2="960" y2="270" stroke="#9A7222" stroke-width="2" marker-end="url(#arrowGold)"/>
+
+  <rect x="962" y="156" width="176" height="228" rx="6" fill="#F5F3EE" stroke="#554D3E" stroke-width="1.2"/>
+  <rect x="962" y="156" width="176" height="26" rx="5" fill="#554D3E"/>
+  <text x="1050" y="174" text-anchor="middle" class="boxTitle" style="font-size:12px;">5. มิคางูระ &amp; คาเคะจิกะระ</text>
+  <text x="974" y="200" class="bodyBold">จุดสุดยอดแห่ง คังนาเมไซ:</text>
+  <text x="974" y="218" class="small">• เวลา 18:00 น.: มิคางูระ</text>
+  <text x="974" y="235" class="small">  (ดนตรี–นาฏศิลป์ศักดิ์สิทธิ์)</text>
+  <text x="974" y="252" class="bodyBold" style="fill:#8B261D;">• แขวนรวงข้าว อุจิทามางากิ:</text>
+  <text x="974" y="269" class="small">  รวงทรงปลูก มิฮัตสึโฮะ ของ</text>
+  <text x="974" y="286" class="small">  จักรพรรดิ เคียงข้างรวงข้าว</text>
+  <text x="974" y="303" class="small">  คาเคะจิกะระ จากเกษตรกร</text>
+  <text x="974" y="320" class="small">  ทั่วประเทศเป็นหนึ่งเดียว</text>
+  <text x="974" y="340" class="small">• ปิดด้วยพิธี นาโอราอิ</text>
+
+  <!-- Bottom Left: Structural Asymmetry Naikū vs Gekū (Fujimori 2016; Yoshino) -->
+  <rect x="42" y="420" width="560" height="368" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="420" width="560" height="34" rx="7" fill="#1F3A52"/>
+  <text x="322" y="442" text-anchor="middle" class="boxTitle">2. ความไม่สมมาตรเชิงโครงสร้าง ไนกู vs เกกู &amp; วงจรข้าว นุอิโบะ</text>
+
+  <rect x="62" y="470" width="520" height="142" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="76" y="490" class="bodyBold" style="fill:#1F3A52;">ข้อค้นพบจาก กิชิกิโจ ปี ค.ศ. 804: ข้าวสุก (御飯) กับวงจร "จากยุ้งสู่ยุ้ง":</text>
+  <text x="76" y="509" class="small">• ฟุจิโมริ คาโอรุ (2016): พิธี ซันเซ็ทไซ ยุคโบราณของ ไนกู และ เกกู ต่างกันโดยสิ้นเชิง:</text>
+  <text x="76" y="526" class="bodyBold" style="fill:#8B261D;">  ไนกู: ถวายข้าวสุกใน ยุยคิ โนะ โอมิเคะ (นำข้าวจาก มิชิเนะ โนะ มิคุระ มาตำหุง 16 เดือน 9)</text>
+  <text x="76" y="543" class="bodyBold" style="fill:#2D5A3C;">  เกกู: ไม่ถวายข้าวสุกใน โชเด็น แต่ใช้ นุอิโบะ 8 คา ถวายทุกวัน ณ มิเคเด็น แด่ 5 เทพ!</text>
+  <text x="76" y="562" class="small">• โยชิโนะ ฮิโรโกะ (1976): รวงข้าว นุอิโบะ (14 เดือน 9) จากนา จิงงูชินเด็น เชื่อมโยงระหว่าง</text>
+  <text x="76" y="579" class="small">  มิชิเนะ โนะ มิคุระ (ไนกู) ⇄ มิเคเด็น (เกกู) ตลอด 365 วันจนถึงปีถัดไป</text>
+  <text x="76" y="596" class="small">• อธิบายได้ว่าเหตุใดตระกูลวาตาไรจึงอ้างความชอบธรรมว่าตนถวายอาหารแด่อามาเตราซุ</text>
+
+  <rect x="62" y="626" width="520" height="142" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="76" y="646" class="bodyBold" style="fill:#9A7222;">สมมติฐานคติชน–ดาราศาสตร์ของ โยชิโนะ ฮิโรโกะ (1974–1976):</text>
+  <text x="76" y="665" class="small">• ตีความเชิงสัญลักษณ์: อามาเตราซุ = ดาวเหนือ ไท่อิจิ | โทโยอูเกะ = กระบวยใหญ่ โฮคุโตะ</text>
+  <text x="76" y="682" class="small">• แกนเวลา คังนาเมไซ: กึ่งกลาง 22:00 น. &amp; 02:00 น. คือเที่ยงคืน (เนะ โนะ โคคุ) คู่เที่ยงวัน (อุมะ)</text>
+  <text x="76" y="699" class="small">  เกิดแกนเหนือ–ใต้ ชิโงะจิกุ ต่างจากแกนตะวันออก–ตะวันตก (โตไซจิกุ) ของ ทสึคินามิไซ มิ.ย./ธ.ค.</text>
+  <text x="76" y="716" class="small">• ปรับความหมายปี 1976: ยุกิ = ส่งถวาย โฮคุโตะ (กระบวยใหญ่) / ซุกิ = ส่งถวาย นันโตะ (กระบวยใต้)</text>
+  <text x="76" y="735" class="bodyBold" style="fill:#554D3E;">• หมายเหตุวิพากษ์: เป็นมุมมองตีความเฉพาะตัว (ชิเค็ง) ยังขาดหลักฐานร่วมสมัยสมัยฮาคุโฮรับรอง</text>
+
+  <!-- Bottom Right: Ritual Theology Shinsen–Heihaku (1981) & Sano Manuscript -->
+  <rect x="620" y="420" width="538" height="368" rx="8" fill="#FFFFFF" stroke="#8B261D" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="620" y="420" width="538" height="34" rx="7" fill="#8B261D"/>
+  <text x="889" y="442" text-anchor="middle" class="boxTitle">3. เทววิทยา "ชินเซ็น–เฮฮาคุ" (1981) และรากฐานคัมภีร์ปี ค.ศ. 804</text>
+
+  <rect x="640" y="470" width="498" height="176" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="654" y="490" class="bodyBold" style="fill:#8B261D;">ปรัชญาพิธีกรรม (โคกัคคัง รนโซ 1981 — Shinsen &amp; Heihaku):</text>
+  <text x="654" y="510" class="bodyBold">• หลัก เนียวไซ (如在): ปฏิบัติประหนึ่งเทพเจ้าประทับอยู่จริงเบื้องหน้า</text>
+  <text x="654" y="527" class="small">  ปรุงและหั่นแต่งอาหารด้วยมีด อิมิงาตานะ ณ ศาลา โกะนิเอะโจฉะ โดยมี โทโยอูเกะ ทอดพระเนตร</text>
+  <text x="654" y="544" class="small">• คำว่า ยุกิ (由貴): ความบริสุทธิ์สูงสุดเหนือความบริสุทธิ์ทั้งปวง (ใช้เฉพาะพิธีใหญ่ 3 วาระ)</text>
+  <text x="654" y="563" class="bodyBold" style="fill:#2D5A3C;">• พิธี นาโอราอิ (直会): มิใช่เพียงการคลายศีล เกะไซ</text>
+  <text x="654" y="580" class="small">  หากสื่อถึงการกลับคืนสู่ความเป็นหนึ่งเดียวและความสงบสุขด้วยการร่วมเสวยสำรับเดียวกับเทพเจ้า</text>
+  <text x="654" y="599" class="bodyBold" style="fill:#1F3A52;">• เฮฮาคุ / มิตึงูระ (幣帛): สิ่งทอ (ผ้า) คือแกนกลางที่ขาดมิได้เลยในพิธี</text>
+  <text x="654" y="616" class="small">  เพราะสิ่งทอทำหน้าที่เป็น ฮิโมโรงิ หรือที่ประทับชั่วคราวของเทวานุภาพด้วย</text>
+
+  <rect x="640" y="660" width="498" height="108" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="654" y="680" class="bodyBold" style="fill:#2D5A3C;">ความสืบเนื่องทางคัมภีร์สู่ปฏิทินปัจจุบัน:</text>
+  <text x="654" y="699" class="small">• โคไทจิงงูกิชิกิโจ (23 มาตรา, ค.ศ. 804 — เก่ากว่า เอ็งงิชิกิ ~120 ปี) สอบทานผ่าน</text>
+  <text x="654" y="716" class="small">  สายสำเนา จิสโซ (1354) และฉบับ อาราคิดะ ฮิซาโออิ (1779) (Sano 2016)</text>
+  <text x="654" y="733" class="small">• คังนาเมไซ ประจำเดือนตุลาคม (15–25 ต.ค.) จึงยังคงเป็นหัวใจของพิธีกรรมกว่า 1,500 วาระ</text>
+  <text x="654" y="750" class="small">  ที่เชื่อมสถาบันกษัตริย์ รัฐ เกษตรกร และเศรษฐกิจ โกะเรียวจิ เข้าด้วยกันอย่างสมบูรณ์</text>
+
+  <text x="42" y="810" class="small">แหล่งข้อมูล: ch07_sec02 — Jingū Shichō (2026); Sano (2016); Engishiki kan 5; Tsuda (1993); Yano (1990); Fujimori (2016); Yoshino (1974–76); Nitta (2013); Kōgakkan Ronsō (1981) [1]–[12]</text>
+</svg>

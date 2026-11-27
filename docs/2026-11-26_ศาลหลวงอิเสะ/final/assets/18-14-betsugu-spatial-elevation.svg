@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9A7222"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 22px; font-weight: 700; fill: #FAF7F0; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 500; fill: #E6EFE9; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 700; fill: #26221C; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 10.6px; font-weight: 400; fill: #595248; }
+  </style>
+
+  <rect width="1200" height="840" fill="url(#bgGrad)"/>
+  <rect x="20" y="18" width="1160" height="804" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="1160" height="70" rx="10" fill="#2D5A3C"/>
+  <text x="46" y="48" class="title">แผนผัง 1.2: ภูมิศาสตร์ 4 วงพื้นที่และไทม์ไลน์การเลื่อนชั้น 14 ศาลแยก "เบ็ตสึงู" (ค.ศ. 747–1923)</text>
+  <text x="46" y="70" class="subtitle">เกณฑ์พระราชทานนาม มิยะโกเซ็นเงะ (โชคุโชะ / คัมปุ), การจัดสรรไนกู 10 vs เกกู 4, และศาลห่างไกล โทโนะมิยะ</text>
+
+  <!-- Spatial Grid (Top Half: 4 Zones) -->
+  <!-- Zone 1: Inside Naikū -->
+  <rect x="42" y="106" width="265" height="316" rx="8" fill="#FFFFFF" stroke="#8B261D" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="106" width="265" height="34" rx="7" fill="#8B261D"/>
+  <text x="174" y="128" text-anchor="middle" class="boxTitle">วงที่ 1: ภายในเขต ไนกู (2 ศาล)</text>
+  <rect x="56" y="154" width="237" height="114" rx="5" fill="#FDF5F4" stroke="#8B261D" stroke-width="1"/>
+  <text x="68" y="174" class="bodyBold" style="fill:#8B261D;">1. อารามัตสึริโนะมิยะ (荒祭宮)</text>
+  <text x="68" y="192" class="small">• เบ็ตสึงูอันดับ 1 ของไนกู (ก่อน 927)</text>
+  <text x="68" y="209" class="small">• เทียบศักดิ์เพื่อยก ทสึคิโยมิ (772)</text>
+  <text x="68" y="226" class="small">• ร่วมประกอบพิธีถวายผ้า คังมิโซะไซ</text>
+  <text x="68" y="243" class="small">• จัดรอบเซ็งงูตาม โชกู สมัยนาระ (747)</text>
+
+  <rect x="56" y="280" width="237" height="126" rx="5" fill="#FDF5F4" stroke="#8B261D" stroke-width="1"/>
+  <text x="68" y="300" class="bodyBold" style="fill:#8B261D;">9. คาซาฮิโนมิโนะมิยะ (風日祈宮)</text>
+  <text x="68" y="318" class="small">• เดิมเป็นศาลเจ้าลม (คาเสะฉะ)</text>
+  <text x="68" y="335" class="small">• เลื่อนชั้นเป็นเบ็ตสึงู 20 มี.ค. 1293</text>
+  <text x="68" y="352" class="small">  หลังสงครามมองโกล (พายุ คามิคาเสะ)</text>
+  <text x="68" y="369" class="small">• พ.ศ. 2022 / ค.ศ. 1479: พระ โจเค็ง</text>
+  <text x="68" y="386" class="small">  เรี่ยไร คันจิน บูรณะยามยุคกลาง</text>
+
+  <!-- Zone 2: Miyukidōro Corridor -->
+  <rect x="323" y="106" width="280" height="316" rx="8" fill="#FFFFFF" stroke="#9A7222" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="323" y="106" width="280" height="34" rx="7" fill="#9A7222"/>
+  <text x="463" y="128" text-anchor="middle" class="boxTitle">วงที่ 2: ถนน มิยูกิโดโระ (5 ศาล ไนกู)</text>
+  <rect x="337" y="154" width="252" height="148" rx="5" fill="#FFF8EC" stroke="#9A7222" stroke-width="1"/>
+  <text x="349" y="174" class="bodyBold" style="fill:#9A7222;">กลุ่ม 4 ศาล ทสึคิโยมิ (นากามูระ):</text>
+  <text x="349" y="191" class="small">• ลำดับที่ 2–5: ทสึคิโยมิ, ทสึคิโยมิอารามิทามะ,</text>
+  <text x="349" y="207" class="small">  อิซานางิโนะมิยะ, อิซานามิโนะมิยะ</text>
+  <text x="349" y="224" class="small">• ห่างเกกู 3.8 กม. / ห่างไนกู 1.8 กม.</text>
+  <text x="349" y="241" class="small">• เลื่อนชั้น ค.ศ. 772, น้ำท่วมย้ายที่ 855,</text>
+  <text x="349" y="258" class="small">  แยก อิซานางิโนะมิยะ ปี 867–868</text>
+  <text x="349" y="275" class="small">• เรียงสักการะตะวันออก → ตะวันตก ①–④</text>
+
+  <rect x="337" y="314" width="252" height="92" rx="5" fill="#FFF8EC" stroke="#9A7222" stroke-width="1"/>
+  <text x="349" y="334" class="bodyBold" style="fill:#9A7222;">10. ยามาโตะฮิเมะโนะมิยะ (倭姫宮)</text>
+  <text x="349" y="352" class="small">• เนินคุราตายามะ ตำบลคุสุเบะ</text>
+  <text x="349" y="369" class="small">• สถาปนา ค.ศ. 1923 (ไทโช 12)</text>
+  <text x="349" y="386" class="small">• ศาลเบ็ตสึงูล่าสุดในสมัยใหม่</text>
+
+  <!-- Zone 3: Tōnomiya Distant Shrines -->
+  <rect x="619" y="106" width="280" height="316" rx="8" fill="#FFFFFF" stroke="#2F6F8F" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="619" y="106" width="280" height="34" rx="7" fill="#2F6F8F"/>
+  <text x="759" y="128" text-anchor="middle" class="boxTitle">วงที่ 3: ศาลห่างไกล โทโนะมิยะ (3 ไนกู)</text>
+  <rect x="633" y="154" width="252" height="122" rx="5" fill="#EAF4F8" stroke="#2F6F8F" stroke-width="1"/>
+  <text x="645" y="174" class="bodyBold" style="fill:#2F6F8F;">6–7. ทาคิฮาระ &amp; นาระบิ (90–92 ริ)</text>
+  <text x="645" y="191" class="small">• ทิศตะวันตกริมลำธาร ตันโตะงาวะ</text>
+  <text x="645" y="208" class="small">• ป่าสนกว้าง 44 เฮกตาร์ + 2 โชคันชะ</text>
+  <text x="645" y="225" class="small">• คงคลังเรือ มิฟุนะกุระ รูปทรงโบราณ</text>
+  <text x="645" y="242" class="small">• ธรรมเนียม 1688: สร้างใหม่ก่อนโชกู 1 ปี</text>
+  <text x="645" y="259" class="small">  (1727: ใช้ไม้เหลือจากปี 1709)</text>
+
+  <rect x="633" y="288" width="252" height="118" rx="5" fill="#EAF4F8" stroke="#2F6F8F" stroke-width="1"/>
+  <text x="645" y="308" class="bodyBold" style="fill:#2F6F8F;">8. อิซาวะโนะมิยะ (伊雑宮, 83 ริ)</text>
+  <text x="645" y="325" class="small">• นครชิมะ: มิเค็ตสึคุนิ ส่งอาหารทะเล</text>
+  <text x="645" y="342" class="small">• 1181 พระ ทันโซ ปล้น; 1186 รับ โชเก็ง</text>
+  <text x="645" y="359" class="small">• 1633–83: คดี คันบุน–เอ็มโป (เนรเทศ 47 คน)</text>
+  <text x="645" y="376" class="small">• 1953+: เซ็งงูหลังโชกู 1 ปี | 1909 โลหะเหล็ก</text>
+
+  <!-- Zone 4: Gekū Precinct (4 Shrines) -->
+  <rect x="915" y="106" width="243" height="316" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="915" y="106" width="243" height="34" rx="7" fill="#1F3A52"/>
+  <text x="1036" y="128" text-anchor="middle" class="boxTitle">วงที่ 4: สังกัด เกกู (4 ศาล)</text>
+  <rect x="929" y="154" width="215" height="58" rx="4" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1"/>
+  <text x="941" y="174" class="bodyBold" style="fill:#1F3A52;">11. ทากะโนะมิยะ (多賀宮)</text>
+  <text x="941" y="191" class="small">ศาลแยกแห่งเดียวของเกกูใน 927</text>
+
+  <rect x="929" y="220" width="215" height="58" rx="4" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1"/>
+  <text x="941" y="240" class="bodyBold" style="fill:#1F3A52;">12. ทสึจิโนะมิยะ (土宮)</text>
+  <text x="941" y="257" class="small">เลื่อน ค.ศ. 1128 พิทักษ์ทำนบมิยากาวะ</text>
+
+  <rect x="929" y="286" width="215" height="58" rx="4" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1"/>
+  <text x="941" y="306" class="bodyBold" style="fill:#1F3A52;">13. ทสึคิโยมิโนะมิยะ (月夜見宮)</text>
+  <text x="941" y="323" class="small">ย่านยามาดะ; เดิมเซ็ตชะอันดับ 1 (1210)</text>
+
+  <rect x="929" y="352" width="215" height="54" rx="4" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1"/>
+  <text x="941" y="372" class="bodyBold" style="fill:#1F3A52;">14. คาเซะโนะมิยะ (風宮)</text>
+  <text x="941" y="389" class="small">เลื่อน 20 มี.ค. 1293 คู่ฝั่งไนกู</text>
+
+  <!-- Bottom Timeline: Juridical Elevation (747 -> 1923) -->
+  <rect x="42" y="446" width="1116" height="354" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="42" y="446" width="1116" height="32" rx="7" fill="#1F3A52"/>
+  <text x="64" y="467" class="boxTitle">ไทม์ไลน์วิวัฒนาการทางนิติศาสตร์ มิยะโกเซ็นเงะ (宮号宣下) จากสมัยนาระสู่ไทโช (Otowa 2016)</text>
+
+  <text x="64" y="502" class="bodyBold">หลักเกณฑ์โบราณ: เฉพาะศาลที่ได้รับ โชคุโชะ (พระราชโองการ) หรือ คัมปุ (คำสั่งสำนัก) จึงมีศักดิ์ใช้คำว่า มิยะ (宮)</text>
+
+  <line x1="76" y1="554" x2="1124" y2="554" stroke="#C89B3C" stroke-width="3.5" marker-end="url(#arrowGold)"/>
+
+  <!-- 7 Timeline Milestones -->
+  <circle cx="115" cy="554" r="8" fill="#8B261D" stroke="#FAF7F0" stroke-width="2"/>
+  <text x="115" y="536" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">747</text>
+  <text x="115" y="580" text-anchor="middle" class="bodyBold">สถาปนารอบเซ็งงู</text>
+  <text x="115" y="597" text-anchor="middle" class="small">ไดจิงงูโชโซจิกิ</text>
+  <text x="115" y="613" text-anchor="middle" class="small">บันทึกเบ็ตสึงูเซ็นเงียว</text>
+
+  <circle cx="265" cy="554" r="8" fill="#9A7222" stroke="#FAF7F0" stroke-width="2"/>
+  <text x="265" y="536" text-anchor="middle" class="bodyBold" style="fill:#9A7222;">772</text>
+  <text x="265" y="580" text-anchor="middle" class="bodyBold">เลื่อนทสึคิโยมิ</text>
+  <text x="265" y="597" text-anchor="middle" class="small">จาก ชะ → มิยะ</text>
+  <text x="265" y="613" text-anchor="middle" class="small">ยุคต้าน จิงงูจิ (762)</text>
+  <text x="265" y="629" text-anchor="middle" class="small">(ขับพุทธ 776–780)</text>
+
+  <circle cx="415" cy="554" r="8" fill="#2D5A3C" stroke="#FAF7F0" stroke-width="2"/>
+  <text x="415" y="536" text-anchor="middle" class="bodyBold" style="fill:#2D5A3C;">927</text>
+  <text x="415" y="580" text-anchor="middle" class="bodyBold">เอ็งงิไดจิงงูชิกิ</text>
+  <text x="415" y="597" text-anchor="middle" class="small">จารึกเบ็ตสึงู 7 แห่ง</text>
+  <text x="415" y="613" text-anchor="middle" class="small">(ไนกู 6 + เกกู 1)</text>
+  <text x="415" y="629" text-anchor="middle" class="small">หลังแยก อิซานางิ 867</text>
+
+  <circle cx="575" cy="554" r="8" fill="#1F3A52" stroke="#FAF7F0" stroke-width="2"/>
+  <text x="575" y="536" text-anchor="middle" class="bodyBold" style="fill:#1F3A52;">1128</text>
+  <text x="575" y="580" text-anchor="middle" class="bodyBold">เลื่อน ทสึจิโนะมิยะ</text>
+  <text x="575" y="597" text-anchor="middle" class="small">5 มิ.ย. 1128 (เกกู)</text>
+  <text x="575" y="613" text-anchor="middle" class="small">ตอบสนองภัยอุทกภัย</text>
+  <text x="575" y="629" text-anchor="middle" class="small">ทำนบแม่น้ำมิยางาวะ</text>
+
+  <circle cx="735" cy="554" r="8" fill="#1F3A52" stroke="#FAF7F0" stroke-width="2"/>
+  <text x="735" y="536" text-anchor="middle" class="bodyBold" style="fill:#1F3A52;">1210</text>
+  <text x="735" y="580" text-anchor="middle" class="bodyBold">ทสึคิโยมิ (เกกู)</text>
+  <text x="735" y="597" text-anchor="middle" class="small">ตามคำอธิษฐาน</text>
+  <text x="735" y="613" text-anchor="middle" class="small">อดีตจักรพรรดิโกะ-โทบะ</text>
+  <text x="735" y="629" text-anchor="middle" class="small">ขยายวิหารปี 1211</text>
+
+  <circle cx="905" cy="554" r="10" fill="#8B261D" stroke="#FAF7F0" stroke-width="2.5"/>
+  <text x="905" y="536" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">1293</text>
+  <text x="905" y="580" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">2 ศาลเจ้าลม</text>
+  <text x="905" y="597" text-anchor="middle" class="small">20 มี.ค. 1293 (โคอัน+12)</text>
+  <text x="905" y="613" text-anchor="middle" class="small">คาซาฮิโนมิ + คาเซะ</text>
+  <text x="905" y="629" text-anchor="middle" class="small">ผลแห่งสงครามมองโกล</text>
+
+  <circle cx="1070" cy="554" r="9" fill="#9A7222" stroke="#FAF7F0" stroke-width="2"/>
+  <text x="1070" y="536" text-anchor="middle" class="bodyBold" style="fill:#9A7222;">1923</text>
+  <text x="1070" y="580" text-anchor="middle" class="bodyBold" style="fill:#9A7222;">ยามาโตะฮิเมะโนะมิยะ</text>
+  <text x="1070" y="597" text-anchor="middle" class="small">ครบ 14 เบ็ตสึงู</text>
+  <text x="1070" y="613" text-anchor="middle" class="small">ขยายระบบในสมัยไทโช</text>
+
+  <rect x="64" y="660" width="1072" height="122" rx="6" fill="#F8F5EC" stroke="#C7B99B" stroke-width="1"/>
+  <text x="80" y="682" class="bodyBold">หมายเหตุการวิพากษ์ตัวบท (Textual Criticism):</text>
+  <text x="80" y="702" class="small">• โอนิชิ เก็นอิจิ และ มิคานางิ คิโยะนาโอะ ชี้ว่าข้อความ `正殿四区` ของกลุ่มสี่ศาลทสึคิโยมิใน กิชิกิโจ (ค.ศ. 804) เป็นคำแทรกเติมยุคหลัง</text>
+  <text x="80" y="720" class="small">  เพราะเดิมมีพระวิหารเอกเพียง 2 หลัง ก่อนอุทกภัยปี 853 และการแยก อิซานางิโนะมิยะ ปี 867–868</text>
+  <text x="80" y="742" class="small">• ชิกิเน็นเซ็งงู ของ 14 เบ็ตสึงู ดำเนินต่อเนื่องตามรอบ โชกู แสดงการตอบสนองทั้งภัยธรรมชาติ การเมืองราชสำนัก และสงครามต่างชาติ</text>
+  <text x="80" y="762" class="small">• แผนผังนี้แยกชุดลำดับ `แผนผัง 1.1–1.3` ออกจาก `ภาพที่ 1.1–1.10` อย่างชัดเจน</text>
+
+  <text x="42" y="814" class="small">แหล่งข้อมูล: ch01_sec02 — Jingū Shichō (2025, 2026); Otowa (2016) [1]–[14]</text>
+</svg>

@@ -1,136 +1,115 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 740" width="100%" height="auto" font-family="'Sarabun', 'Noto Sans Thai', 'Leelawadee UI', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680">
   <defs>
-    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#172554"/>
-    </linearGradient>
-    <filter id="sh3" x="-4%" y="-4%" width="108%" height="108%">
-      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.45"/>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1E293B" flood-opacity="0.10"/>
     </filter>
+    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#134E4A"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="leafBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F3E2C0"/>
+      <stop offset="100%" stop-color="#E5CA99"/>
+    </linearGradient>
   </defs>
 
-  <rect width="1200" height="740" rx="16" fill="url(#bg3)"/>
+  <rect width="1200" height="680" fill="#FAF8F3" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#hdrGrad)"/>
+  <text x="48" y="50" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF">ภาพที่ 3: ผสานจุดแข็งสองโลก — ตัวตัดบรรทัดเส้นโค้ง (Kraken / PL-CurvSeam) + ตัวอ่านคลัสเตอร์ (AksonOCR)</text>
+  <text x="48" y="77" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="14" fill="#CCFBF1">เปรียบเทียบวิธีจับบรรทัดและอ่านอักษร 3 ระบบ เพื่อสร้างสถาปัตยกรรมลูกผสมเฉพาะสำหรับใบลานและสมุดไทยของเหมรังษี</text>
 
-  <!-- Header -->
-  <text x="600" y="44" text-anchor="middle" fill="#f8fafc" font-size="23" font-weight="bold">
-    การผสานจุดแข็ง: การตัดบรรทัดเส้นโค้งแบบ Kraken (blla) + ตัวอ่านกลุ่มอักขระแบบ AksonOCR-Lite
-  </text>
-  <text x="600" y="72" text-anchor="middle" fill="#94a3b8" font-size="15">
-    เปรียบเทียบทำไมกรอบสี่เหลี่ยม DBNet จึงตัดเชิงอักษรใบลานแหว่ง และทำไมการรวมร่าง Kraken + AksonOCR-Lite จึงสมบูรณ์แบบที่สุด
-  </text>
+  <!-- Card 1: AksonOCR-Lite / DBNet straight box -->
+  <rect x="24" y="114" width="368" height="516" rx="14" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="24" y="114" width="368" height="46" rx="14" fill="#FEE2E2"/>
+  <rect x="24" y="144" width="368" height="16" fill="#FEE2E2"/>
+  <text x="208" y="143" text-anchor="middle" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="16" font-weight="700" fill="#991B1B">1. AksonOCR-Lite เดิม (DBNet สี่เหลี่ยมตรง)</text>
 
-  <!-- Left Box: DBNet Rectangular / Quad Problem on Curved Palm Leaf -->
-  <g transform="translate(45, 95)" filter="url(#sh3)">
-    <rect width="540" height="310" rx="12" fill="#1e293b" stroke="#ef4444" stroke-width="2"/>
-    <rect width="540" height="38" rx="12" fill="#7f1d1d"/>
-    <text x="270" y="25" text-anchor="middle" fill="#fecaca" font-size="15.5" font-weight="bold">
-      ❌ ปัญหาของกรอบสี่เหลี่ยม 4 มุม (DBNet ใน AksonOCR-Lite) บนใบลาน
-    </text>
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(44, 176)">
+    <!-- Bowed palm leaf illustration -->
+    <rect x="0" y="0" width="328" height="148" rx="8" fill="url(#leafBg)" stroke="#D97706"/>
+    <!-- Curved lines -->
+    <path d="M 16 42 Q 164 18 312 42" stroke="#78350F" stroke-width="2" fill="none" opacity="0.5"/>
+    <path d="M 16 86 Q 164 60 312 86" stroke="#0F172A" stroke-width="3" fill="none"/>
+    <path d="M 16 124 Q 164 98 312 124" stroke="#78350F" stroke-width="2" fill="none" opacity="0.5"/>
+    <!-- Straight DBNet rectangle -->
+    <rect x="14" y="54" width="300" height="48" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="6,3"/>
+    <text x="164" y="138" text-anchor="middle" font-size="11.5" font-weight="700" fill="#991B1B">กรอบตรงกินบรรทัดบน-ล่าง และตัดเชิงขาด!</text>
 
-    <!-- Curved Palm Leaf Illustration -->
-    <path d="M 30 95 Q 270 55 510 95 L 510 215 Q 270 175 30 215 Z" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
-    <!-- Cord Hole -->
-    <circle cx="195" cy="135" r="18" fill="#1e293b" stroke="#92400e" stroke-width="3"/>
-    <text x="195" y="140" text-anchor="middle" fill="#fbbf24" font-size="10">รูร้อยลาน</text>
+    <!-- Pros & Cons -->
+    <rect x="0" y="164" width="328" height="114" rx="8" fill="#FEF2F2" stroke="#FECACA"/>
+    <text x="14" y="188" font-size="14" font-weight="700" fill="#991B1B">❌ จุดที่พังกับใบลาน:</text>
+    <text x="14" y="210" font-size="13" fill="#334155">• ตีกรอบ 4 มุมตรง ตัดหางเชิงขอมชั้น 2 แหว่ง</text>
+    <text x="14" y="232" font-size="13" fill="#334155">• กินเศษอักษรบรรทัดบน-ล่างเมื่อใบลานโก่ง</text>
+    <text x="14" y="254" font-size="13" fill="#334155">• ตัวกรองลบเศษลอยอาจลบ "เชิงล่าง" ทิ้ง!</text>
 
-    <!-- Curved text lines -->
-    <path d="M 50 120 Q 270 85 490 120" fill="none" stroke="#1c1917" stroke-width="3"/>
-    <path d="M 50 165 Q 270 130 490 165" fill="none" stroke="#1c1917" stroke-width="3"/>
-
-    <!--Rigid Rectangular DBNet Box cutting across curve -->
-    <rect x="45" y="92" width="450" height="34" fill="#ef4444" fill-opacity="0.22" stroke="#ef4444" stroke-width="2" stroke-dasharray="6,3"/>
-    
-    <text x="25" y="245" fill="#fca5a5" font-size="13.5" font-weight="bold">
-      1. กรอบสี่เหลี่ยมตรงๆ ไม่โค้งตามใบลานที่โก่งเป็นรูปคันธนู
-    </text>
-    <text x="25" y="268" fill="#cbd5e1" font-size="13">
-      2. หางเชิงอักษรชั้นที่ 2 ด้านล่างถูกตีกรอบตัดขาด หรือไปกินสระอิของบรรทัดล่าง
-    </text>
-    <text x="25" y="291" fill="#cbd5e1" font-size="13">
-      3. รูร้อยสายสนอง (◯) คั่นกลางบรรทัดทำให้โมเดลสับสนเป็นตัวอักษรประหลาด
-    </text>
+    <rect x="0" y="290" width="328" height="132" rx="8" fill="#ECFDF5" stroke="#86EFAC"/>
+    <text x="14" y="314" font-size="14" font-weight="700" fill="#065F46">⭐ สิ่งที่เรานำวิธีคิดมาใช้:</text>
+    <text x="14" y="336" font-size="13" fill="#334155">• สมองตัวอ่าน Cluster-CTC (PP-OCRv6)</text>
+    <text x="14" y="358" font-size="13" fill="#334155">• แยกสระหน้า เ–ไ ลดขนาดพจนานุกรม</text>
+    <text x="14" y="380" font-size="13" fill="#334155">• Width Bucketing จัดกลุ่มความยาวบรรทัด</text>
+    <text x="14" y="402" font-size="13" fill="#334155">• รัน ONNX บน CPU เร็ว ~8–15 ms/บรรทัด</text>
   </g>
 
-  <!-- Right Box: Kraken Polygon / Seam Segmentation Strength -->
-  <g transform="translate(615, 95)" filter="url(#sh3)">
-    <rect width="540" height="310" rx="12" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
-    <rect width="540" height="38" rx="12" fill="#065f46"/>
-    <text x="270" y="25" text-anchor="middle" fill="#d1fae5" font-size="15.5" font-weight="bold">
-      ✅ การสกัดบรรทัดด้วย Baseline + Polygon Seam (แนวทาง Kraken / CloudAuto)
-    </text>
+  <!-- Card 2: Kraken Classic / 7.2 -->
+  <rect x="416" y="114" width="368" height="516" rx="14" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="416" y="114" width="368" height="46" rx="14" fill="#FEF3C7"/>
+  <rect x="416" y="144" width="368" height="16" fill="#FEF3C7"/>
+  <text x="600" y="143" text-anchor="middle" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="16" font-weight="700" fill="#92400E">2. Kraken (BLLA + Ketos มาตรฐานโลก)</text>
 
-    <!-- Curved Palm Leaf Illustration -->
-    <path d="M 30 95 Q 270 55 510 95 L 510 215 Q 270 175 30 215 Z" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
-    <circle cx="195" cy="135" r="18" fill="#1e293b" stroke="#92400e" stroke-width="3"/>
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(436, 176)">
+    <!-- Curved polygon illustration -->
+    <rect x="0" y="0" width="328" height="148" rx="8" fill="url(#leafBg)" stroke="#D97706"/>
+    <!-- Boundary polygon curved -->
+    <path d="M 16 58 Q 164 32 312 58 L 312 102 Q 164 76 16 102 Z" fill="#FDE68A" fill-opacity="0.55" stroke="#2563EB" stroke-width="2"/>
+    <path d="M 16 86 Q 164 60 312 86" stroke="#D97706" stroke-width="2.5" fill="none"/>
+    <text x="164" y="138" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E40AF">ลัดเลาะเส้นโค้งเก่ง แต่ขอบเชิง 2 ชั้นยังแคบไป</text>
 
-    <!-- Curved Polygon following baseline and protecting deep coeng -->
-    <path d="M 45 102 Q 270 66 495 102 L 495 142 Q 270 106 45 142 Z" fill="#10b981" fill-opacity="0.28" stroke="#059669" stroke-width="2"/>
-    <!-- Baseline -->
-    <path d="M 45 120 Q 270 84 495 120" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="5,3"/>
+    <rect x="0" y="164" width="328" height="114" rx="8" fill="#FFFBEB" stroke="#FCD34D"/>
+    <text x="14" y="188" font-size="14" font-weight="700" fill="#92400E">⚠️ ข้อจำกัดเมื่อใช้ตรงๆ กับขอม:</text>
+    <text x="14" y="210" font-size="13" fill="#334155">• ตัวอ่าน Ketos แบบเดิมทายทีละ Unicode</text>
+    <text x="14" y="232" font-size="13" fill="#334155">• ใช้ BiLSTM อ่านทีละช่อง (ช้ากว่าบน CPU)</text>
+    <text x="14" y="254" font-size="13" fill="#334155">• มาตรฐานเดิม H=48 เล็กไปสำหรับ 6 ชั้น</text>
 
-    <text x="25" y="245" fill="#6ee7b7" font-size="13.5" font-weight="bold">
-      1. ลากเส้นฐาน (Baseline สีน้ำเงิน) เกาะตามความโค้งจริงของแต่ละบรรทัด
-    </text>
-    <text x="25" y="268" fill="#cbd5e1" font-size="13">
-      2. ขยายกรอบ Polygon ด้านบน +25% และด้านล่าง +40% คุ้มครองเชิงอักษร 2 ชั้นครบ
-    </text>
-    <text x="25" y="291" fill="#cbd5e1" font-size="13">
-      3. คลี่บรรทัดที่โค้งให้กลับมาเป็นแถบตรง (Dewarped Strip) สูง H=64 px พร้อมอ่านทันที!
-    </text>
+    <rect x="0" y="290" width="328" height="132" rx="8" fill="#EFF6FF" stroke="#93C5FD"/>
+    <text x="14" y="314" font-size="14" font-weight="700" fill="#1E40AF">⭐ สิ่งที่เรานำมาใช้ &amp; เทียบคู่ (Track B2):</text>
+    <text x="14" y="336" font-size="13" fill="#334155">• แนวคิด Baseline + Boundary Polygon</text>
+    <text x="14" y="358" font-size="13" fill="#334155">• ใช้ Kraken 7.2 BLLA + dfine_kraken</text>
+    <text x="14" y="380" font-size="13" fill="#334155">  ช่วยหั่นบรรทัดจำนวนมากและเทียบคุณภาพ</text>
+    <text x="14" y="402" font-size="13" fill="#334155">• ส่งออก PAGE-XML 2019 ใช้งานร่วมกันได้</text>
   </g>
 
-  <!-- Bottom Box: The Ultimate Hybrid Architecture for Hemrangsri -->
-  <g transform="translate(45, 428)" filter="url(#sh3)">
-    <rect width="1110" height="278" rx="14" fill="#0f172a" stroke="#f59e0b" stroke-width="2"/>
-    <rect width="1110" height="42" rx="14" fill="#78350f"/>
-    <text x="555" y="27" text-anchor="middle" fill="#fef3c7" font-size="17" font-weight="bold">
-      🏆 สถาปัตยกรรมลูกผสมที่ดีที่สุดสำหรับเหมรังษี (Hemrangsri Hybrid Khom-OCR Pipeline)
-    </text>
+  <!-- Card 3: Hemrangsri Hybrid Winner -->
+  <rect x="808" y="114" width="368" height="516" rx="14" fill="#FFFFFF" stroke="#10B981" stroke-width="2.5" filter="url(#shadow)"/>
+  <rect x="808" y="114" width="368" height="46" rx="14" fill="#DCFCE7"/>
+  <rect x="808" y="144" width="368" height="16" fill="#DCFCE7"/>
+  <text x="992" y="143" text-anchor="middle" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="16" font-weight="700" fill="#14532D">3. สูตรลูกผสมเหมรังษี (Hybrid Production)</text>
 
-    <!-- Step 1 -->
-    <rect x="25" y="65" width="240" height="145" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
-    <text x="145" y="92" text-anchor="middle" fill="#38bdf8" font-size="15" font-weight="bold">ขั้นที่ 1: ตัดและดัดบรรทัดใบลาน</text>
-    <text x="145" y="118" text-anchor="middle" fill="#e2e8f0" font-size="13">ใช้ Polygon Seam / Baseline</text>
-    <text x="145" y="140" text-anchor="middle" fill="#94a3b8" font-size="12">(จุดแข็งของ Kraken + CloudAuto)</text>
-    <text x="145" y="165" text-anchor="middle" fill="#fde68a" font-size="12" font-weight="bold">เผื่อขอบบน +25% / ขอบล่าง +40%</text>
-    <text x="145" y="186" text-anchor="middle" fill="#fde68a" font-size="12">ไม่ให้เชิงอักษรชั้นที่ 2 แหว่ง</text>
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(828, 176)">
+    <!-- Ideal rectified + inpainted strip -->
+    <rect x="0" y="0" width="328" height="148" rx="8" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+    <rect x="16" y="24" width="296" height="68" rx="6" fill="url(#leafBg)" stroke="#059669" stroke-width="2"/>
+    <line x1="16" y1="54" x2="312" y2="54" stroke="#D97706" stroke-width="2"/>
+    <text x="164" y="50" text-anchor="middle" font-size="22" font-weight="700" fill="#0F172A">น โ ม  ต สฺ ส  สฺ ตฺ รี</text>
+    <text x="164" y="116" text-anchor="middle" font-size="12" font-weight="700" fill="#065F46">ดัดเส้นโค้งตรง + ถมพื้นลานลบหมึกเกย + เผื่อบน/ล่าง</text>
+    <text x="164" y="136" text-anchor="middle" font-size="11.5" fill="#047857">ความสูง 64–80 px รักษาเชิง 2 ชั้น &amp; นิคหิตคมกริบ</text>
 
-    <!-- Arrow 1 -->
-    <text x="282" y="142" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">➔</text>
+    <rect x="0" y="164" width="328" height="258" rx="8" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.5"/>
+    <text x="14" y="190" font-size="14.5" font-weight="700" fill="#14532D">✅ 5 องค์ประกอบลงตัวของเหมรังษี:</text>
+    <text x="14" y="218" font-size="13.5" font-weight="700" fill="#0F172A">1. ตัดเส้นโค้งด้วย PL-CurvSeam</text>
+    <text x="26" y="237" font-size="12.5" fill="#475569">รองรับใบลานโก่ง, ข้อความทแยง 0°–360° &amp; แบ่งรูร้อยลาน</text>
 
-    <!-- Step 2 -->
-    <rect x="300" y="65" width="240" height="145" rx="10" fill="#1e293b" stroke="#a855f7" stroke-width="1.5"/>
-    <text x="420" y="92" text-anchor="middle" fill="#c084fc" font-size="15" font-weight="bold">ขั้นที่ 2: จัดกลุ่มความกว้างภาพ</text>
-    <text x="420" y="118" text-anchor="middle" fill="#e2e8f0" font-size="13">ปรับความสูง H = 64 px คงที่</text>
-    <text x="420" y="140" text-anchor="middle" fill="#94a3b8" font-size="12">(จุดแข็งของ AksonOCR-Lite)</text>
-    <text x="420" y="165" text-anchor="middle" fill="#e9d5ff" font-size="12" font-weight="bold">Width-Bucketed Batching (16px)</text>
-    <text x="420" y="186" text-anchor="middle" fill="#e9d5ff" font-size="12">ป้องกัน Padding กวน Global Attention</text>
+    <text x="14" y="263" font-size="13.5" font-weight="700" fill="#0F172A">2. เผื่อขอบบน +30% / ล่าง +40%</text>
+    <text x="26" y="282" font-size="12.5" fill="#475569">พร้อมถมสีพื้นหลังจริง (Adaptive Median Inpaint)</text>
 
-    <!-- Arrow 2 -->
-    <text x="557" y="142" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">➔</text>
+    <text x="14" y="308" font-size="13.5" font-weight="700" fill="#0F172A">3. ยกระดับความสูงเป็น H = 64–80 px</text>
+    <text x="26" y="327" font-size="12.5" fill="#475569">เห็นช่องว่างระหว่างตัวตั้ง–เชิง 1–เชิง 2 ชัดเจน</text>
 
-    <!-- Step 3 -->
-    <rect x="575" y="65" width="250" height="145" rx="10" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
-    <text x="700" y="92" text-anchor="middle" fill="#34d399" font-size="15" font-weight="bold">ขั้นที่ 3: สมองอ่าน SVTR_LCNet</text>
-    <text x="700" y="118" text-anchor="middle" fill="#e2e8f0" font-size="13">โมเดล khom_rec.onnx (~8 MB)</text>
-    <text x="700" y="140" text-anchor="middle" fill="#94a3b8" font-size="12">(เทรนด้วยครูฝึก GTC ของ PP-OCRv6)</text>
-    <text x="700" y="165" text-anchor="middle" fill="#6ee7b7" font-size="12" font-weight="bold">ทายก้อนคลัสเตอร์แนวดิ่งใน 10 ms</text>
-    <text x="700" y="186" text-anchor="middle" fill="#6ee7b7" font-size="12">บน CPU ผ่าน ONNX Runtime</text>
+    <text x="14" y="353" font-size="13.5" font-weight="700" fill="#0F172A">4. อ่านทั้งก้อนด้วย PP-OCRv6 Small</text>
+    <text x="26" y="372" font-size="12.5" fill="#475569">พจนานุกรม 5,500 ก้อน + รัน CPU ได้ &lt; 0.1 วิ/หน้า</text>
 
-    <!-- Arrow 3 -->
-    <text x="842" y="142" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">➔</text>
-
-    <!-- Step 4 -->
-    <rect x="860" y="65" width="225" height="145" rx="10" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
-    <text x="972" y="92" text-anchor="middle" fill="#fbbf24" font-size="15" font-weight="bold">ขั้นที่ 4: ถอดรหัสคลัสเตอร์</text>
-    <text x="972" y="118" text-anchor="middle" fill="#e2e8f0" font-size="13">khom_rec_charset.json</text>
-    <text x="972" y="140" text-anchor="middle" fill="#94a3b8" font-size="12">(ฐานข้อมูล 5,000–6,000 ก้อน)</text>
-    <text x="972" y="165" text-anchor="middle" fill="#fde68a" font-size="12" font-weight="bold">ได้คำอ่านอักษรขอมเรียงลำดับ</text>
-    <text x="972" y="186" text-anchor="middle" fill="#fde68a" font-size="12">Unicode ถูกต้อง 100% ทันที!</text>
-
-    <!-- Summary Footer -->
-    <text x="555" y="246" text-anchor="middle" fill="#fcd34d" font-size="14.5" font-weight="bold">
-      สรุป: ได้ทั้งความแม่นยำในการตัดเส้นโค้งใบลานแบบ Kraken + ความแม่นยำระดับก้อนอักขระและความเร็วสูงแบบ AksonOCR-Lite
-    </text>
+    <text x="14" y="398" font-size="13.5" font-weight="700" fill="#0F172A">5. แยกชั้นภาษาศาสตร์ ไม่แก้ต้นฉบับ</text>
+    <text x="26" y="415" font-size="12.5" fill="#475569">Output A ซื่อตรงต่อพิกเซล / Output B กล่องแนะนำ</text>
   </g>
+
+  <text x="24" y="658" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="12.5" fill="#64748B">อ้างอิงรายงานฉบับเต็ม: khom_ocr_akson_cluster_blueprint.md (§4.1, §5.2) และ 00_MASTER_ROADMAP_INDEX.md (§2)</text>
 </svg>

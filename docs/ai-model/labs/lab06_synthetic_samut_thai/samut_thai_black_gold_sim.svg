@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="100%" height="100%" font-family="'Noto Sans Thai', 'Sarabun', sans-serif">
+  <!-- Authentic dark Samut Thai Dam surface (#141418) + Metallic Gold Ink RGB(212,175,55) -->
+  <rect width="1000" height="300" rx="14" fill="#141418" stroke="#3f3f46" stroke-width="3"/>
+  <text x="500" y="34" text-anchor="middle" font-size="13.5" font-weight="700" fill="#a1a1aa">สมุดไทยดำอักษรรงทองสังเคราะห์ (Lab 06: Surface #141418 | Ink RGB 212,175,55 | เลี่ยงบั๊ก BL-04)</text>
+
+  <!-- Double vertical marginal frame lines (Khoi style) -->
+  <line x1="88" y1="54" x2="88" y2="256" stroke="#d4af37" stroke-width="2" opacity="0.8"/>
+  <line x1="96" y1="54" x2="96" y2="256" stroke="#d4af37" stroke-width="1.2" opacity="0.6"/>
+  <line x1="904" y1="54" x2="904" y2="256" stroke="#d4af37" stroke-width="1.2" opacity="0.6"/>
+  <line x1="912" y1="54" x2="912" y2="256" stroke="#d4af37" stroke-width="2" opacity="0.8"/>
+
+  <!-- Gold ink lines -->
+  <text x="128" y="102" font-size="28" font-weight="700" fill="#d4af37">|| หน้าต้น ๑ ||  นโม  ตสฺส  ภควโต  อรหโต</text>
+  <text x="128" y="156" font-size="28" font-weight="700" fill="#d4af37">สมฺมาสมฺพุทฺธสฺส  เอตํ  มํคลมุตฺตมํ</text>
+  <text x="128" y="210" font-size="28" font-weight="700" fill="#d4af37">กุสลา  ธมฺมา  อกุสลา  ธมฺมา  อพฺยากตา  ธมฺมา</text>
+
+  <text x="500" y="274" text-anchor="middle" font-size="12.5" fill="#fbbf24">หมายเหตุ BL-04: พื้นหลัง #141418 มีความสว่างต่ำกว่า lum &gt; 70 ของ imageProcessingService.ts — สคริปต์สังเคราะห์ต้องอ่านค่าสีพื้นขอบภาพโดยตรง</text>
+</svg>

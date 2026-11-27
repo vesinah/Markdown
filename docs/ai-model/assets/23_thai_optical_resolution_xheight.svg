@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="100%" height="100%" font-family="'Noto Sans Thai', 'Sarabun', 'Segoe UI', sans-serif">
+  <rect width="1200" height="580" rx="16" fill="#0f172a"/>
+  <text x="600" y="44" text-anchor="middle" font-size="24" font-weight="700" fill="#f8fafc">ทำไม DPI อย่างเดียวไม่พอ? เทียบความสูงพิกเซลจริง (x-height) สำหรับอักษรไทย</text>
+  <text x="600" y="72" text-anchor="middle" font-size="14" fill="#94a3b8">สูตรประมาณ: กล่องอักขระ ≈ (Font Size pt × DPI) / 72 — อักษรไทยต้องการ x-height ≥ 22–28 px (หรือ ≥ 36 px สำหรับเชิง/วรรณยุกต์หนาแน่น)</text>
+
+  <!-- Three comparison panels -->
+  <!-- Panel 1: 150 DPI -->
+  <rect x="36" y="102" width="356" height="360" rx="14" fill="#1e293b" stroke="#ef4444" stroke-width="2.5"/>
+  <rect x="36" y="102" width="356" height="46" rx="14" fill="#991b1b"/>
+  <rect x="36" y="132" width="356" height="16" fill="#991b1b"/>
+  <text x="214" y="131" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">150 DPI (สแกนประหยัด — อันตราย!)</text>
+
+  <!-- Simulated Low-res glyph -->
+  <rect x="64" y="168" width="300" height="150" rx="8" fill="#0f172a" stroke="#475569"/>
+  <!-- Pixelated blocks representing กิ่ / ๙ at 150 DPI -->
+  <g fill="#f87171" opacity="0.85">
+    <rect x="130" y="218" width="14" height="6"/>
+    <rect x="130" y="226" width="14" height="6"/>
+    <rect x="122" y="236" width="30" height="8"/>
+    <rect x="118" y="248" width="10" height="36"/>
+    <rect x="142" y="248" width="10" height="36"/>
+    <rect x="124" y="248" width="22" height="8"/>
+    <rect x="250" y="242" width="28" height="42" rx="4"/>
+    <rect x="260" y="256" width="10" height="12" fill="#0f172a"/>
+  </g>
+  <text x="214" y="305" text-anchor="middle" font-size="12" fill="#fca5a5">ตัวพิมพ์ 10 pt → สูงรวม ~21 px | x-height ~10–12 px</text>
+
+  <text x="58" y="346" font-size="13.5" font-weight="700" fill="#fca5a5">ผลกระทบที่เกิดจริง:</text>
+  <text x="58" y="370" font-size="12.5" fill="#e2e8f0">• วรรณยุกต์ -่/-้ กับสระ -ิ/-ี บี้ติดเป็นก้อนเดียว</text>
+  <text x="58" y="392" font-size="12.5" fill="#e2e8f0">• หัวตัวอักษรไทย ๕ vs ๙ หรือ พ vs ผ ตัน</text>
+  <text x="58" y="414" font-size="12.5" fill="#e2e8f0">• โมเดลเดาผิดด้วยความมั่นใจสูง (86–92%)</text>
+  <text x="58" y="442" font-size="12.5" font-weight="700" fill="#f87171">❌ ไม่ผ่านเกณฑ์งานเอกสารและจดหมายเหตุ</text>
+
+  <!-- Panel 2: 300 DPI -->
+  <rect x="422" y="102" width="356" height="360" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="2.5"/>
+  <rect x="422" y="102" width="356" height="46" rx="14" fill="#0284c7"/>
+  <rect x="422" y="132" width="356" height="16" fill="#0284c7"/>
+  <text x="600" y="131" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">300 DPI (มาตรฐานขั้นต่ำสิ่งพิมพ์)</text>
+
+  <rect x="450" y="168" width="300" height="150" rx="8" fill="#0f172a" stroke="#475569"/>
+  <text x="545" y="268" text-anchor="middle" font-size="56" font-weight="700" fill="#38bdf8">กิ่</text>
+  <text x="655" y="268" text-anchor="middle" font-size="56" font-weight="700" fill="#38bdf8">๙</text>
+  <!-- x-height brackets -->
+  <line x1="472" y1="226" x2="495" y2="226" stroke="#fbbf24" stroke-width="1.5"/>
+  <line x1="472" y1="270" x2="495" y2="270" stroke="#fbbf24" stroke-width="1.5"/>
+  <line x1="482" y1="226" x2="482" y2="270" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="488" y="252" font-size="11" fill="#fbbf24">x-h</text>
+  <text x="600" y="305" text-anchor="middle" font-size="12" fill="#bae6fd">ตัวพิมพ์ 12 pt → สูงรวม ~50 px | x-height ~24–27 px</text>
+
+  <text x="444" y="346" font-size="13.5" font-weight="700" fill="#7dd3fc">ผลลัพธ์ที่ได้:</text>
+  <text x="444" y="370" font-size="12.5" fill="#e2e8f0">• แยกชั้น 4 ระดับ (ล่าง/ฐาน/สระบน/วรรณยุกต์) ชัด</text>
+  <text x="444" y="392" font-size="12.5" fill="#e2e8f0">• เพียงพอสำหรับ OpenThai2.1 &amp; Typhoon OCR 2</text>
+  <text x="444" y="414" font-size="12.5" fill="#fbbf24">⚠️ ถ้าเป็นเชิงอรรถ 7–8 pt ยังได้ x-height แค่ 14 px!</text>
+  <text x="444" y="442" font-size="12.5" font-weight="700" fill="#38bdf8">✅ เหมาะกับเอกสารราชการและหนังสือพิมพ์ 12+ pt</text>
+
+  <!-- Panel 3: 400-600 DPI -->
+  <rect x="808" y="102" width="356" height="360" rx="14" fill="#1e293b" stroke="#10b981" stroke-width="2.5"/>
+  <rect x="808" y="102" width="356" height="46" rx="14" fill="#059669"/>
+  <rect x="808" y="132" width="356" height="16" fill="#059669"/>
+  <text x="986" y="131" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">400–600 PPI (จดหมายเหตุ &amp; ใบลาน)</text>
+
+  <rect x="836" y="168" width="300" height="150" rx="8" fill="#0f172a" stroke="#475569"/>
+  <text x="926" y="274" text-anchor="middle" font-size="68" font-weight="700" fill="#34d399">สมฺ</text>
+  <text x="1046" y="274" text-anchor="middle" font-size="68" font-weight="700" fill="#34d399">ทฺธ</text>
+  <text x="986" y="305" text-anchor="middle" font-size="12" fill="#a7f3d0">เชิง/พินทุ/เชิงอรรถจิ๋ว → x-height ≥ 36–50 px</text>
+
+  <text x="830" y="346" font-size="13.5" font-weight="700" fill="#6ee7b7">ผลลัพธ์ที่ได้:</text>
+  <text x="830" y="370" font-size="12.5" fill="#e2e8f0">• มองเห็นรอยเหล็กจาร พินทุ `ฺ` และหางตัวเชิงคมชัด</text>
+  <text x="830" y="392" font-size="12.5" fill="#e2e8f0">• ผ่านเกณฑ์ FADGI 4-Star สำหรับทำ Preservation Master</text>
+  <text x="830" y="414" font-size="12.5" fill="#e2e8f0">• รักษาพิกเซลพอก่อนย่อเข้า Typhoon (&gt;=1,600 px กว้าง)</text>
+  <text x="830" y="442" font-size="12.5" font-weight="700" fill="#34d399">✅ มาตรฐานสูงสุดสำหรับจดหมายเหตุ คัมภีร์ และตราประทับ</text>
+
+  <!-- Bottom empirical finding bar -->
+  <rect x="36" y="484" width="1128" height="72" rx="12" fill="#1e293b" stroke="#334155"/>
+  <text x="60" y="514" font-size="14" font-weight="700" fill="#fbbf24">หลักฐานเชิงประจักษ์จากงานวิจัย Typhoon OCR 2 (arXiv:2611.27494):</text>
+  <text x="60" y="538" font-size="13" fill="#e2e8f0">• การลดเพดานความละเอียดภาพจาก 16.7 MP → 4 MP ทำให้คะแนน MDPBench ร่วงจาก 79.8 → 78.2 | และการรับประกันภาพกว้าง ≥ 1,600 px ช่วยเพิ่ม ThaiOCRBench จาก 59.9 → 62.9!</text>
+</svg>

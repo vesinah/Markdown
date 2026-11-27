@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 21.5px; font-weight: 700; fill: #FAF7F0; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 500; fill: #D9EAE0; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 700; fill: #26221C; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 10.6px; font-weight: 400; fill: #595248; }
+    .numBig { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 21px; font-weight: 700; fill: #2D5A3C; }
+  </style>
+
+  <rect width="1200" height="840" fill="url(#bgGrad)"/>
+  <rect x="20" y="18" width="1160" height="804" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="1160" height="70" rx="10" fill="#2D5A3C"/>
+  <text x="46" y="48" class="title">แผนผัง 3.3: สัตว์ป่าเขตหวงห้าม นิเวศวิทยาถนน อีโคโรด 30 ปี และ eDNA ลุ่มน้ำอิซุซุ–มิยางาวะ</text>
+  <text x="46" y="70" class="subtitle">ความต่อเนื่องเชิงปริมาณครึ่งศตวรรษจาก เซ็ตโชคินเซ ถึงวิศวกรรมข้ามสัตว์ 18 จุด และฐานข้อมูลปลา 83 ชนิด (ค.ศ. 1927–2024)</text>
+
+  <!-- Quadrant 1 (Top Left): Chiba 1964 Large Mammals -->
+  <rect x="42" y="106" width="546" height="334" rx="8" fill="#FFFFFF" stroke="#8B261D" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="106" width="546" height="34" rx="7" fill="#8B261D"/>
+  <text x="315" y="128" text-anchor="middle" class="boxTitle">1. สัตว์เลี้ยงลูกด้วยนมขนาดใหญ่ในเขตหวงห้าม (Chiba 1964)</text>
+
+  <text x="62" y="160" class="bodyBold">ความหนาแน่นประชากรตามธรรมชาติ (Carrying Capacity) vs จังหวัดมิเอะ:</text>
+  <!-- Bar comparison: Carrying capacity vs Mie baseline -->
+  <!-- Wild Boar: Kyuikirin 2.5 vs Mie 0.8 -->
+  <text x="62" y="186" class="small" style="font-weight:700;">หมูป่า (Sus scrofa):</text>
+  <rect x="190" y="172" width="175" height="20" rx="3" fill="#8B261D"/>
+  <text x="372" y="187" class="bodyBold" style="fill:#8B261D;">2.5 ตัว/ตร.กม. (คีวอิกิริน 1927–46)</text>
+  <rect x="190" y="196" width="56" height="16" rx="3" fill="#B68B87"/>
+  <text x="254" y="208" class="small">0.8 ตัว/ตร.กม. (ค่าเฉลี่ย จ.มิเอะ 1960s)</text>
+
+  <!-- Sika Deer: Kyuikirin 4.5 vs Mie 0.35 -->
+  <text x="62" y="236" class="small" style="font-weight:700;">กวางญี่ปุ่น (Cervus nippon):</text>
+  <rect x="190" y="222" width="245" height="20" rx="3" fill="#9A7222"/>
+  <text x="443" y="237" class="bodyBold" style="fill:#9A7222;">4.5 ตัว/ตร.กม. (คีวอิกิริน)</text>
+  <rect x="190" y="246" width="20" height="16" rx="3" fill="#D5C295"/>
+  <text x="218" y="258" class="small">0.35 ตัว/ตร.กม. (ค่าเฉลี่ย จ.มิเอะ 1960s — สูงกว่า ~12.8 เท่า!)</text>
+
+  <rect x="62" y="276" width="506" height="148" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1"/>
+  <text x="76" y="296" class="bodyBold" style="fill:#8B261D;">ข้อค้นพบเชิงประวัติศาสตร์นิเวศ:</text>
+  <text x="76" y="315" class="small">• จารีต เซ็ตโชคินเซ &amp; ห้ามปืนฝั่งตะวันออกแม่น้ำมิยางาวะ → เขต คินเรียวจิ ถึง ค.ศ. 1945–46</text>
+  <text x="76" y="332" class="small">• เขตปลอดล่าเด็ดขาด (ชินอิกิ + ไดอิจิ คีวอิกิริน) ~1,015 เฮกตาร์ เป็นแหล่งหลบภัยพันธุ์</text>
+  <text x="76" y="349" class="small">• หน่วยควบคุม คุโจฮัง 3 ทีม (มาเอะยามะ, คามิจิยามะ, ชิมาจิยามะ): หมูป่าย้ายถิ่นได้ไกล 4–5 กม.</text>
+  <text x="76" y="366" class="small">• จุดหักเหหลังสงคราม (ใบอนุญาตล่า 1962–63 + พายุไต้ฝุ่นอ่าวอิเสะ):</text>
+  <text x="76" y="383" class="bodyBold">  พื้นที่ล่ากว้างขึ้น ~5 เท่า แต่ยอดจับเพิ่มเพียง ~2 เท่า → ความหนาแน่นลดลง &lt;= 1/2!</text>
+  <text x="76" y="400" class="small">• (เทียบทั่วประเทศต้น ศต. 18 หมูป่าราว 500,000 ตัว ก่อนลด ~10 เท่าในทศวรรษ 1960)</text>
+
+  <!-- Quadrant 2 (Top Right): Sugiura 1974 Road Ecology -->
+  <rect x="612" y="106" width="546" height="334" rx="8" fill="#FFFFFF" stroke="#9A7222" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="612" y="106" width="546" height="34" rx="7" fill="#9A7222"/>
+  <text x="885" y="128" text-anchor="middle" class="boxTitle">2. ปักษีวิทยาถนนสายอิเสะโดโระ ค.ศ. 1965–1972 (Sugiura 1974)</text>
+
+  <!-- KPI Cards in Q2 -->
+  <rect x="632" y="156" width="158" height="72" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1"/>
+  <text x="711" y="184" text-anchor="middle" class="numBig" style="fill:#9A7222;">3.5 เท่า</text>
+  <text x="711" y="203" text-anchor="middle" class="small" style="font-weight:700;">ปริมาณจราจรพุ่งสูงขึ้น</text>
+  <text x="711" y="218" text-anchor="middle" class="small">1,536 → 5,342 คัน/วัน</text>
+
+  <rect x="806" y="156" width="158" height="72" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1"/>
+  <text x="885" y="184" text-anchor="middle" class="numBig" style="fill:#8B261D;">42 ตัว</text>
+  <text x="885" y="203" text-anchor="middle" class="small" style="font-weight:700;">ซากนกป่าชนรถตาย (โชชิ)</text>
+  <text x="885" y="218" text-anchor="middle" class="small">จากสำรวจ 563 ครั้ง (18 ชนิด)</text>
+
+  <rect x="980" y="156" width="158" height="72" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1"/>
+  <text x="1059" y="184" text-anchor="middle" class="numBig" style="fill:#1F3A52;">3.2 เท่า</text>
+  <text x="1059" y="203" text-anchor="middle" class="small" style="font-weight:700;">อัตราเสียหายสัมพัทธ์</text>
+  <text x="1059" y="218" text-anchor="middle" class="small">7.4% → 23.5% (1965–72)</text>
+
+  <rect x="632" y="242" width="506" height="182" rx="6" fill="#FFFDF8" stroke="#C89B3C" stroke-width="1"/>
+  <text x="646" y="262" class="bodyBold" style="fill:#9A7222;">การวางรากฐาน Road Ecology ของญี่ปุ่นและมาตรการบรรเทาผลกระทบ:</text>
+  <text x="646" y="281" class="small">• ถนนลาดยาง 6.5 ม. เปิด 14 ส.ค. 1965: 8 กม. จาก 15 กม. ผ่าป่า จิงงูริน (60% ในอุทยานฯ)</text>
+  <text x="646" y="298" class="small">• ปรับบัญชีนกป่า (ต่อจาก ฮาชิโมโตะ 1957: 29 วงศ์ 86 ชนิด) เป็น 31 วงศ์ 115 ชนิด (ปัจจุบัน ~140)</text>
+  <text x="646" y="315" class="small">• กลุ่มเสี่ยง: วงศ์นกจับแมลง ฮิตากิ (45.2%; โจบิทากิ 21.4%) และนกกระจอกทุ่ง โฮะโอะจิโระ (14.3%)</text>
+  <text x="646" y="332" class="small">• ช่วงเวลา–จุดเสี่ยง: 87% เกิดในฤดูหนาว–ต้นใบไม้ผลิ (พ.ย.–เม.ย.); 88% ในโค้งด้านใน 9 จุด</text>
+  <text x="646" y="349" class="small">• ทดสอบขับตามความเร็วบินหนี (30–50 กม./ชม.): พบว่าความเร็ว 50 กม./ชม. ยังเสี่ยงชน</text>
+  <text x="646" y="368" class="bodyBold" style="fill:#2D5A3C;">→ เสนอเพดานความเร็ว &lt;= 40 กม./ชม. นำสู่การประกาศจำกัดความเร็วในเดือน ก.พ. ค.ศ. 1973</text>
+  <text x="646" y="388" class="small">  (ทั้งพบว่าความกว้างไหล่ทางตัดหญ้า 50 ซม. ทำให้นก โฮะโอะจิโระ บินตัดถนนตายฝั่งซ้าย 100%)</text>
+
+  <!-- Quadrant 3 (Bottom Left): Natsume & Kawanishi 2023 Eco-Road 30-Yr -->
+  <rect x="42" y="458" width="546" height="330" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="458" width="546" height="34" rx="7" fill="#1F3A52"/>
+  <text x="315" y="480" text-anchor="middle" class="boxTitle">3. ทางด่วนนิเวศอิเสะ เอโคโรด 30 ปี (Natsume &amp; Kawanishi 2023)</text>
+
+  <text x="62" y="512" class="bodyBold">ช่วง Tamaki IC – Ise-Nishi IC (ช่องกลางระหว่างไนกู–เกกู) ติดตาม 5 รอบใน 30 ปี:</text>
+
+  <!-- 3 engineering KPIs -->
+  <rect x="62" y="526" width="158" height="82" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1"/>
+  <text x="141" y="553" text-anchor="middle" class="numBig" style="fill:#1F3A52;">18 จุด</text>
+  <text x="141" y="572" text-anchor="middle" class="small" style="font-weight:700;">ทางข้ามสัตว์ป่า</text>
+  <text x="141" y="587" text-anchor="middle" class="small">สะพานสัตว์ 4 / สะพานถนน 4</text>
+  <text x="141" y="601" text-anchor="middle" class="small">/ ท่อลอด 10 (สัตว์ 8 ชนิด)</text>
+
+  <rect x="236" y="526" width="158" height="82" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1"/>
+  <text x="315" y="553" text-anchor="middle" class="numBig">39 ชนิด</text>
+  <text x="315" y="572" text-anchor="middle" class="small" style="font-weight:700;">นกป่าใช้แนวไม้ชักนำ</text>
+  <text x="315" y="587" text-anchor="middle" class="small">6 อันดับ 20 วงศ์; บิน &gt;= 4 ม.</text>
+  <text x="315" y="601" text-anchor="middle" class="small">สูงกว่า &lt; 4 ม. ถึง 5–9 เท่า</text>
+
+  <rect x="410" y="526" width="158" height="82" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1"/>
+  <text x="489" y="553" text-anchor="middle" class="numBig" style="fill:#9A7222;">181 → 494</text>
+  <text x="489" y="572" text-anchor="middle" class="small" style="font-weight:700;">ต้นไม้บนลาดดิน 16 ม.</text>
+  <text x="489" y="587" text-anchor="middle" class="small">ปี 2016 → ปี 2022 (+173%)</text>
+  <text x="489" y="601" text-anchor="middle" class="small">ดัชนีเปลี่ยนแปลงแทนที่ (DS) พุ่ง</text>
+
+  <rect x="62" y="622" width="506" height="148" rx="6" fill="#F4F7FA" stroke="#1F3A52" stroke-width="1"/>
+  <text x="76" y="642" class="bodyBold" style="fill:#1F3A52;">ผลสัมฤทธิ์ของการหารือระหว่างกรมทางหลวงกับ จิงงูชิโจ:</text>
+  <text x="76" y="661" class="small">• นโยบายร่วม 2 ข้อ: (1) ป้องกันทำลายนิเวศป่า (2) สร้างทางข้ามสัตว์รักษาเขตหากินสัตว์ใหญ่</text>
+  <text x="76" y="678" class="small">• กล้องดักถ่ายปีที่ 30 (2022–23): ยืนยันกวาง, หมูป่า, ลิงญี่ปุ่น, กระต่าย, ทานูกิ, จิ้งจอก,</text>
+  <text x="76" y="695" class="small">  เพียงพอน, และชะมด/อีเห็น/พังพอนพื้นเมืองใช้ทางข้ามจริงอย่างต่อเนื่อง</text>
+  <text x="76" y="712" class="small">• แนวปลูกไม้ชักนำ โอดันยูโดโชคุไซ ยกระดับเส้นทางบินนกพ้นระดับหน้ารถได้อย่างมีประสิทธิภาพ</text>
+  <text x="76" y="729" class="small">• พืชพรรณลาดดิน 16 ม. พัฒนาจากพืชเบิกนำสู่ชุมชนไม้ยืนต้นตามลำดับขั้นธรรมชาติ</text>
+  <text x="76" y="746" class="small">• เป็นแม่แบบบูรณาการคมนาคมยุคใหม่เข้ากับแนวกันชนป่าศักดิ์สิทธิ์</text>
+
+  <!-- Quadrant 4 (Bottom Right): Freshwater Biology, Genetics & eDNA -->
+  <rect x="612" y="458" width="546" height="330" rx="8" fill="#FFFFFF" stroke="#2F6F8F" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="612" y="458" width="546" height="34" rx="7" fill="#2F6F8F"/>
+  <text x="885" y="480" text-anchor="middle" class="boxTitle">4. ชีววิทยาทางน้ำ พันธุศาสตร์ &amp; eDNA (1997, 2022, 2024)</text>
+
+  <!-- Horizontal Comparison Chart: 5 Mie Rivers eDNA (Ito et al. 2024) -->
+  <text x="632" y="512" class="bodyBold" style="fill:#2F6F8F;">การสำรวจ eDNA 5 แม่น้ำ (130 จุด, 2,959,556 รีด, พบ 83 ชนิด — Ito et al. 2024):</text>
+  <!-- Scale: 18 species/site = 220px (~12.2px per 1) -->
+  <text x="632" y="536" class="small" style="font-weight:700;fill:#2D5A3C;">1. แม่น้ำอิซุซุ (ไนกู):</text>
+  <rect x="780" y="523" width="192" height="17" rx="3" fill="#2D5A3C"/>
+  <text x="978" y="536" class="bodyBold" style="fill:#2D5A3C;">15.7 ชนิด/จุด (สูงสุด 41!)</text>
+
+  <text x="632" y="558" class="small">2. แม่น้ำคุโมซึ:</text>
+  <rect x="780" y="545" width="185" height="15" rx="3" fill="#2F6F8F"/>
+  <text x="972" y="557" class="small">15.2 ชนิด/จุด</text>
+
+  <text x="632" y="578" class="small">3. แม่น้ำอินาเบะ:</text>
+  <rect x="780" y="565" width="178" height="15" rx="3" fill="#4A85A2"/>
+  <text x="965" y="577" class="small">14.6 ชนิด/จุด</text>
+
+  <text x="632" y="598" class="small">4. แม่น้ำโอโฮริ:</text>
+  <rect x="780" y="585" width="170" height="15" rx="3" fill="#6F9EB5"/>
+  <text x="957" y="597" class="small">13.9 ชนิด/จุด</text>
+
+  <text x="632" y="618" class="small">5. แม่น้ำฮาราอิ:</text>
+  <rect x="780" y="605" width="146" height="15" rx="3" fill="#92B5C6"/>
+  <text x="933" y="617" class="small">12.0 ชนิด/จุด</text>
+
+  <rect x="632" y="634" width="506" height="136" rx="6" fill="#EFF6F9" stroke="#2F6F8F" stroke-width="1"/>
+  <text x="646" y="654" class="bodyBold" style="fill:#2F6F8F;">หลักฐานชีวภูมิศาสตร์และพันธุศาสตร์อนุรักษ์ลุ่มน้ำมิยางาวะ–อิซุซุ:</text>
+  <text x="646" y="673" class="small">• ปลาใกล้สูญพันธุ์ อุชิโมตสึโกะ (Kawamura &amp; Hosoya 1997): พบในสระ ทาเมะอิเกะ ตำบลวาตาไร</text>
+  <text x="646" y="690" class="small">  จุดกระจายตะวันตกเฉียงใต้สุดนอกที่ราบโนบิ (สระอดีตเขต ชินกุง เป็น refugia สำคัญ)</text>
+  <text x="646" y="707" class="small">• ปลาดุก อะคาซะ (Ikoma et al. 2022): mtDNA 23 haplotypes + 8 microsatellites ในมิยางาวะ</text>
+  <text x="646" y="724" class="small">  แตกเป็น 7 คลัสเตอร์ / 2 หน่วยอนุรักษ์ (โฮะเซ็นทันอิ) ต้นน้ำ vs กลาง–ล่าง (haplotype C1)</text>
+  <text x="646" y="741" class="small">• ลุ่มน้ำอิซุซุยืนยันปลาตัวบ่งชี้น้ำสะอาด (อะคาซะ, อามะโกะ, อายุ, ปลาไหลญี่ปุ่น) หลังผล 33 ชนิด (Satō 2010)</text>
+  <text x="646" y="758" class="small">• เสนอบันไดปลาโจนลดภาวะคอขวดพันธุกรรมจากเขื่อน–ฝายขวางกั้นลำน้ำ</text>
+
+  <text x="42" y="810" class="small">แหล่งข้อมูล: ch03_sec04 — Chiba (1964); Sugiura (1974); Natsume &amp; Kawanishi (2023); Satō et al. (2010); Kawamura &amp; Hosoya (1997); Ikoma et al. (2022); Ito et al. (2024) [1]–[8]</text>
+</svg>

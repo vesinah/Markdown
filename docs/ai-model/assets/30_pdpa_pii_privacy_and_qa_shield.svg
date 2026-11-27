@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="100%" height="100%" font-family="'Noto Sans Thai', 'Sarabun', 'Segoe UI', sans-serif">
+  <rect width="1200" height="620" rx="16" fill="#0f172a"/>
+  <text x="600" y="42" text-anchor="middle" font-size="24" font-weight="700" fill="#f8fafc">โล่คุ้มครอง PDPA, จริยธรรมข้อมูล และกฎ Zero Silent Overwrite</text>
+  <text x="600" y="70" text-anchor="middle" font-size="14" fill="#94a3b8">ข้อบังคับที่ผู้วิจัยและนิสิตต้องตรวจสอบทุกครั้งก่อนอัปโหลดภาพขึ้น Cloud OCR หรือนำผล AI ไปใช้จริง</text>
+
+  <!-- 3 Access Tiers -->
+  <rect x="34" y="98" width="362" height="288" rx="14" fill="#1e293b" stroke="#10b981" stroke-width="2.5"/>
+  <rect x="34" y="98" width="362" height="46" rx="14" fill="#059669"/>
+  <rect x="34" y="128" width="362" height="16" fill="#059669"/>
+  <text x="215" y="127" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">Tier 1: Public Open Heritage</text>
+  <text x="52" y="172" font-size="13" font-weight="700" fill="#6ee7b7">ตัวอย่างเอกสาร:</text>
+  <text x="52" y="194" font-size="12" fill="#e2e8f0">• คัมภีร์ใบลาน สมุดไทย ศิลาจารึกโบราณ</text>
+  <text x="52" y="214" font-size="12" fill="#e2e8f0">• ราชกิจจานุเบกษาสาธารณะ / เอกสารหมดคุ้มครอง</text>
+  <text x="52" y="244" font-size="13" font-weight="700" fill="#6ee7b7">สิทธิ์การประมวลผล &amp; เผยแพร่:</text>
+  <text x="52" y="266" font-size="12" fill="#e2e8f0">✅ รันได้ทั้ง Local และ Cloud API (ตามสัญญาต้นทาง)</text>
+  <text x="52" y="286" font-size="12" fill="#e2e8f0">✅ เผยแพร่ GT (PAGE-XML/TXT) ได้แบบ CC BY / NC</text>
+  <text x="52" y="314" font-size="12" fill="#a7f3d0">📌 ห้ามลักลอบนำเอาต์พุต API เชิงพาณิชย์มาสวมรอย</text>
+  <text x="52" y="332" font-size="12" fill="#a7f3d0">    เป็นเฉลยฝึกโมเดล (Zero Commercial Labels)</text>
+
+  <rect x="419" y="98" width="362" height="288" rx="14" fill="#1e293b" stroke="#ef4444" stroke-width="2.5"/>
+  <rect x="419" y="98" width="362" height="46" rx="14" fill="#b91c1c"/>
+  <rect x="419" y="128" width="362" height="16" fill="#b91c1c"/>
+  <text x="600" y="127" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">Tier 2: Restricted PDPA (ห้ามส่งคลาวด์!)</text>
+  <text x="437" y="172" font-size="13" font-weight="700" fill="#fca5a5">สิ่งที่ต้องห้ามเด็ดขาด (PII &amp; ม.26):</text>
+  <text x="437" y="194" font-size="12" fill="#e2e8f0">• เลขบัตรประชาชน 13 หลัก / หนังสือเดินทาง</text>
+  <text x="437" y="214" font-size="12" fill="#e2e8f0">• เลขบัญชีธนาคาร / สลิปเงินเดือน / ที่อยู่-เบอร์โทร</text>
+  <text x="437" y="234" font-size="12" fill="#e2e8f0">• เวชระเบียน ผลตรวจเลือด สำนวนคดี ลายเซ็นสด</text>
+  <text x="437" y="264" font-size="13" font-weight="700" fill="#fca5a5">กติกาการทำ OCR ที่ถูกต้อง:</text>
+  <text x="437" y="286" font-size="12" fill="#e2e8f0">⛔ ห้ามอัปโหลดขึ้นเว็บ Demo หรือ Cloud API!</text>
+  <text x="437" y="306" font-size="12" fill="#6ee7b7">✅ ใช้ Local Offline เท่านั้น (OpenThai2.1-Text CPU,</text>
+  <text x="437" y="324" font-size="12" fill="#6ee7b7">    Typhoon GGUF ในเครื่อง, เหมรังษี SQLite .hemr)</text>
+  <text x="437" y="352" font-size="12" fill="#fbbf24">📌 แยกเก็บภาพต้นฉบับในไดรฟ์เข้ารหัส/เครือข่ายปิด</text>
+
+  <rect x="804" y="98" width="362" height="288" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="2.5"/>
+  <rect x="804" y="98" width="362" height="46" rx="14" fill="#0284c7"/>
+  <rect x="804" y="128" width="362" height="16" fill="#0284c7"/>
+  <text x="985" y="127" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">Tier 3: Redacted / Synthetic Teaching Set</text>
+  <text x="822" y="172" font-size="13" font-weight="700" fill="#7dd3fc">วิธีทำชุดสอนนิสิตและสาธิตสาธารณะ:</text>
+  <text x="822" y="194" font-size="12" fill="#e2e8f0">• วาดกล่องทึบดำ (True Image Redaction) ปิดภาพจริง</text>
+  <text x="822" y="214" font-size="12" fill="#e2e8f0">  และลบชั้นข้อความใต้แถบดำใน PDF Type D ออกด้วย!</text>
+  <text x="822" y="244" font-size="13" font-weight="700" fill="#7dd3fc">หรือสร้างชุดสังเคราะห์ปลอดลิขสิทธิ์:</text>
+  <text x="822" y="266" font-size="12" fill="#e2e8f0">• เลขบัตรสมมติ 0-0000-00000-00-0 / ชื่อสมมติ</text>
+  <text x="822" y="286" font-size="12" fill="#e2e8f0">• ใช้ชุดตัวอย่างในโฟลเดอร์ labs/ (รายงานที่ 09)</text>
+  <text x="822" y="314" font-size="12" fill="#a7f3d0">✅ แจกให้นิสิตทั้งคลาสฝึกปฏิบัติได้โดยไม่ผิดกฎหมาย</text>
+  <text x="822" y="332" font-size="12" fill="#a7f3d0">✅ ใช้ตรวจซ้ำได้ 100% ทุกภาคการศึกษา</text>
+
+  <!-- Bottom Quality Assurance Rules -->
+  <rect x="34" y="410" width="1132" height="184" rx="14" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+  <text x="58" y="442" font-size="17" font-weight="700" fill="#fbbf24">2 กฎเหล็กกำกับความถูกต้องของผลอ่าน (Post-OCR QA &amp; Archival Ethics)</text>
+
+  <rect x="58" y="460" width="530" height="114" rx="10" fill="#0f172a" stroke="#475569"/>
+  <text x="76" y="486" font-size="14" font-weight="700" fill="#f87171">กฎที่ 1: Zero Silent Overwrite &amp; No Blind LLM Fix</text>
+  <text x="76" y="510" font-size="12.5" fill="#e2e8f0">• ห้ามให้ LLM แอบแก้คำโบราณหรือตัวเลขโดยไม่เก็บหลักฐานเทียบ</text>
+  <text x="76" y="530" font-size="12.5" fill="#cbd5e1">• ต้องแยกเก็บ 3 คอลัมน์: raw_ocr | post_corrected | human_verified</text>
+  <text x="76" y="550" font-size="12" fill="#fbbf24">• ตัวเลข พ.ศ./เงิน/มาตรา ที่ความมั่นใจ &lt; 0.90 ต้องตรวจคน 100%</text>
+
+  <rect x="612" y="460" width="530" height="114" rx="10" fill="#0f172a" stroke="#475569"/>
+  <text x="630" y="486" font-size="14" font-weight="700" fill="#34d399">กฎที่ 2: IAA Calibration &amp; Diplomatic Fidelity</text>
+  <text x="630" y="510" font-size="12.5" fill="#e2e8f0">• แยกชั้น Diplomatic (ตามรูปต้นฉบับ: พะญา/บ่มิ) ออกจาก Critical</text>
+  <text x="630" y="530" font-size="12.5" fill="#cbd5e1">• ก่อนผลิต Gold Set ให้ผู้เชี่ยวชาญ 2 คนทำ Dual-blind 10% (CER ≤ 1–2%)</text>
+  <text x="630" y="550" font-size="12" fill="#7dd3fc">• อ่านหลักเกณฑ์ฉบับเต็มในรายงานที่ 06 (จดหมายเหตุ) และ 08 (วัดผล)</text>
+</svg>

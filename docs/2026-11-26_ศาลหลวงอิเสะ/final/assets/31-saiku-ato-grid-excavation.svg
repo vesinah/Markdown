@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowNavy" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1F3A52"/>
+    </marker>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9A7222"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 21px; font-weight: 700; fill: #FAF7F0; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 500; fill: #E3ECF2; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 700; fill: #26221C; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 10.6px; font-weight: 400; fill: #595248; }
+    .numBig { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 20px; font-weight: 700; fill: #1F3A52; }
+  </style>
+
+  <rect width="1200" height="840" fill="url(#bgGrad)"/>
+  <rect x="20" y="18" width="1160" height="804" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="1160" height="70" rx="10" fill="#1F3A52"/>
+  <text x="46" y="48" class="title">แผนผัง 8.3: นครตำหนัก "ไซกูอาโตะ" ผังตารางหมากรุก ค.ศ. 785 สถาบัน ไซโอ–กุนโค และผลขุดค้น 54 ปี</text>
+  <text x="46" y="70" class="subtitle">โบราณสถาน 137.1 เฮกตาร์, การขุดค้น 203 ครั้ง (235,539 ตร.ม. = 17.1%), การปลอดอาคารกระเบื้อง, และวิกฤต 772–839 (Meiwa 2025; Enomura 2007)</text>
+
+  <!-- Top Left: Grid City Plan Schematic (Hōkaku-gaiku 785) -->
+  <rect x="42" y="106" width="560" height="436" rx="8" fill="#FFFFFF" stroke="#9A7222" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="106" width="560" height="34" rx="7" fill="#9A7222"/>
+  <text x="322" y="128" text-anchor="middle" class="boxTitle">1. ผังเมืองกริด โฮคาคุไกคุ ค.ศ. 785 (คิ โนะ ทสึคุระ — แบบนากาโอกะเคียว)</text>
+
+  <!-- Grid visual 7x4 blocks -->
+  <rect x="64" y="156" width="516" height="222" rx="6" fill="#FBF8F0" stroke="#C89B3C" stroke-width="1.2"/>
+  <text x="80" y="176" class="bodyBold" style="fill:#9A7222;">ผัง 7x4 บล็อก เอียงตะวันตก 4° (บล็อก 400 ชะคุ ≈ 120 ม. / ถนนกว้าง ~14.8 ม.):</text>
+
+  <!-- Draw 7x4 stylized grid -->
+  <g transform="translate(86,192)">
+    <!-- Highlight Kodai Ise-dō road at bottom -->
+    <rect x="0" y="140" width="472" height="16" fill="#C89B3C" opacity="0.35"/>
+    <text x="236" y="152" text-anchor="middle" class="small" style="font-weight:700;fill:#6B4D12;">ถนนหลวง โคไดอิเสะโด (กว้าง 9 ม. × ยาว 1.9 กม.)</text>
+
+    <!-- Grid lines (7 cols * 64px = 448px; 3 rows * 42px = 126px) -->
+    <rect x="12" y="6" width="448" height="126" fill="#FFFFFF" stroke="#B7A98E" stroke-width="1"/>
+    <line x1="76" y1="6" x2="76" y2="132" stroke="#D5CBB8" stroke-width="1.2"/>
+    <line x1="140" y1="6" x2="140" y2="132" stroke="#D5CBB8" stroke-width="1.2"/>
+    <line x1="204" y1="6" x2="204" y2="132" stroke="#D5CBB8" stroke-width="1.2"/>
+    <line x1="268" y1="6" x2="268" y2="132" stroke="#D5CBB8" stroke-width="1.2"/>
+    <line x1="332" y1="6" x2="332" y2="132" stroke="#D5CBB8" stroke-width="1.2"/>
+    <line x1="396" y1="6" x2="396" y2="132" stroke="#D5CBB8" stroke-width="1.2"/>
+    <line x1="12" y1="48" x2="460" y2="48" stroke="#D5CBB8" stroke-width="1.2"/>
+    <line x1="12" y1="90" x2="460" y2="90" stroke="#D5CBB8" stroke-width="1.2"/>
+
+    <!-- Nai-in Core: Shinden (west) & Ideiden (east) -->
+    <rect x="144" y="10" width="120" height="76" rx="4" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.8"/>
+    <text x="204" y="29" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">เขตใน ไนอิน (内院)</text>
+    <text x="204" y="47" text-anchor="middle" class="small">ชินเด็น (กานิยามะนิชิ)</text>
+    <text x="204" y="63" text-anchor="middle" class="small">+ อิเดอิเด็น (อุชิบะฮิงาชิ)</text>
+
+    <!-- Ryoko 16 -->
+    <rect x="272" y="10" width="120" height="34" rx="4" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.4"/>
+    <text x="332" y="31" text-anchor="middle" class="small" style="font-weight:700;fill:#2D5A3C;">คลัง เรียวโค 16 หลัง</text>
+
+    <!-- Ryocho -->
+    <rect x="272" y="52" width="120" height="34" rx="4" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.4"/>
+    <text x="332" y="73" text-anchor="middle" class="small" style="font-weight:700;fill:#1F3A52;">ศาลา เรียวโจ (5 สมัย)</text>
+
+    <!-- 13 Departments -->
+    <rect x="16" y="52" width="120" height="76" rx="4" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+    <text x="76" y="75" text-anchor="middle" class="small" style="font-weight:700;fill:#9A7222;">ไซกู จูซันชิ</text>
+    <text x="76" y="92" text-anchor="middle" class="small">13 กรม (&gt;500 คน)</text>
+    <text x="76" y="108" text-anchor="middle" class="small">รวมกรมยา 58 ชนิด</text>
+  </g>
+
+  <rect x="64" y="390" width="516" height="136" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="78" y="410" class="bodyBold" style="fill:#8B261D;">ลักษณะสำคัญทางโบราณคดี–สถาปัตยกรรม:</text>
+  <text x="78" y="429" class="small">• ตั้งบนลานตะพักอาเคโนะฮาระ (สูง 8–15 ม.) ริมแม่น้ำฮาไรกาวะ (ห่างเกกู 7 กม. / ไนกู 15 กม.)</text>
+  <text x="78" y="446" class="small">• ทำมุม 45° ทิศตะวันตกเฉียงเหนือ (อินุอิ) จากไนกู–เกกู (Yoshino 1975: ฟุรุซาโตะ กรวดขาว 1,380 / ดำ 307)</text>
+  <text x="78" y="465" class="bodyBold" style="fill:#1F3A52;">• พบอาคารฐานหินมุงกระเบื้อง "0 หลัง" (หลักฐานวัตถุยืนยันกฎเลี่ยงพุทธศาสนา ชินนินเบ็งคังโช!)</text>
+  <text x="78" y="484" class="small">• เปลี่ยนจากชุมชนอะซุกะ–นาระ (นาคางาอิโตะ) สู่ศูนย์ราชการคุมอิเสะคู่การจัดทำ กิชิกิโจ (804)</text>
+  <text x="78" y="502" class="small">• คลัง เรียวโค เว้นระยะกันไฟตาม โซโคเรียว; กรมโอสถ คุซุเบะ ปรุงยา 58 ชนิด</text>
+
+  <!-- Top Right: 54 Years Excavation Metrics & Artifact Stats -->
+  <rect x="618" y="106" width="540" height="436" rx="8" fill="#FFFFFF" stroke="#2D5A3C" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="618" y="106" width="540" height="34" rx="7" fill="#2D5A3C"/>
+  <text x="888" y="128" text-anchor="middle" class="boxTitle">2. สถิติการขุดค้นทางโบราณคดี 54 ปี (ค.ศ. 1970–2023) — Meiwa (2025)</text>
+
+  <!-- 4 Stat Cards -->
+  <rect x="638" y="156" width="244" height="84" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="760" y="184" text-anchor="middle" class="numBig" style="fill:#2D5A3C;">137.1 เฮกตาร์</text>
+  <text x="760" y="203" text-anchor="middle" class="small" style="font-weight:700;">เขตโบราณสถานแห่งชาติ (ขึ้นทะเบียน 1979)</text>
+  <text x="760" y="220" text-anchor="middle" class="small">ขุดค้นแล้ว 203 ครั้ง = 235,539 ตร.ม. (17.1%)</text>
+
+  <rect x="896" y="156" width="244" height="84" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="1018" y="184" text-anchor="middle" class="numBig" style="fill:#1F3A52;">2,661 ชิ้น</text>
+  <text x="1018" y="203" text-anchor="middle" class="small" style="font-weight:700;">โบราณวัตถุสำคัญที่ค้นพบ</text>
+  <text x="1018" y="220" text-anchor="middle" class="small">เครื่องปั้นดินเผา 2,582 ชิ้น &amp; เตา มิซุอิเกะ &gt;225 เตา</text>
+
+  <rect x="638" y="254" width="502" height="120" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="652" y="274" class="bodyBold" style="fill:#9A7222;">หลักฐานวัตถุและลายลักษณ์จากหลุมขุดค้น:</text>
+  <text x="652" y="293" class="small">• มีเครื่องเคลือบสีเขียว (緑釉陶器) และเซรามิกนำเข้า มากเป็นอันดับ 2 รองจากราชธานีเฮอังเคียว!</text>
+  <text x="652" y="310" class="small">• พบจารึกบทกวี อิโรฮะอุตะ บนเครื่องปั้นปลาย ศต. 11 ด้วยลายมือสตรี (อนนะเดะ)</text>
+  <text x="652" y="327" class="small">• จารึกชื่อหน่วยงานราชการ: 水司鴨, 殿司, 蔵長, 目代 ยืนยันการทำงานของ 13 กรม</text>
+  <text x="652" y="344" class="small">• พบซากเสาประตูแปดเสา (八脚門) ถูกไฟไหม้ ณ ริคีวอินอาโตะ (1979) สอดรับเหตุการณ์ปี ค.ศ. 839</text>
+
+  <rect x="638" y="388" width="502" height="138" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="652" y="408" class="bodyBold" style="fill:#8B261D;">ปมความขัดแย้งทางการเมือง: คดี 772 &amp; อัคคีภัย "ชินกะ" ค.ศ. 839:</text>
+  <text x="652" y="427" class="small">• ค.ศ. 772 (Enomura 2007): เจ้าหญิง อิโนอูเอะ (ตั้ง ไซกู ยุค 1 ก่อนไดโจไซ 3 วัน) ถูกตีความอำนาจ</text>
+  <text x="652" y="444" class="small">  พิธีกรรมกลับด้านเป็น "ซาโด" (มนต์ดำนอกรีต) ถูกปลดเปิดทางให้ คัมมุ &amp; ผังกริด 785</text>
+  <text x="652" y="461" class="small">• ค.ศ. 824–827: ย้าย ไซกู สู่ ริคีวอิน สอดส่อง ไดจิงงูจิ แล้วปลดเจ้าหญิง อุจิโกะ</text>
+  <text x="652" y="478" class="small">• พ.ย. ค.ศ. 839 (Tasaka 2014): เพลิงไหม้อาคารราชการ &gt;100 หลัง (ลักษณะเดียวกับ ชินกะ)</text>
+  <text x="652" y="495" class="small">  นำไปสู่การปฏิรูป มิ.ย. 845 มอบอำนาจตรวจตรา ไดจิงงู–ชินกุง แก่ ไซกูเรียว เป็นครั้งแรก</text>
+
+  <!-- Bottom Full Strip: Saiō Lifecycle & Gunkō Journey (Saigū-shiki, 69 Articles) -->
+  <rect x="42" y="558" width="1116" height="230" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="558" width="1116" height="34" rx="7" fill="#1F3A52"/>
+  <text x="600" y="580" text-anchor="middle" class="boxTitle">3. วัฏจักรเจ้าหญิงนักบวช ไซโอ และขบวนเสด็จ กุนโค 5 คืน 6 วัน ตามกฎหมาย ไซกูชิกิ (เอ็งงิชิกิ บรรพ 5 — 69 มาตรา)</text>
+
+  <rect x="64" y="608" width="248" height="162" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="188" y="628" text-anchor="middle" class="bodyBold" style="fill:#1F3A52;">1. การคัดเลือก &amp; พรต 3 ปี</text>
+  <text x="78" y="648" class="small">• เริ่มประวัติ: เจ้าหญิง โอคุ (673) ณ ฮัตสึเสะ;</text>
+  <text x="78" y="665" class="small">  เปลี่ยนส่งเดือน 9 ตั้งแต่ ค.ศ. 727 (อิโนอูเอะ)</text>
+  <text x="78" y="682" class="small">• เสี่ยงทาย โบคุโจ (ไนชินโน / เนียวโอ)</text>
+  <text x="78" y="699" class="small">• ปี 1–2: ประทับ โชไซอิน ในวังหลวง</text>
+  <text x="78" y="716" class="small">• ปี 3 (เดือน 8): ย้ายสู่ โนโนมิยะ 1 ปี</text>
+  <text x="78" y="733" class="small">• Enomura (2010): ไซกูชิกิ ทำให้ไซโอเป็น</text>
+  <text x="78" y="750" class="small">  พระราชพิธีราชอำนาจโดยตรง (69 มาตรา/104 ข้อ)</text>
+
+  <line x1="314" y1="689" x2="342" y2="689" stroke="#9A7222" stroke-width="2.5" marker-end="url(#arrowGold)"/>
+
+  <rect x="344" y="608" width="256" height="162" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="472" y="628" text-anchor="middle" class="bodyBold" style="fill:#9A7222;">2. ขบวน กุนโค 5 คืน 6 วัน (เดือน 9)</text>
+  <text x="358" y="648" class="small">• อำลาองค์จักรพรรดิ ณ ไดโกคุเด็น</text>
+  <text x="358" y="665" class="small">• พลับพลา ทงกู 5 แห่ง (งบข้าวเปลือก):</text>
+  <text x="358" y="682" class="small">  โอมิ (โคคุฟุ–โคกะ–ทารุมิ: 15,000 มัด)</text>
+  <text x="358" y="699" class="small">  + อิเสะ (ซุซุกะ–อิชิชิ: 23,000 มัด)</text>
+  <text x="358" y="716" class="small">• ชำระล้าง มิโซงิ แม่น้ำ 6 สาย (ยามาชิโระ,</text>
+  <text x="358" y="733" class="small">  เซตะ, โคกะ, ซุซุกะ, ชิโมฮิโอ, ทาคิ)</text>
+  <text x="358" y="750" class="small">• ห้ามจุดโคมบูชาดาวเหนือใน คินาอิ–โอมิ–อิเสะ</text>
+
+  <line x1="602" y1="689" x2="630" y2="689" stroke="#1F3A52" stroke-width="2.5" marker-end="url(#arrowNavy)"/>
+
+  <rect x="632" y="608" width="248" height="162" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="756" y="628" text-anchor="middle" class="bodyBold" style="fill:#2D5A3C;">3. พันธกิจพิธีในอิเสะ</text>
+  <text x="646" y="648" class="small">• ฐานะ มิตสึเอะชิโระ (ร่างทรงต่างพระองค์)</text>
+  <text x="646" y="665" class="small">• มหาพิธี ซันจิมัตสึริ (มิ.ย., ก.ย., ธ.ค.):</text>
+  <text x="646" y="682" class="small">  วันที่ 15 ริคีวอิน → 16 เกกู (แจกทานคนจน)</text>
+  <text x="646" y="699" class="small">  → 17 ข้าม มิโมะซุโซะงาวะ สักการะ ไนกู</text>
+  <text x="646" y="716" class="small">• คิเน็นไซ &amp; นีนานเมไซ: ถวายเครื่องพลี</text>
+  <text x="646" y="733" class="small">  115 ศาล (17 ในไซกู + 98 ในทาเกะ–วาตาไร)</text>
+  <text x="646" y="750" class="small">• ใช้อิมิโคโตบะ 16 คำเคร่งครัด</text>
+
+  <line x1="882" y1="689" x2="910" y2="689" stroke="#1F3A52" stroke-width="2.5" marker-end="url(#arrowNavy)"/>
+
+  <rect x="912" y="608" width="224" height="162" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="1024" y="628" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">4. การเสื่อมสลาย ศต. 11–14</text>
+  <text x="926" y="648" class="small">• ค.ศ. 1031: เจ้าหญิง จูชิ ประทับทรงตำหนิ</text>
+  <text x="926" y="665" class="small">  ไซชุ โอนาคาโตมิ ซุเกะจิกะ</text>
+  <text x="926" y="682" class="small">• ค.ศ. 1264–1272: หลังเจ้าหญิง ไคชิ</text>
+  <text x="926" y="699" class="small">  ตำหนักกลายเป็นทุ่งนา (ซากะ จูบุตสึ 1342;</text>
+  <text x="926" y="716" class="small">  คาซันอิน นางาจิกะ 1418)</text>
+  <text x="926" y="735" class="bodyBold" style="fill:#8B261D;">• สิ้นสุดถาวรหลังเจ้าหญิง โชชิ</text>
+  <text x="926" y="752" class="small">  ในรัชสมัยจักรพรรดิโกะ-ไดโงะ</text>
+
+  <text x="42" y="810" class="small">แหล่งข้อมูล: ch08_sec03 — Engishiki kan 5 (927); Enomura (2007, 2010); Meiwa Town (2025); Suzuki (2023); Tasaka (2014); Xiao Yue (2018); Yoshino (1975) [1]–[8]</text>
+</svg>

@@ -1,0 +1,26 @@
+{
+  "lab": "Lab 01 - PDF Four-Type Triage",
+  "files": [
+    {
+      "filename": "sample_native_clean.pdf",
+      "expected_type": "Type A (Native Clean Unicode)",
+      "expected_action": "DIRECT_TEXT_EXTRACT",
+      "embedded_images": 0,
+      "rationale": "Clean text stream with valid ToUnicode / WinAnsi mapping; no mojibake or PUA artifacts."
+    },
+    {
+      "filename": "sample_broken_cmap_sim.pdf",
+      "expected_type": "Type B (Broken CMap / Legacy PUA)",
+      "expected_action": "FORCE_RASTERIZE_300DPI_AND_OCR",
+      "embedded_images": 0,
+      "rationale": "Simulates legacy Thai PDF where copied text turns into mojibake ('µÑÇÍÑ¡ÉÃ ¾.È. 2545'). Text layer MUST be discarded and rasterized at >= 300 DPI."
+    },
+    {
+      "filename": "sample_scanned_raster_sim.pdf",
+      "expected_type": "Type C (Scanned/Image)",
+      "expected_action": "RENDER_AND_OCR",
+      "embedded_images": 1,
+      "rationale": "Zero embedded Unicode characters; contains an embedded RGB raster image object only."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+    <Creator>Hemrangsri Teaching Lab 03</Creator>
+    <Created>2026-11-25T10:00:00Z</Created>
+    <LastChange>2026-11-25T10:00:00Z</LastChange>
+  </Metadata>
+  <Page imageFilename="sample_archival_folio.svg" imageWidth="1000" imageHeight="560">
+    <ReadingOrder>
+      <OrderedGroup id="ro_1">
+        <RegionRefIndexed index="0" regionRef="r_running"/>
+        <RegionRefIndexed index="1" regionRef="r_num"/>
+        <RegionRefIndexed index="2" regionRef="r_main"/>
+        <RegionRefIndexed index="3" regionRef="r_margin"/>
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="r_running" custom="structure {type:RunningTitleZone;}">
+      <Coords points="200,54 660,54 660,90 200,90"/>
+      <TextLine id="l_run1" custom="structure {type:HeadingLine;}">
+        <Coords points="210,58 650,58 650,86 210,86"/>
+        <Baseline points="210,80 650,80"/>
+        <TextEquiv><Unicode>ตำนานเมืองตัวอย่าง เล่มที่ ๒</Unicode></TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="r_num" custom="structure {type:NumberingZone;}">
+      <Coords points="810,54 950,54 950,90 810,90"/>
+      <TextLine id="l_num1" custom="structure {type:DefaultLine;}">
+        <Coords points="815,58 945,58 945,86 815,86"/>
+        <Baseline points="815,80 945,80"/>
+        <TextEquiv><Unicode>หน้า กา / 2r</Unicode></TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="r_main" custom="structure {type:MainZone;}">
+      <Coords points="145,110 955,110 955,500 145,500"/>
+      <TextLine id="l_m1" custom="structure {type:DefaultLine;}">
+        <Coords points="168,132 775,132 775,172 168,172"/>
+        <Baseline points="168,166 775,166"/>
+        <TextEquiv><Unicode>๑. ศุภมัสดุ พระพุทธศักราช ๒๔๕๐ พะญาเจ้าเมืองเสด็จ</Unicode></TextEquiv>
+      </TextLine>
+      <TextLine id="l_m2" custom="structure {type:DefaultLine;}">
+        <Coords points="168,212 760,212 760,252 168,252"/>
+        <Baseline points="168,246 760,246"/>
+        <TextEquiv><Unicode>ทรงพระราชดำริว่า คำว่า บ่มิ ควรละเลยการอนุรักษ์</Unicode></TextEquiv>
+      </TextLine>
+      <TextLine id="l_m3" custom="structure {type:InterlinearLine;}">
+        <Coords points="275,264 510,264 510,296 275,296"/>
+        <Baseline points="275,290 510,290"/>
+        <TextEquiv><Unicode>(คำแทรก: เทียบฉบับสมุดไทยขาว)</Unicode></TextEquiv>
+      </TextLine>
+      <TextLine id="l_m4" custom="structure {type:DefaultLine;}">
+        <Coords points="168,358 455,358 455,396 168,396"/>
+        <Baseline points="168,391 455,391"/>
+        <TextEquiv><Unicode>จึงให้คัดลอกพระอัยการไว้</Unicode></TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="r_margin" custom="structure {type:MarginTextZone;}">
+      <Coords points="30,110 125,110 125,470 30,470"/>
+      <TextLine id="l_marg1" custom="structure {type:DefaultLine;}">
+        <Coords points="40,150 115,150 115,230 40,230"/>
+        <Baseline points="45,220 110,220"/>
+        <TextEquiv><Unicode>หมายเหตุ: สอบทานแล้ว</Unicode></TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <UnknownRegion id="r_dmg1" custom="structure {type:DamageZone:hole;}">
+      <Coords points="486,341 554,341 554,409 486,409"/>
+    </UnknownRegion>
+    <GraphicRegion id="r_stamp1" custom="structure {type:StampZone;}">
+      <Coords points="799,384 891,384 891,476 799,476"/>
+    </GraphicRegion>
+  </Page>
+</PcGts>

@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" width="1200" height="820">
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C89B3C"/>
+      <stop offset="100%" stop-color="#9A7222"/>
+    </linearGradient>
+    <linearGradient id="crimsonGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B261D"/>
+      <stop offset="100%" stop-color="#6B1A13"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9A7222"/>
+    </marker>
+    <marker id="arrowNavy" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1F3A52"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#8B261D"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 23px; font-weight: 700; fill: #1F2421; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13.5px; font-weight: 500; fill: #554D3E; }
+    .secTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 15.5px; font-weight: 700; fill: #1F2421; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 700; fill: #26221C; }
+    .body { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 400; fill: #332E27; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 11px; font-weight: 400; fill: #595248; }
+    .badge { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 11.5px; font-weight: 700; fill: #FFFFFF; }
+  </style>
+
+  <rect width="1200" height="820" fill="url(#bgGrad)"/>
+  <rect x="24" y="20" width="1152" height="780" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="24" y="20" width="1152" height="74" rx="10" fill="#6E4E1B"/>
+  <text x="50" y="52" class="title" style="fill:#FAF7F0;">แผนผัง 4.2: สะพานอุจิบาชิ วงจรชีวิตไม้ 60 ปี และกลไก "ชิกิเน็นเซ็งงู" (式年遷宮) สู่ครั้งที่ 63</text>
+  <text x="50" y="75" class="subtitle" style="fill:#F2E3C6;">เส้นทางเสาเอก *มุนาโมจิบาชิระ* (20+20+20 ปี), การจัดสรรไม้เก่า *โคไซ* 1/3–1/3–1/3, และองค์กรช่าง *มิยาดาอิกุ*</text>
+
+  <!-- Section 1: 60-Year Sacred Timber Circulation -->
+  <rect x="48" y="114" width="1104" height="220" rx="8" fill="#FFFFFF" stroke="#8B261D" stroke-width="1.8" filter="url(#shadow)"/>
+  <text x="68" y="142" class="secTitle" style="fill:#8B261D;">1. วงจรชีวิตไม้ศักดิ์สิทธิ์ 60 ปี (เสา *มุนาโมจิบาชิระ*) และมิติของสะพานอุจิบาชิ</text>
+
+  <!-- Stage 1 -->
+  <rect x="68" y="160" width="310" height="112" rx="7" fill="#FFF8F5" stroke="#8B261D" stroke-width="1.8"/>
+  <rect x="68" y="160" width="310" height="26" rx="6" fill="#8B261D"/>
+  <text x="223" y="178" text-anchor="middle" class="badge">ช่วงที่ 1 (ปีที่ 1–20): พระมหาวิหารโชเด็น</text>
+  <text x="82" y="206" class="bodyBold">เสาเอก *มุนาโมจิบาชิระ* (棟持柱)</text>
+  <text x="82" y="226" class="body">รองรับอกไก่ด้านนอกทั้งฝั่งไนกูและเกกู</text>
+  <text x="82" y="244" class="body">หลังครบ 20 ปี พิธี *เซ็งเงียว* จะรื้อถอน</text>
+  <text x="82" y="262" class="small">เพื่อส่งมอบเข้าสู่วงจรการใช้งานระยะที่สอง</text>
+
+  <line x1="378" y1="216" x2="416" y2="216" stroke="#9A7222" stroke-width="2.5" marker-end="url(#arrowGold)"/>
+
+  <!-- Stage 2 -->
+  <rect x="418" y="160" width="340" height="112" rx="7" fill="#FAF5EA" stroke="#C89B3C" stroke-width="1.8"/>
+  <rect x="418" y="160" width="340" height="26" rx="6" fill="#C89B3C"/>
+  <text x="588" y="178" text-anchor="middle" class="badge">ช่วงที่ 2 (ปีที่ 21–40): โทริอิสะพานอุจิบาชิ</text>
+  <text x="432" y="206" class="bodyBold">เสาโทริอิสูง **7.44 ม.** หัว–ท้ายสะพาน</text>
+  <text x="432" y="226" class="body">ฝั่งนอก (เกกู) และฝั่งใน (ไนกู) ใช้เสาจาก</text>
+  <text x="432" y="244" class="body">พระตำหนักเก่า; ตัวสะพานยาว **101.8 ม.** กว้าง **8.4 ม.**</text>
+  <text x="432" y="262" class="small">พื้นไม้ฮิโนกิ + เสาตอม่อไม้เคยากิ + *กิโบชิ* 16 หัว</text>
+
+  <line x1="758" y1="216" x2="796" y2="216" stroke="#1F3A52" stroke-width="2.5" marker-end="url(#arrowNavy)"/>
+
+  <!-- Stage 3 -->
+  <rect x="798" y="160" width="334" height="112" rx="7" fill="#F4F7FA" stroke="#1F3A52" stroke-width="1.8"/>
+  <rect x="798" y="160" width="334" height="26" rx="6" fill="#1F3A52"/>
+  <text x="965" y="178" text-anchor="middle" class="badge">ช่วงที่ 3 (ปีที่ 41–60): โทริอิเส้นทางอิเสะ</text>
+  <text x="812" y="206" class="bodyBold">ประตูเขตแดนศักดิ์สิทธิ์สู่นครอิเสะ</text>
+  <text x="812" y="226" class="body">• เสาทิศใน $\rightarrow$ **เซกิ โนะ โออิวาเกะ** (ซุซุกะ)</text>
+  <text x="812" y="244" class="body">• เสาทิศนอก $\rightarrow$ **ชิจิริ โนะ วาตาชิ** (คุวานะ)</text>
+  <text x="812" y="262" class="small">นับแต่ปี 1949 สะพานสร้างใหม่ล่วงหน้า *เซ็นเงียว* 4 ปี</text>
+
+  <text x="68" y="302" class="bodyBold">การจัดสรรไม้เก่าทั้งหมด (*โคไซ* — Utsuno 2009): 1/3 มอบให้ศาลเจ้าทั่วประเทศ (รวมถึงฟื้นฟูภัยพิบัติโอกุชิริ 1993 และฮันชิน 1995)</text>
+  <text x="68" y="320" class="body">| 1/3 ใช้บูรณะศาลบริวาร ~80 หลังในเครือจิงงู | 1/3 ผุพังจากส่วนฝังดิน/ตากแดดฝน</text>
+
+  <!-- Section 2 Left: Quantitative Engineering Metrics & Kōdenchi -->
+  <rect x="48" y="352" width="540" height="426" rx="8" fill="#FFFFFF" stroke="#2D5A3C" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="48" y="352" width="540" height="30" rx="7" fill="#2D5A3C"/>
+  <text x="318" y="372" text-anchor="middle" class="boxTitle">2. สถิติวิศวกรรมไม้ 80,000 ชิ้น และพื้นที่คู่ขนาน *โคเด็นจิ*</text>
+
+  <rect x="68" y="396" width="500" height="122" rx="6" fill="#F2F7F4" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="82" y="418" class="bodyBold" style="fill:#1E4029;">มาตราส่วนการก่อสร้างครั้งที่ 62 (Uneno 2007; Utsuno 2009):</text>
+  <text x="82" y="438" class="body">• พื้นที่ *โคเด็นจิ* (古殿地 - แปลงคู่ขนานตะวันออก-ตะวันตก): ~**7,000 ตร.ม.**</text>
+  <text x="82" y="456" class="body">• ซุงฮิโนกิรวม: ปรับจาก 10,000 ลบ.ม. เหลือ **8,000–8,500 ลบ.ม.** (~**10,000 ต้น**)</text>
+  <text x="82" y="474" class="body">• สัดส่วนป่า *คีวอิกิริน*: ~**25% (1 ใน 4)** จากป่าปลูกตั้งแต่ปลายยุคไทโช</text>
+  <text x="82" y="492" class="body">• ชิ้นส่วนประกอบ: กว่า **80,000 ชิ้น** (ไร้ตะปูเหล็ก) + หญ้าคา **23,000 มัด**</text>
+  <text x="82" y="510" class="small">• 8 ขั้นตอน: *ซุมิงาเคะ* $\rightarrow$ ผ่าแกน *เซะวาริ* $\rightarrow$ ผึ่ง $\rightarrow$ แบบ 1:1 $\rightarrow$ *คิริกุมิ* $\rightarrow$ กบไสมือ</text>
+
+  <!-- Kodenchi Flip-Flop Graphic -->
+  <rect x="68" y="532" width="500" height="114" rx="6" fill="#FAF5EA" stroke="#C89B3C" stroke-width="1.2"/>
+  <text x="82" y="554" class="bodyBold" style="fill:#8B651A;">กลไกสลับพื้นที่คู่ขนาน (*มิชิคิจิ* — ตะวันออก ↔ ตะวันตก ทุก 20 ปี):</text>
+  <rect x="92" y="568" width="190" height="58" rx="5" fill="#FFFFFF" stroke="#8B261D" stroke-width="1.8"/>
+  <text x="187" y="592" text-anchor="middle" class="bodyBold">ฝั่งเก่า (旧殿地 / 古殿地)</text>
+  <text x="187" y="612" text-anchor="middle" class="small">รื้อวิหาร + เก็บเสาใจกลางใต้ *โออิยะ*</text>
+
+  <path d="M 288 590 L 348 590" stroke="#8B261D" stroke-width="2.5" marker-end="url(#arrowRed)"/>
+  <path d="M 348 606 L 288 606" stroke="#2D5A3C" stroke-width="2.5" marker-end="url(#arrowNavy)"/>
+  <text x="318" y="582" text-anchor="middle" class="small" style="font-weight:700;">20 ปี</text>
+
+  <rect x="354" y="568" width="190" height="58" rx="5" fill="#FDF2F0" stroke="#2D5A3C" stroke-width="1.8"/>
+  <text x="449" y="592" text-anchor="middle" class="bodyBold">ฝั่งใหม่ (新御敷地)</text>
+  <text x="449" y="612" text-anchor="middle" class="small">สร้างวิหารใหม่ + พิธี *เซ็นเงียว โนะ งิ*</text>
+
+  <rect x="68" y="660" width="500" height="102" rx="6" fill="#FDF8EE" stroke="#6E5A3E" stroke-width="1.2"/>
+  <text x="82" y="682" class="bodyBold">องค์กรช่าง *มิยาดาอิกุ* &amp; การสืบทอดรุ่น (Hamashima 2001–2005; Utsuno 2009):</text>
+  <text x="82" y="702" class="body">• ยุคกลาง: สำนัก *ซาคุโชะ–โคซาคุโชะ* และระบบรับเหมา *อุเกะยะ–อุเกะโค* (ไนกู 44 / เกกู 33 คน)</text>
+  <text x="82" y="720" class="body">• ปัจจุบัน: หลัก *"มิยะซึกุริ วะ ฮิโตะซึกุริ"* และ *"คิงุมิ–ฮิโตะกุมิ–โคโคโระกุมิ"*</text>
+  <text x="82" y="738" class="small">• ช่างรุ่นเยาว์ $\rightarrow$ รุ่นกลาง $\rightarrow$ หัวหน้าช่าง (*โทเรียว*) ถ่ายทอดทักษะเข้าเดือยไม้จากรุ่นสู่รุ่น</text>
+
+  <!-- Section 3 Right: 8-Year 33-Ritual Timeline (63rd Sengū 2025-2033) -->
+  <rect x="612" y="352" width="540" height="426" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="612" y="352" width="540" height="30" rx="7" fill="#1F3A52"/>
+  <text x="882" y="372" text-anchor="middle" class="boxTitle">3. ไทม์ไลน์ 8 ปี 33 พิธีกรรม: การเตรียมงานครั้งที่ 63 (ค.ศ. 2025–2033)</text>
+
+  <!-- Timeline Vertical Spine -->
+  <line x1="654" y1="406" x2="654" y2="754" stroke="#9A7222" stroke-width="3"/>
+
+  <circle cx="654" cy="418" r="8" fill="#8B261D"/>
+  <text x="676" y="422" class="bodyBold" style="fill:#8B261D;">พ.ค.–มิ.ย. 2025: ระยะที่ 1 — เริ่มตัดไม้ศักดิ์สิทธิ์</text>
+  <text x="676" y="440" class="body">*ยามางูจิไซ* (山口祭), *โคโนะโมโตะไซ*, *มิโซมะฮาจิเมะไซ* ตัดไม้</text>
+  <text x="676" y="456" class="small">*มิฮิชิโรงิ* ด้วยเทคนิค *มิตสึโองิริ* ณ ป่าคิโซะและอุระคิโซะ</text>
+
+  <circle cx="654" cy="492" r="8" fill="#C89B3C"/>
+  <text x="676" y="496" class="bodyBold">เม.ย.–ก.ค. 2026 &amp; พ.ค.–ก.ค. 2027: *โคซึกุริ* &amp; *โอคิฮิกิ*</text>
+  <text x="676" y="514" class="body">*โคซึกุริฮาจิเมะไซ* และขบวนชักลากซุงชุมชน *โอคิฮิกิ* 2 ปีซ้อน</text>
+  <text x="676" y="530" class="small">(ไนกู: ลากทางน้ำ *คาวาบิกิ* บนอิซุซุ / เกกู: ลากทางบก *โอกาบิกิ*)</text>
+
+  <circle cx="654" cy="566" r="8" fill="#2D5A3C"/>
+  <text x="676" y="570" class="bodyBold">ค.ศ. 2028–2029: สถาปนาเสา-ประกอบโครง &amp; ฉลองสะพานอุจิบาชิ</text>
+  <text x="676" y="588" class="body">พิธี *ริตสึจูไซ*, *โจโตไซ* ยกอกไก่, และ *อุจิบาชิ วาตาริโซเมะ* (2029)</text>
+  <text x="676" y="604" class="small">ล่วงหน้าพิธีอัญเชิญเทพเจ้า 4 ปีเต็ม พร้อมเริ่มสร้าง *องโชโซคุ ชินโป*</text>
+
+  <circle cx="654" cy="640" r="8" fill="#1F3A52"/>
+  <text x="676" y="644" class="bodyBold">ค.ศ. 2032–ฤดูใบไม้ผลิ 2033: ตกแต่ง–ปูกรวด *ชิราอิชิโมจิ*</text>
+  <text x="676" y="662" class="body">พิธี *ชินจิน โนะ งิ*, *โกะโชโซคุ ชินโป โทคุโก*, และชาวเมืองปูกรวดขาว</text>
+
+  <circle cx="654" cy="702" r="9" fill="#8B261D"/>
+  <text x="676" y="706" class="bodyBold" style="fill:#8B261D;">ฤดูใบไม้ร่วง ค.ศ. 2033: *เซ็นเงียว โนะ งิ* (遷御の儀)</text>
+  <text x="676" y="724" class="body">อัญเชิญเทพเจ้าสู่พระวิหารหลังใหม่ทั้งไนกู–เกกู ตามด้วย 14 เบ็ตสึงู</text>
+  <text x="676" y="742" class="small">ทฤษฎีรอบ 20 ปี (Ono 2025): ผสานแนวคิดปฏิทิน *ซาคุตันอุสุย* (19 ปี) + กฎ *โซโคเรียว*</text>
+</svg>

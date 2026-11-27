@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#8B261D"/>
+    </marker>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9A7222"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 21px; font-weight: 700; fill: #FAF7F0; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 500; fill: #E3ECF2; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 700; fill: #26221C; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 10.6px; font-weight: 400; fill: #595248; }
+  </style>
+
+  <rect width="1200" height="840" fill="url(#bgGrad)"/>
+  <rect x="20" y="18" width="1160" height="804" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="1160" height="70" rx="10" fill="#1F3A52"/>
+  <text x="46" y="48" class="title">แผนผัง 8.1: การเปลี่ยนดุลอำนาจนักบวชในศตวรรษที่ 11 — จาก ริคีวอิน สู่ "ไซชุกุดาชิบูมิ" และ "คีวโจ"</text>
+  <text x="46" y="70" class="subtitle">หลักฐานโบราณเอกสารวิทยาปี ค.ศ. 1056–1145 ที่ปรับแก้ทฤษฎี "เนงิ-โจ" (Hiki 2025), การแบ่งงาน ยามางูจิ (2018), โกะงัง (Ito 2024), และอัตรา เนงิ</text>
+
+  <!-- Top Left: Ritsuryō Functional Separation (Yamaguchi 2018) -->
+  <rect x="42" y="106" width="546" height="330" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="106" width="546" height="34" rx="7" fill="#1F3A52"/>
+  <text x="315" y="128" text-anchor="middle" class="boxTitle">1. สองขั้วหน้าที่ในยุคริตสึเรียว: บริหารรวม vs เชี่ยวชาญพิธีกรรม (Yamaguchi 2018)</text>
+
+  <rect x="60" y="156" width="246" height="176" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="183" y="176" text-anchor="middle" class="bodyBold" style="fill:#1F3A52;">ฝ่ายข้าราชการส่วนกลาง (統括行政職)</text>
+  <text x="74" y="196" class="bodyBold">• ไซชุ (祭主 — โอนากาโตมิ / ฟุจินามิ)</text>
+  <text x="74" y="213" class="small">  ประจำกรม จิงงิคัง ในเกียวโต</text>
+  <text x="74" y="232" class="bodyBold">• ไดกูจิ / ไดจิงงูจิ (ระดับ โชโรคุอิ):</text>
+  <text x="74" y="249" class="small">  ประจำ ริคีวอิน (เซโจ); ร่วม 6 พิธี/ปี</text>
+  <text x="74" y="266" class="small">  (เฉพาะภาค โฮเฮ ไม่ร่วม โอมิเคะ)</text>
+  <text x="74" y="283" class="small">• 5 หน้าที่: โนริโตะ, ถวาย ทามางูชิ ก่อนเนงิ,</text>
+  <text x="74" y="300" class="small">  ตรวจเปิดโชเด็น, นำเซ็นเงียว, เก็บกุญแจ มิคางิ</text>
+  <text x="74" y="317" class="small">• พัฒนาจาก ชินงุซึคาสะ → ไดจิงงูจิ (817/821)</text>
+
+  <rect x="324" y="156" width="246" height="176" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="447" y="176" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">นักบวชประจำถิ่น (祭祀専門職)</text>
+  <text x="338" y="196" class="bodyBold">• เนงิ (พำนักประจำในเขตศาลตลอดชีพ):</text>
+  <text x="338" y="213" class="small">  ไนกู: อาราคิดะ (จุชิจิอิ) | เกกู: วาตาไร (โชฮาจิอิ)</text>
+  <text x="338" y="232" class="bodyBold">• กนเนงิ (เดิม เนงิได) &amp; ชินนิง:</text>
+  <text x="338" y="249" class="small">  ขยายตัวในยุคกลางคุม มิคุริยะ &amp; ออนชิ</text>
+  <text x="338" y="268" class="bodyBold">• โออุจินโดะ, โชอุจินโดะ &amp; โมโนอิมิ:</text>
+  <text x="338" y="285" class="small">  ถือศีล อิมิบิอิอิกุย ตลอดชีพ (เช่น มิคันนางิ</text>
+  <text x="338" y="302" class="small">  เป่า อุโซะบุกิ &amp; ซาคาโตโกะ โมโนอิมิ)</text>
+  <text x="338" y="319" class="small">• ค.ศ. 804: เป็นผู้ยื่นฎีกา (解) เซ็งงู (Kamo 2016)</text>
+
+  <rect x="60" y="344" width="510" height="78" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1"/>
+  <text x="74" y="364" class="bodyBold" style="fill:#9A7222;">บทลงโทษแยกความรับผิดชอบ (731 vs 791) และสถานะเฉพาะตัว (Ogura 2025):</text>
+  <text x="74" y="382" class="small">• ปี 731 มลทินพิธี: ลงโทษ เนงิ–กุนจิ | ปี 791 ไฟไหม้โชเด็น: ลงโทษทั้งองค์กรลดหลั่น 4 ระดับ</text>
+  <text x="74" y="399" class="small">• อิเสะคือ "ไทฉะ" แห่งเดียวใน ไทโฮริตสึ และเป็น ชินกุง แห่งเดียวที่ยังคงสมรรถนะจริงหลัง ศต. 8</text>
+
+  <!-- Top Right: 10th-11th C Document Revolution (Ito 2024 & Hiki 2025) -->
+  <rect x="612" y="106" width="546" height="330" rx="8" fill="#FFFFFF" stroke="#8B261D" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="612" y="106" width="546" height="34" rx="7" fill="#8B261D"/>
+  <text x="885" y="128" text-anchor="middle" class="boxTitle">2. การเปลี่ยนโครงสร้างเอกสาร &amp; ดุลอำนาจ (Hiki 2025; Ito 2024)</text>
+
+  <rect x="630" y="156" width="510" height="82" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1"/>
+  <text x="644" y="176" class="bodyBold" style="fill:#9A7222;">จุดตั้งต้น ศต. 10: พิธี "โกะงัง" &amp; ไซชุเสด็จอิเสะ (888–1034):</text>
+  <text x="644" y="195" class="small">• Ito (2024): คำว่า โกะงัง (御願 — เดิมใช้ในพุทธ) ทะลวงกรอบ เอ็งงิชิกิ ผ่านการถวาย ชินโป</text>
+  <text x="644" y="212" class="small">  ในสมัยอุดะ–ซุซาคุ (เทชินโคคิ 931; กบฏโชเฮ–เท็นเกียว; เลื่อนยศเนงิ 942)</text>
+  <text x="644" y="229" class="small">• ค.ศ. 1034 (Saitō 2016): ไซชุ ซุเกะจิกะ เดินทางเข้าจำศีลในอิเสะ 7 วัน แทนสวดเฉพาะลาน ไซอิน</text>
+
+  <rect x="630" y="250" width="510" height="172" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.4"/>
+  <text x="644" y="270" class="bodyBold" style="fill:#8B261D;">คดีพิพาท เท็งงิ ค.ศ. 1056–1059 &amp; การทลายทฤษฎี "เนงิ-โจ" (Hiki 2025):</text>
+  <text x="644" y="290" class="small">• ชนวน: ไซชุ นางาซุเกะ (สาย 2-มง) ขัดแย้ง ไดกูจิ คาเนโต (สาย 1-มง — ถูกกักตัวในเกียวโต)</text>
+  <text x="644" y="308" class="small">  ทำให้คาเนโตไม่อาจออก กูจิฟุ ที่ริคีวอินหรือสั่ง จิงงู เคบิอิชิ ด้วยวาจา</text>
+  <text x="644" y="328" class="bodyBold" style="fill:#1F3A52;">• เกิดเอกสารเปลี่ยนผ่าน 2 สาย: กูจิโจเซ็น (1068–กลาง ศต. 12) &amp; ไซชุกุดาชิบูมิ (ค.ศ. 1068)</text>
+  <text x="644" y="346" class="small">  นางาซุเกะใช้ กุดาชิบูมิ ฉบับแรก 1068 (ก่อนปี 1077 ที่เคยเชื่อ) + ติดสินบน โมโรฟุสะ รอดถูกปลด 7 ปี</text>
+  <text x="644" y="366" class="bodyBold" style="fill:#2D5A3C;">• แก้ความเข้าใจเดิม (หักล้าง ทานาฮาชิ &amp; มุราโอกะ): ปี 1039 ยังไม่มี "เนงิ-โจ"!</text>
+  <text x="644" y="384" class="small">  องค์กรท้องถิ่นที่แท้จริงตามเอกสารร่วมสมัยคือ "คีวโจ" (宮庁) ซึ่งเพิ่งก่อตัวใน ทศวรรษ 1130</text>
+  <text x="644" y="401" class="small">  (พบคำว่า คีวโจ ปี ค.ศ. 1130 และ จิงงูโจเซ็น ปี ค.ศ. 1145 กรณี โอบะ มิคุริยะ)</text>
+
+  <!-- Bottom Chart: Growth of Negi Ranks & Shift from Chōban to Ketsuban (Furuya 2014) -->
+  <rect x="42" y="454" width="1116" height="334" rx="8" fill="#FFFFFF" stroke="#2D5A3C" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="454" width="1116" height="34" rx="7" fill="#2D5A3C"/>
+  <text x="600" y="476" text-anchor="middle" class="boxTitle">3. กราฟการขยายอัตราตำแหน่ง เนงิ (ค.ศ. 690–1304) และการเปลี่ยนจากเวร โจบัง สู่ระบบผลัดเวร เค็ตสึบัง (Furuya 2014)</text>
+
+  <!-- Chart Axes -->
+  <line x1="120" y1="710" x2="720" y2="710" stroke="#554D3E" stroke-width="1.8"/>
+  <line x1="120" y1="518" x2="120" y2="710" stroke="#554D3E" stroke-width="1.8"/>
+  <line x1="120" y1="538" x2="720" y2="538" stroke="#E0D8C8" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="112" y="542" text-anchor="end" class="small">10 คน</text>
+  <line x1="120" y1="624" x2="720" y2="624" stroke="#E0D8C8" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="112" y="628" text-anchor="end" class="small">5 คน</text>
+  <text x="112" y="714" text-anchor="end" class="small">0</text>
+
+  <!-- Bars (Scale: 10 = 172px -> 17.2px per Negi) -->
+  <!-- Temmu (~690): 1 -> h=17 -->
+  <rect x="150" y="693" width="60" height="17" rx="3" fill="#554D3E"/>
+  <text x="180" y="685" text-anchor="middle" class="bodyBold">1 คน</text>
+  <text x="180" y="728" text-anchor="middle" class="small">สมัยเท็มมุ</text>
+  <text x="180" y="742" text-anchor="middle" class="small">(ศาลละ 1)</text>
+
+  <!-- 950 CE: 2 -> h=34 -->
+  <rect x="245" y="676" width="60" height="34" rx="3" fill="#2F6F8F"/>
+  <text x="275" y="668" text-anchor="middle" class="bodyBold" style="fill:#2F6F8F;">2 คน</text>
+  <text x="275" y="728" text-anchor="middle" class="small">ค.ศ. 950</text>
+  <text x="275" y="742" text-anchor="middle" class="small">(เกกูก่อน)</text>
+
+  <!-- 1006 CE: 6 -> h=103 -->
+  <rect x="340" y="607" width="60" height="103" rx="3" fill="#2F6F8F"/>
+  <text x="370" y="599" text-anchor="middle" class="bodyBold" style="fill:#2F6F8F;">6 คน</text>
+  <text x="370" y="728" text-anchor="middle" class="small">ค.ศ. 1006</text>
+  <text x="370" y="742" text-anchor="middle" class="small">(ทั้งสองศาล)</text>
+
+  <!-- 1135 CE: 7 -> h=120 -->
+  <rect x="435" y="590" width="60" height="120" rx="3" fill="#9A7222"/>
+  <text x="465" y="582" text-anchor="middle" class="bodyBold" style="fill:#9A7222;">7 คน</text>
+  <text x="465" y="728" text-anchor="middle" class="small">ค.ศ. 1135</text>
+  <text x="465" y="742" text-anchor="middle" class="small">(รับ คีวโจ)</text>
+
+  <!-- 1221 CE: 8 -> h=138 -->
+  <rect x="530" y="572" width="60" height="138" rx="3" fill="#8B261D"/>
+  <text x="560" y="564" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">8 คน</text>
+  <text x="560" y="728" text-anchor="middle" class="small">ค.ศ. 1221</text>
+  <text x="560" y="742" text-anchor="middle" class="small">(คามาคุระ)</text>
+
+  <!-- 1304 - Meiji: 10 -> h=172 -->
+  <rect x="625" y="538" width="60" height="172" rx="3" fill="#2D5A3C"/>
+  <text x="655" y="530" text-anchor="middle" class="bodyBold" style="fill:#2D5A3C;">10 คน</text>
+  <text x="655" y="728" text-anchor="middle" class="small">1304–เมจิ</text>
+  <text x="655" y="742" text-anchor="middle" class="small">(คงที่)</text>
+
+  <!-- Right explanation panel inside bottom box -->
+  <rect x="750" y="508" width="388" height="260" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="766" y="530" class="bodyBold" style="fill:#2D5A3C;">เหตุแห่งการขยายตัว &amp; การเปลี่ยนระบบเวร:</text>
+  <text x="766" y="550" class="small">• ค.ศ. 950 เกกูเพิ่มเป็น 2 คนก่อน (วาตาไร มาซาคาเซะ)</text>
+  <text x="766" y="567" class="small">  เพราะภาระพิธี อาซายุ โอมิเคะ ทุกเช้าค่ำ</text>
+  <text x="766" y="586" class="small">• แรงผลักดันหลัก: ความกังวลต่อการสูญเสียสิทธิ์สืบทอด</text>
+  <text x="766" y="603" class="small">  ตำแหน่งก่อนตาย (โจโฮะ) ในตระกูลสายตรง (จูไดกะ)</text>
+  <text x="766" y="622" class="bodyBold" style="fill:#8B261D;">• ยุคโจเรียคุ (ค.ศ. 1077–1081): เปลี่ยนเวรประจำ</text>
+  <text x="766" y="639" class="bodyBold" style="fill:#8B261D;">  จากเวรทุกวัน (โจบัง) → ผลัดเวร (เค็ตสึบัง)</text>
+  <text x="766" y="658" class="small">• ผลพลอยได้ทางภูมิปัญญา: ปลดปล่อยเวลาให้คณะ เนงิ</text>
+  <text x="766" y="675" class="small">  พัฒนากวีนิพนธ์ วากะ (เช่น อาราคิดะ ทาคาโนริ ค.ศ. 1077–</text>
+  <text x="766" y="692" class="small">  1138 ใน มิโมะซุโซะ วากาชู) ปูทางสู่วิชา อิเสะชินโต</text>
+  <text x="766" y="712" class="small">• ขณะที่ ไซชุ เข้าแทรกผ่าน กุดาชิบูมิ จนนำไปสู่สมดุล</text>
+  <text x="766" y="729" class="small">  ท้องถิ่น (คีวโจ)–ส่วนกลาง (ไซชุ) ในยุคกลาง</text>
+
+  <text x="42" y="810" class="small">แหล่งข้อมูล: ch08_sec01 — Jingū Shichō (2026); Hiki (2025); Okada et al. (2016); Furuya (2014); Ito (2024); Ogura (2025); Yamaguchi (2018); Tsuda (1993) [1]–[11]</text>
+</svg>

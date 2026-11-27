@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C89B3C"/>
+      <stop offset="100%" stop-color="#9A7222"/>
+    </linearGradient>
+    <linearGradient id="crimsonGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B261D"/>
+      <stop offset="100%" stop-color="#6B1A13"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9A7222"/>
+    </marker>
+    <marker id="arrowNavy" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1F3A52"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#8B261D"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 23px; font-weight: 700; fill: #1F2421; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13.5px; font-weight: 500; fill: #554D3E; }
+    .secTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 15.5px; font-weight: 700; fill: #1F2421; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 700; fill: #26221C; }
+    .body { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 400; fill: #332E27; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 11px; font-weight: 400; fill: #595248; }
+    .badge { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 11.5px; font-weight: 700; fill: #FFFFFF; }
+  </style>
+
+  <rect width="1200" height="840" fill="url(#bgGrad)"/>
+  <rect x="24" y="20" width="1152" height="800" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="24" y="20" width="1152" height="74" rx="10" fill="#2D5A3C"/>
+  <text x="50" y="52" class="title" style="fill:#FAF7F0;">แผนผัง 6.3: เครือข่ายนิเวศเศรษฐกิจพึ่งพาตนเอง "โกะเรียวจิ" (御料地) สู่สำรับเครื่องเสวย *ชินเซ็น* (神饌)</text>
+  <text x="50" y="75" class="subtitle" style="fill:#CBE0D0;">สายส่งวัตถุดิบศักดิ์สิทธิ์จากคุสุเบะ, ฟุตามิ, คุซากิ, ชิโนะจิมะ, เมวะ, และมัตสึซากะ สู่โรงครัว *อิมิบิยาเด็น* และ *มิเคเด็น* ณ เกกู</text>
+
+  <!-- 6 Supply Nodes on Left & Right flowing to Center Gekū -->
+  <!-- Node 1: Kusube Shinden -->
+  <rect x="48" y="114" width="350" height="148" rx="8" fill="#FFFFFF" stroke="#2D5A3C" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="48" y="114" width="350" height="28" rx="7" fill="#2D5A3C"/>
+  <text x="223" y="133" text-anchor="middle" class="boxTitle">1. นาข้าวศักดิ์สิทธิ์ *จิงงูชินเด็น* (คุสุเบะ, อิเสะ)</text>
+  <text x="64" y="160" class="bodyBold">• พื้นที่: ~3 เฮกตาร์ | ดิน: *ไซริวเคียวกูไรโด*</text>
+  <text x="64" y="178" class="small">  (`細粒強グライ土` — Taniyama 2015)</text>
+  <text x="64" y="196" class="body">• พันธุ์ข้าว: เจ้า &amp; เหนียว >10 พันธุ์ (รวม *อิเสะฮิคาริ*)</text>
+  <text x="64" y="214" class="body">• พิธีหลัก: *เกชุไซ* (เม.ย.), *โอตาอูเอะ* (พ.ค.), *นุคิโบไซ* (ก.ย.)</text>
+  <text x="64" y="232" class="small">• น้ำชลประทานตรงจากแม่น้ำอิซุซุ (+ *อิโซเบะ โอมิตะ* ที่อิซาวะ)</text>
+  <text x="64" y="248" class="small">• เทียบสมบัติทางกายภาพข้าว (*คาโงฮาชิ* 2019)</text>
+
+  <!-- Node 2: Futami Misono -->
+  <rect x="48" y="278" width="350" height="122" rx="8" fill="#FFFFFF" stroke="#689F38" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="48" y="278" width="350" height="28" rx="7" fill="#689F38"/>
+  <text x="223" y="297" text-anchor="middle" class="boxTitle">2. สวนผักผลไม้ *จิงงูมิโซโนะ* (ฟุตามิ-โจ)</text>
+  <text x="64" y="324" class="bodyBold">• ก่อตั้งปี ค.ศ. 1898 | พื้นที่: ~2 เฮกตาร์</text>
+  <text x="64" y="342" class="body">• ชนิดดิน: *ชูโซริวเคียวกูไรโด* (ดินกเลย์เนื้อหยาบปานกลาง)</text>
+  <text x="64" y="360" class="body">• ผลผลิตปลอดสารเคมี ~**50–100 ชนิด** (รายงานหลัก ~70 ชนิด)</text>
+  <text x="64" y="378" class="small">• เกลือ–พืชผัก–ผลไม้ตามฤดูกาลถวายในพิธี *มิโซโนะไซ* (มี.ค.)</text>
+
+  <!-- Node 3: Mishiohama & Mishioden -->
+  <rect x="48" y="416" width="350" height="156" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="48" y="416" width="350" height="28" rx="7" fill="#1F3A52"/>
+  <text x="223" y="435" text-anchor="middle" class="boxTitle">3. เกลือศักดิ์สิทธิ์ *มิชิโอะฮามะ &amp; มิชิโอะเด็น* (ฟุตามิ)</text>
+  <text x="64" y="462" class="bodyBold">• นาเกลือ *อิริฮามะชิกิ*: **1,200 ตร.ม.** กรองผ่านบ่อ *นุอิ*</text>
+  <text x="64" y="480" class="body">• เก็บใน *มิชิโอะคุมอิเระโชะ* (12 โอ่งฝังดิน) $\rightarrow$ เคี่ยวกระทะ</text>
+  <text x="64" y="498" class="body">  เหล็กใน *มิชิโอะยากิโชะ* (อาราชิโอะ) $\rightarrow$ เผาเป็น **คาตาจิโอะ**</text>
+  <text x="64" y="516" class="body">  (เกลือแท่งทรงสามเหลี่ยมใน *มิชิโอะเด็น* ช่วงฤดูใบไม้ผลิ–ร่วง)</text>
+  <text x="64" y="534" class="small">• อิโนอุเอะ (1976): โรงต้มเกลือพื้นเมืองที่ใช้งานจริงแห่งสุดท้าย</text>
+  <text x="64" y="552" class="small">  (หลังกู้คืนสิทธิ์จากยุคยึดที่ดินเมจิ ค.ศ. 1871–1897)</text>
+
+  <!-- Right Column Nodes 4, 5, 6 -->
+  <!-- Node 4: Meiwa Pottery -->
+  <rect x="802" y="114" width="350" height="148" rx="8" fill="#FFFFFF" stroke="#8B261D" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="802" y="114" width="350" height="28" rx="7" fill="#8B261D"/>
+  <text x="977" y="133" text-anchor="middle" class="boxTitle">4. โรงปั้น *คาวาราเกะ* (มิโนมูระ, อำเภอเมวะ)</text>
+  <text x="818" y="160" class="bodyBold">• ผลผลิต: **60,000–80,000+ ชิ้นต่อปี** (ปั้นแป้นหมุนมือ)</text>
+  <text x="818" y="178" class="body">• ดินเหนียวชั้นล่างในท้องถิ่น (สืบสายเตาโบราณ *มิซุอิเคะ*)</text>
+  <text x="818" y="196" class="body">• ภาชนะดินเผาไม่เคลือบ (*สุยากิ โดกิ / คาวาราเกะ*)</text>
+  <text x="818" y="214" class="body">• หลักบริสุทธิ์: **ใช้แล้วทุบละเอียดคืนสู่ดิน** (เทศกาลใหญ่ไม่ใช้ซ้ำ)</text>
+  <text x="818" y="232" class="small">• รองด้วยใบ *โทคุราเบะ* (ปกติ) และ *อาคาเมงาชิวะ* (*ซันเซ็ทไซ*)</text>
+
+  <!-- Node 5: Kuzaki & Shinojima Seafood -->
+  <rect x="802" y="278" width="350" height="138" rx="8" fill="#FFFFFF" stroke="#2F6F8F" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="802" y="278" width="350" height="28" rx="7" fill="#2F6F8F"/>
+  <text x="977" y="297" text-anchor="middle" class="boxTitle">5. ของทะเลศักดิ์สิทธิ์: คุซากิ (โทบะ) &amp; ชิโนะจิมะ</text>
+  <text x="818" y="324" class="bodyBold">• หอยเป๋าฮื้อ *คุซากิ* (国崎町 — Yano 1990):</text>
+  <text x="818" y="342" class="body">  *มิโทริอาวาบิ* 1,047 พวง + *ทามานุกิอาวาบิ* 336 พวง/ปี</text>
+  <text x="818" y="360" class="small">  + หอยสด 1,380 ตัว + หอยตากแห้งทั้งตัว 238 ตัว/ปี</text>
+  <text x="818" y="380" class="bodyBold">• ปลาไทเกลือเกาะ *ชิโนะจิมะ* (ไอจิ):</text>
+  <text x="818" y="398" class="body">  จัดส่ง ~**500 ตัว/ปี** ด้วยเรือประดับธง *ไทอิจิ โกโย*</text>
+
+  <!-- Node 6: Hatadono & Sakatoko -->
+  <rect x="802" y="432" width="350" height="140" rx="8" fill="#FFFFFF" stroke="#4A2545" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="802" y="432" width="350" height="28" rx="7" fill="#4A2545"/>
+  <text x="977" y="451" text-anchor="middle" class="boxTitle">6. โรงทอผ้า *ฮาตาโดโนะ* &amp; สายสกุล *ซาคาโตคุ*</text>
+  <text x="818" y="478" class="bodyBold">• ศาลทอพระภูษา (เมืองมัตสึซากะ):</text>
+  <text x="818" y="496" class="body">  *คังฮาโตริฮาตาโดโนะ* (ทอผ้าไหม *นิงิตาเอะ* 和妙)</text>
+  <text x="818" y="514" class="body">  *คังโอมิฮาตาโดโนะ* (ทอผ้าป่าน *อาราตาเอะ* 荒妙)</text>
+  <text x="818" y="534" class="body">• สาเก 4 ชนิด (*ชิโรกิ, คุโรกิ, เรชุ, เซชุ*): สืบทอดโดย</text>
+  <text x="818" y="552" class="small">  ช่างหมัก *ซาคาโตโกะ โมโนอิมิ* (สกุล *ซาคาโตคุ* ~100 ครัวเรือน)</text>
+
+  <!-- Arrows into Center -->
+  <line x1="398" y1="188" x2="438" y2="260" stroke="#2D5A3C" stroke-width="2" marker-end="url(#arrowNavy)"/>
+  <line x1="398" y1="339" x2="438" y2="339" stroke="#689F38" stroke-width="2" marker-end="url(#arrowNavy)"/>
+  <line x1="398" y1="485" x2="438" y2="415" stroke="#1F3A52" stroke-width="2" marker-end="url(#arrowNavy)"/>
+  <line x1="802" y1="188" x2="762" y2="260" stroke="#8B261D" stroke-width="2" marker-end="url(#arrowRed)"/>
+  <line x1="802" y1="347" x2="762" y2="347" stroke="#2F6F8F" stroke-width="2" marker-end="url(#arrowNavy)"/>
+  <line x1="802" y1="495" x2="762" y2="415" stroke="#4A2545" stroke-width="2" marker-end="url(#arrowRed)"/>
+
+  <!-- Center Convergence Hub: Imibiyaden & Mikeden -->
+  <rect x="440" y="138" width="320" height="414" rx="10" fill="#FDF8EE" stroke="#9A7222" stroke-width="2.5" filter="url(#shadow)"/>
+  <rect x="440" y="138" width="320" height="34" rx="9" fill="url(#goldGrad)"/>
+  <text x="600" y="160" text-anchor="middle" class="boxTitle">ศูนย์กลางปรุงและถวาย ณ เกกู (外宮)</text>
+
+  <rect x="458" y="188" width="284" height="154" rx="6" fill="#FFFFFF" stroke="#8B261D" stroke-width="1.5"/>
+  <text x="600" y="210" text-anchor="middle" class="secTitle" style="fill:#8B261D;">ก. โรงครัวไฟบริสุทธิ์ *อิมิบิยาเด็น*</text>
+  <text x="470" y="232" class="body">• เริ่ม 05:00 น. (ฤดูหนาว 06:00 น.)</text>
+  <text x="470" y="250" class="body">• จุดไฟ *อิมิบิ* ด้วย *ฮิคิริงิ* (ไม้ *ฮิโนกิ* + *ยามาบิวะ*)</text>
+  <text x="470" y="268" class="body">• น้ำจากบ่อศักดิ์สิทธิ์ *คามิ โนะ มิอิ* (上御井)</text>
+  <text x="470" y="286" class="body">• นึ่ง *โควาเมชิ* ด้วยหม้อ *โคชิกิ* บนเตาไร้ปล่อง</text>
+  <text x="470" y="304" class="body">• ชำระล้างด้วยเกลือที่ *ฮาไรโจ* $\rightarrow$ เบิกทาง *เคฮิตสึ*</text>
+  <text x="470" y="324" class="small">*(คณะปฏิบัติ: เนงิ 1, กนเนงิ 1, คุโช 1, ชุสึชิ 2)*</text>
+
+  <line x1="600" y1="342" x2="600" y2="372" stroke="#8B261D" stroke-width="2.5" marker-end="url(#arrowRed)"/>
+
+  <rect x="458" y="376" width="284" height="160" rx="6" fill="#FFFFFF" stroke="#2D5A3C" stroke-width="1.5"/>
+  <text x="600" y="398" text-anchor="middle" class="secTitle" style="fill:#1E4029;">ข. หอถวายพระกระยาหาร *มิเคเด็น*</text>
+  <text x="470" y="420" class="bodyBold">• *ฮิโกโตะ อาซายุ โอมิเคะไซ* (~1,500 ปี):</text>
+  <text x="470" y="438" class="body">  ถวายวันละ 2 มื้อ (**08:00 / 16:00**, หนาว 09:00/15:00)</text>
+  <text x="470" y="456" class="body">• แด่เทพ 5 องค์: อามาเตราซุ, โทโยอูเกะ, และ</text>
+  <text x="470" y="474" class="body">  เทพองค์ร่วม 3 องค์ (และศาลแยกทั้งปวง)</text>
+  <text x="470" y="494" class="body">• *ยุยคิ โนะ โอมิเคะ* (22:00 / 02:00 น.): ~30 รายการ</text>
+  <text x="470" y="514" class="small">*(ตระกูลมิคุริยะตะวันออกยุคกลาง: Komiyama 2026)*</text>
+
+  <!-- Bottom Analytical Panel -->
+  <rect x="48" y="592" width="1104" height="186" rx="8" fill="#FFFFFF" stroke="#6E5A3E" stroke-width="1.8" filter="url(#shadow)"/>
+  <text x="68" y="620" class="secTitle">ความเชื่อมโยงทางนิเวศวิทยา–มานุษยวิทยาอาหารและเศรษฐกิจภูมิภาค (Ase 1917; Kogakkan 1981; Yoshino 1976; Komiyama 2026)</text>
+  <text x="68" y="644" class="body">1. **การจำแนก *ชินเซ็น* (神饌) vs *เฮฮาคุ* (幣帛):** เอกสารคัมภีร์โบราณ (Kōgakkan 1981; Sano 2017) แยกอาหารที่ปรุงสุก–ดิบ (*โอมิเคะ*) ออกจากเครื่องสักการะผ้า–ดาบ; พิธีถวายวันละ 2 มื้อ</text>
+  <text x="68" y="662" class="body">   สะท้อนร่องรอยโภชนาการยุคโบราณของญี่ปุ่นก่อนสมัยเฮอัง (Yano 1990) และการวางถวาย *สาเก* เป็นลำดับสุดท้ายหลังอาหาร</text>
+  <text x="68" y="684" class="body">2. **ความต่างระหว่างไนกูและเกกูในเทศกาล *ซันเซ็ทไซ* (Yoshino 1976; Fujimori 2016):** ไนกูถวายข้าวสุกใน *ยุกิ โนะ โอมิเคะ* ส่วนเกกูงดถวายข้าวสุกในยุกิ แต่รับหน้าที่ถวายพระกระยาหารทุกเช้า–เย็น</text>
+  <text x="68" y="702" class="body">   ณ *มิเคเด็น* ในฐานะ *มิเค็ตสึคามิ* (เทพแห่งเครื่องเสวย), ซึ่งสะท้อนรากเหง้าความสัมพันธ์ระหว่างเครือข่าย *มิคุริยะ* (御厨) ยุคโบราณ–กลาง (อาทิ มิคุริยะในแคว้นคันโตที่ส่งปลา–ผลิตภัณฑ์ทะเล–</text>
+  <text x="68" y="720" class="body">   ธัญพืชมาค้ำจุนศาลหลวงตามการศึกษาของ โคมิยามะ เรียวมะ 2026) กับระบบ *โกะเรียวจิ* พึ่งพาตนเองร่วมสมัย</text>
+  <text x="68" y="746" class="small">ที่มาข้อมูล: Yano Ken'ichi (1990), Taniyama Ichirō (2015), Inoue Mitsuo (1976), Sano Masato (2017), Komiyama Ryōma (2026), และ Jingū Shichō (2025–2026)</text>
+</svg>

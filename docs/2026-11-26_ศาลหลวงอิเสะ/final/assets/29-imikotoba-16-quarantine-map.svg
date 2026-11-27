@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowNavy" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1F3A52"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 21.5px; font-weight: 700; fill: #FAF7F0; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 500; fill: #E3ECF2; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 700; fill: #26221C; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 10.6px; font-weight: 400; fill: #595248; }
+  </style>
+
+  <rect width="1200" height="840" fill="url(#bgGrad)"/>
+  <rect x="20" y="18" width="1160" height="804" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="1160" height="70" rx="10" fill="#1F2B38"/>
+  <text x="46" y="48" class="title">แผนผัง 7.3: คำต้องห้าม 16 คำ "อิมิโคโตบะ", สถาบัน ชินบุตสึ-คาคุริ, และข้อย้อนแย้งของพิธี เคะกะ</text>
+  <text x="46" y="70" class="subtitle">แผนที่ศัพท์ต้องห้ามใน เอ็งงิชิกิ บรรพ 5 (7 ภายใน + 7 ภายนอก + 2 เสริม), รากเหง้าทางกฎหมายปี ค.ศ. 766–927 (Satō 2007), และมิติ คังมิโซะไซ</text>
+
+  <!-- Top Left: 16 Imikotoba Quarantine Table -->
+  <rect x="42" y="106" width="582" height="452" rx="8" fill="#FFFFFF" stroke="#8B261D" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="106" width="582" height="34" rx="7" fill="#8B261D"/>
+  <text x="333" y="128" text-anchor="middle" class="boxTitle">1. แผนผังกักกันมลทินทางภาษา: อิมิโคโตบะ 16 คำ (เอ็งงิชิกิ / โคไทจิงงูกิชิกิโจ 804)</text>
+
+  <!-- Group A: Inner 7 (Buddhism) -->
+  <rect x="60" y="154" width="268" height="284" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="194" y="174" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">หมวดภายใน 7 คำ (เลี่ยงศัพท์พุทธศาสนา)</text>
+  <text x="74" y="198" class="small">1. 仏 (พระพุทธ) → 中子 (นาคาโกะ)</text>
+  <text x="74" y="218" class="small">2. 経 (พระสูตร) → 染紙 (โซเมงามิ)</text>
+  <text x="74" y="238" class="small">3. 塔 (เจดีย์) → 阿良々伎 (อารารากิ)</text>
+  <text x="74" y="258" class="small">4. 寺 (วัด) → 瓦葺 (คาวาระบุคิ)</text>
+  <text x="74" y="278" class="small">5. 僧 (ภิกษุ) → 髪長 (คามินางะ)</text>
+  <text x="74" y="298" class="small">6. 尼 (ภิกษุณี) → 女髪長 (เมะคามินางะ)</text>
+  <text x="74" y="318" class="small">7. 斎 (อาหารเจ) → 片膳 (คาตาจิกิ)</text>
+
+  <rect x="74" y="338" width="240" height="86" rx="5" fill="#FFFFFF" stroke="#C89B3C" stroke-width="1"/>
+  <text x="86" y="357" class="bodyBold" style="fill:#9A7222;">หมวดคำเสริมอีก 2 คำ (別忌詞):</text>
+  <text x="86" y="376" class="small">15. 堂 (ธรรมศาลา) → 古里多伎 (โคริทาคิ)</text>
+  <text x="86" y="395" class="small">16. 優婆塞 (อุบาสก) → 都乃波須 (ทสึโนะฮาซุ)</text>
+  <text x="86" y="413" class="small">(ป้องกันวัฒนธรรมต่างถิ่นแทรกในพิธี)</text>
+
+  <!-- Group B: Outer 7 (Death, Blood, Violence) -->
+  <rect x="340" y="154" width="266" height="284" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="473" y="174" text-anchor="middle" class="bodyBold" style="fill:#1F3A52;">หมวดภายนอก 7 คำ (ความตาย–โลหิต)</text>
+  <text x="354" y="198" class="small">8. 死 (ตาย) → 奈保流 (นาโอรุ)</text>
+  <text x="354" y="218" class="small">9. 病 (ป่วย) → 夜須美 (ยาซุมิ)</text>
+  <text x="354" y="238" class="small">10. 哭 (ร้องไห้) → 之乎多礼 (ชิโอะตาเระ)</text>
+  <text x="354" y="258" class="small">11. 血 (เลือด) → 阿世 (อาเซะ)</text>
+  <text x="354" y="278" class="small">12. 打 (ตี) → 奈伝 (นาเดะ)</text>
+  <text x="354" y="298" class="small">13. 宍 (เนื้อสัตว์) → 久佐比良 (คุซาบิระ)</text>
+  <text x="354" y="318" class="small">14. 墓 (สุสาน) → 都知久礼 (ทสึจิคุเระ)</text>
+
+  <rect x="354" y="338" width="238" height="86" rx="5" fill="#FFFFFF" stroke="#1F3A52" stroke-width="1"/>
+  <text x="366" y="357" class="bodyBold" style="fill:#1F3A52;">ข้อห้ามประกอบใน ไซกูชิกิ:</text>
+  <text x="366" y="376" class="small">• งดบูชาดาวเหนือ (โฮคุชิน) ตลอดเดือน 9</text>
+  <text x="366" y="394" class="small">• งดไว้ทุกข์–งานศพช่วงขบวน กุงโค</text>
+  <text x="366" y="412" class="small">• เด็ก เฮซะ (คาโมะ) &amp; ฮิทาคิเมะ (ฮาตะ)</text>
+
+  <rect x="60" y="450" width="546" height="94" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="74" y="470" class="bodyBold" style="fill:#2D5A3C;">ข้อย้อนแย้งทางปฏิบัติ: การดูดซับพิธีสารภาพบาป เคะกะ ของพุทธ (Tsuda 1993):</text>
+  <text x="74" y="488" class="small">• แม้ห้ามเอ่ยคำพุทธอย่างเข้มงวด แต่นักบวช มิคันนางิ (อิโซเบะ/อิชิเบะ) ได้นำพิธี คิจิโจเท็น เคะกะ</text>
+  <text x="74" y="505" class="small">  จากพระราชโองการปี 767 เข้าผนวกรวมกับ ฮาราเอะ เป็นพิธีสารภาพบาปริมแม่น้ำอิซุซุเช้าวันที่ 16</text>
+  <text x="74" y="522" class="small">• เพราะวัจนกรรมเปิดเผยบาปต่อเทพผู้บริสุทธิ์เป็น "เทคนิคอันยอดเยี่ยม" ทางความสะอาดจิต</text>
+
+  <!-- Top Right: Institutional Evolution of Shinbutsu-kakuri -->
+  <rect x="640" y="106" width="518" height="452" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="640" y="106" width="518" height="34" rx="7" fill="#1F3A52"/>
+  <text x="899" y="128" text-anchor="middle" class="boxTitle">2. สถาบัน ชินบุตสึ-คาคุริ (Satō 2007) &amp; คังมิโซะไซ–นีนานเมไซ</text>
+
+  <rect x="658" y="154" width="482" height="226" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="672" y="174" class="bodyBold" style="fill:#1F3A52;">พลวัต 6 จุดตัด: "การแบ่งพื้นที่อยู่ร่วมกัน" (สุมิวาเกะ):</text>
+  <text x="672" y="194" class="small">• ค.ศ. 766–769 (รัชกาลโชโตกุ): ตั้งวัด ไดจิงงูจิ + พระพุทธรูป โจโรคุ → วิกฤตพระภิกษุโดเกียว</text>
+  <text x="672" y="212" class="small">• ค.ศ. 772–780 (รัชกาลโคนิน): ขับย้ายวัด ไดจิงงูจิ–โอคาเสะเดระ พ้นเขตใกล้ชิดศาลหลวง</text>
+  <text x="672" y="230" class="small">• ค.ศ. 804: ยกระดับ อิมิโคโตบะ เป็นเทวโองการของ อามาเตราซุ ใน โคไทจิงงูกิชิกิโจ</text>
+  <text x="672" y="248" class="small">• ค.ศ. 866: คำทูล จิงงิคัง อ้างธรรมเนียมอิเสะ ห้ามภิกษุ–ผู้ไว้ทุกข์เข้าวัง ไดริ</text>
+  <text x="672" y="266" class="small">• ค.ศ. 871 (โจกันชิกิ) → 927 (เอ็งงิชิกิ): บังคับแยกกักกันในพระราชฐาน &gt;50 วัน/ปี</text>
+  <text x="672" y="286" class="bodyBold" style="fill:#8B261D;">• โต้แย้ง เค็มมิตสึไทเซ (Satō 2007): ชินบุตสึ-คาคุริ มิใช่ความเกลียดชังพุทธ</text>
+  <text x="672" y="303" class="small">  หากเป็น "สุมิวาเกะ" — ฝ่าย ไซชุ–นักบวชยังสร้างวัดตระกูล &amp; ฝังพระสูตรเขาอาซามะ (1159)</text>
+  <text x="672" y="320" class="small">  (Hagiwara 1969: นอกบริสุทธิ์–ในศรัทธา; ริว ฮิโรจิกะ 1661: เคารพตามกาลเทศะ)</text>
+  <text x="672" y="340" class="small">• มิตสึฮาชิ (2007): ศูนย์กลางอยู่ที่ "กาลแห่งพิธีกรรม" (มัตสึริ) + ชิน โนะ มิฮาชิระ</text>
+  <text x="672" y="357" class="small">  &amp; เสาไถ่บาป ฮาราเอบาชิระ กั้นพุทธจากพระราชอำนาจ</text>
+
+  <rect x="658" y="392" width="482" height="152" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="672" y="412" class="bodyBold" style="fill:#9A7222;">พิธีสำคัญคู่ขนาน: คังมิโซะไซ, คิเน็นไซ &amp; นีนานเมไซ:</text>
+  <text x="672" y="431" class="small">• คังมิโซะไซ (14 พ.ค. &amp; 14 ต.ค.): เฉพาะ ไนกู &amp; อารามัตสึริ (ไม่จัดที่เกกู!)</text>
+  <text x="672" y="448" class="small">  ถวาย นิงิตาเอะ (24+13 ม้วน) &amp; อาราตาเอะ (80+40 ม้วน) จาก ฮาตาโดโนะ เพิ่มเทวานุภาพ</text>
+  <text x="672" y="465" class="small">  Enomura (2010): ใน ไทโฮจิงงิเรียว ยก คังมิโซะไซ เดือน 9 สูงกว่า คังนาเมไซ</text>
+  <text x="672" y="484" class="small">• คิเน็นไซ (17–23 ก.พ.): ส่ง ฮันเป แก่ 115 ศาล (17 ในไซกู + 98 ในทากิ–วาตาไร)</text>
+  <text x="672" y="503" class="bodyBold" style="fill:#8B261D;">• นีนานเมไซ (23–29 พ.ย.): เดิมจัดเฉพาะในวังหลวง เพิ่งตั้ง ณ อิเสะปี ค.ศ. 1872!</text>
+  <text x="672" y="520" class="small">  (เพื่อสร้างเอกภาพปฏิทินสมัยเมจิ คู่กับ คังนาเมไซ เดือน ต.ค.)</text>
+
+  <!-- Bottom Full Strip: 3-Stage Archeology vs Living Liturgy (Sasō 2014 & Nitta 2013) -->
+  <rect x="42" y="576" width="1116" height="212" rx="8" fill="#FFFFFF" stroke="#2D5A3C" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="576" width="1116" height="34" rx="7" fill="#2D5A3C"/>
+  <text x="600" y="598" text-anchor="middle" class="boxTitle">3. โครงสร้างแม่แบบพิธี 3 ขั้นตอนใน โคไทจิงงูกิชิกิโจ (804) และสายธารโบราณคดี โอกิโนะชิมะ (Sasō 2014; Nitta 2013)</text>
+
+  <rect x="64" y="626" width="340" height="142" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="234" y="648" text-anchor="middle" class="bodyBold" style="fill:#2D5A3C;">ขั้นที่ 1: การเตรียมการ (準備段階)</text>
+  <text x="78" y="668" class="small">• จัดเตรียมและปรุงเครื่องเสวย มิเนียะ &amp; มิเคะ</text>
+  <text x="78" y="685" class="small">• เสี่ยงทายพระประสงค์เทพเจ้า (มิอูระ / อุโซะบุกิ)</text>
+  <text x="78" y="702" class="small">• ทอและเตรียมฉลองพระองค์ คังมิโซะ (ฮาตาโดโนะ)</text>
+  <text x="78" y="721" class="small">• เทียบแหล่ง โอกิโนะชิมะ หมายเลข 7 &amp; 22 (ศต. 5–7):</text>
+  <text x="78" y="738" class="small">  พบกี่ทอผ้าจำลอง &amp; ดาบเทียบ ทามามาคิ โนะ ทาจิ</text>
+
+  <line x1="406" y1="697" x2="428" y2="697" stroke="#1F3A52" stroke-width="2.5" marker-end="url(#arrowNavy)"/>
+
+  <rect x="430" y="626" width="340" height="142" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="600" y="648" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">ขั้นที่ 2: แกนกลางพิธี (祭祀の中核)</text>
+  <text x="444" y="668" class="small">• ถวายเครื่องเสวย มิเนียะ–มิเคะ เบื้องหน้าพระวิหาร</text>
+  <text x="444" y="685" class="small">• กล่าวคำประกาศ โคคุโต (告刀奏上) &amp; ถวายผ้าบูชา</text>
+  <text x="444" y="702" class="small">  เฮฮาคุ ณ รั้วชั้นที่ 3 (โซโตะทามะกะกิ)</text>
+  <text x="444" y="721" class="small">• Nitta (2013): พิธี ฟุโตตามางูชิ จำลองตำนานถ้ำ</text>
+  <text x="444" y="738" class="small">  อามาโนะอิวาโตะ อัญเชิญสู่แท่น ชินซะ (เปลี่ยนซาคากิ 4 ครั้ง/ปี)</text>
+
+  <line x1="772" y1="697" x2="794" y2="697" stroke="#1F3A52" stroke-width="2.5" marker-end="url(#arrowNavy)"/>
+
+  <rect x="796" y="626" width="340" height="142" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="966" y="648" text-anchor="middle" class="bodyBold" style="fill:#1F3A52;">ขั้นที่ 3: หลังพิธี (祭祀後の対応)</text>
+  <text x="810" y="668" class="small">• พิธีร่วมเสวย นาโอราอิ เชื่อมมนุษย์กับเทพเจ้า</text>
+  <text x="810" y="685" class="small">• เก็บรักษาเครื่องบรรณาราชสำนัก อาภรณ์ คังมิโซะ</text>
+  <text x="810" y="702" class="small">  และเครื่องม้าใน โชเด็น และหอ โทโฮเด็น</text>
+  <text x="810" y="721" class="small">• ปลาย ศต. 8: แยก เฮฮาคุ เป็น ชินโป &amp; อาภรณ์ โกฟุกุ</text>
+  <text x="810" y="738" class="small">  สอดรับบุคลาธิษฐาน (เช่น เทวรูปบุรุษศาล ทสึคิโยมิ)</text>
+
+  <text x="42" y="810" class="small">แหล่งข้อมูล: ch07_sec03 — Jingū Shichō (2026); Enomura (2010); Yoshino (1976); Ogura (2025); Engishiki kan 5; Nitta (2013); Sasō (2014); Tsuda (1993); Mitsuhashi (2007); Satō (2007); Hagiwara (1969); Xiao Yue (2018) [1]–[12]</text>
+</svg>

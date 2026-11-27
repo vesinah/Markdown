@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowNavy" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1F3A52"/>
+    </marker>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9A7222"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 21.5px; font-weight: 700; fill: #FAF7F0; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 500; fill: #E3ECF2; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 700; fill: #26221C; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 10.8px; font-weight: 400; fill: #595248; }
+  </style>
+
+  <rect width="1200" height="840" fill="url(#bgGrad)"/>
+  <rect x="20" y="18" width="1160" height="804" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="1160" height="70" rx="10" fill="#1F3A52"/>
+  <text x="46" y="48" class="title">แผนผัง 2.2: การสถาปนา "เกกู" ระบบทวิศูนย์กลาง คัมภีร์ปี 804 และกฎหมายริตสึเรียว</text>
+  <text x="46" y="70" class="subtitle">จากตำนานรัชกาลยูเรียคุ–ทันโกะ สู่การย้ายศาลทาเคะ ค.ศ. 698 นิรุกติศาสตร์ โทโยอูเกะกูงิชิกิโจ (Sano 2017) และ เอ็งงิชิกิ</text>
+
+  <!-- Panel 1: Mythic & Astronomical Framing -->
+  <rect x="42" y="106" width="356" height="440" rx="8" fill="#FFFFFF" stroke="#8B261D" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="106" width="356" height="34" rx="7" fill="#8B261D"/>
+  <text x="220" y="128" text-anchor="middle" class="boxTitle">1. จารีตทัมบะ–ยูเรียคุ และจักรวาลวิทยาทิศ</text>
+
+  <rect x="58" y="156" width="324" height="118" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="72" y="176" class="bodyBold" style="fill:#8B261D;">ธรรมเนียมทางการ: ปีที่ 22 แห่งรัชกาลยูเรียคุ</text>
+  <text x="72" y="195" class="small">• อัญเชิญ โทโยอูเกะ โอมิคามิ จากแคว้นทัมบะสู่</text>
+  <text x="72" y="212" class="small">  ยามาดะงาฮาระ (ราว 500 ปีหลังไนกู) เป็น มิเค็ตสึคามิ</text>
+  <text x="72" y="229" class="small">• เริ่มพิธีถวายเช้า–เย็น ณ มิเคเด็น มากว่า 1,500 ปี</text>
+  <text x="72" y="246" class="small">• เกกู 4 เบ็ตสึงู: ทาคามิยะ, ทสึจิ, ทสึคิโยมิ, คาเซะ</text>
+  <text x="72" y="263" class="small">• ยามาโตฮิเมะ เซกิ อ้าง ทันโกะโนะคุนิฟุโดะกิ (Ibaraki 2015)</text>
+
+  <rect x="58" y="286" width="324" height="150" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="72" y="306" class="bodyBold" style="fill:#9A7222;">สมมติฐานคติชน–ดาราศาสตร์ (Yoshino 1974, 1976)</text>
+  <text x="72" y="325" class="small">• แกนทิศตะวันตกเฉียงเหนือ (อินุอิ): เขาฮิจิ → ทัมบะ → เกกู</text>
+  <text x="72" y="342" class="small">• ผ้าไหม ซาชิคุรุมะมงนิชิกิ + 9 คัตสึโองิ vs 10 (ไนกู)</text>
+  <text x="72" y="359" class="small">• มุมเรขาคณิต โชเด็น–โฮเด็น ตะวันออก–ตะวันตก:</text>
+  <text x="72" y="376" class="bodyBold" style="fill:#1F3A52;">  ไนกู = 67° (นันโตะ–โฮคุโตะ) | เกกู = 98° (เก็มบุชุคุ)</text>
+  <text x="72" y="394" class="small">• วงจรข้าว นุอิโบะ "จากยุ้งสู่ยุ้ง":</text>
+  <text x="72" y="411" class="small">  มิเคเด็น (เกกู) ⇄ มิชิเนะ โนะ มิคุระ (ไนกู)</text>
+  <text x="72" y="427" class="small">  (หมายเหตุ: มิใช่ฉันทามติประวัติศาสตร์สถาบันกระแสหลัก)</text>
+
+  <rect x="58" y="448" width="324" height="82" rx="6" fill="#F4F7FA" stroke="#1F3A52" stroke-width="1"/>
+  <text x="72" y="468" class="bodyBold" style="fill:#1F3A52;">การต่อสู้เชิงความชอบธรรมสมัยเอโดะ (Noguchi 2025)</text>
+  <text x="72" y="486" class="small">• ถกเถียงระหว่างเทพปฐมกาล คุนิโตโกตาจิ กับฐานะ มิเค็ตสึคามิ</text>
+  <text x="72" y="503" class="small">• ทั้งสายฮาชิมูระ, โนรินางะ, คิโยนาโอะ ล้วนรักษาโครงเรื่องทัมบะ</text>
+  <text x="72" y="520" class="small">• ยกย่อง คาซานูอิ–ทัมบะ สืบเนื่องในฐานะความทรงจำร่วม</text>
+
+  <!-- Panel 2: Historiography & Philology of Gekū -->
+  <rect x="422" y="106" width="356" height="440" rx="8" fill="#FFFFFF" stroke="#9A7222" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="422" y="106" width="356" height="34" rx="7" fill="#9A7222"/>
+  <text x="600" y="128" text-anchor="middle" class="boxTitle">2. นิรุกติศาสตร์ 804 &amp; ข้อโต้แย้ง "ทาเคะ ค.ศ. 698"</text>
+
+  <rect x="438" y="156" width="324" height="148" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="452" y="176" class="bodyBold" style="fill:#9A7222;">โทโยอูเกะกูงิชิกิโจ (14 เดือน 3 ค.ศ. 804 — 9 มาตรา)</text>
+  <text x="452" y="195" class="small">• ยื่นก่อนฉบับไนกู 5 เดือน (ซัทสึกิมาโระ + มาสึงุ)</text>
+  <text x="452" y="212" class="small">• สายสำเนาอันไซ 1655 &amp; โนบูทสึเนะ 1681 เรียงเกกูก่อน</text>
+  <text x="452" y="229" class="small">  พร้อมข้อความตรวจรับ "神祇官撿" (ขัดมติยื่นพร้อมกัน)</text>
+  <text x="452" y="246" class="small">• ซาโนะ (2017) ค้น ~130 ฉบับ: พบว่าถูกเขียนแก้ช่วงกลาง–ท้าย</text>
+  <text x="452" y="263" class="small">  ในปี ค.ศ. 1222/1223 (บันทึกจิสโซ 1357)</text>
+  <text x="452" y="280" class="small">• เหลือ 2 ฉบับก่อนโจคีว: จิงงูบุงโกะ 724 &amp; ซนเคคาคุ + คุโรเสะ 1681</text>
+
+  <rect x="438" y="316" width="324" height="114" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="452" y="336" class="bodyBold" style="fill:#8B261D;">ข้อเสนอ ทาเคะ โอคามิ โนะ มิยะ (Hayashi 1997)</text>
+  <text x="452" y="355" class="small">• ปี ค.ศ. 698 (มมมุ 2): ย้าย 多気大神宮 จากอำเภอทากิ</text>
+  <text x="452" y="372" class="small">  เข้าสู่วาตาไร ตั้งเป็น "เกกู" (ก่อนสร้าง มิเคเด็น ~ค.ศ. 729)</text>
+  <text x="452" y="389" class="small">• เชื่อมส่วยข้าวทากิ–อิอิโนะ, ไหม อาคาบิคิ, และศาลทาคามิยะ</text>
+  <text x="452" y="406" class="small">• ที่มาธรรมเนียม เกกูเซ็นไซ = คารวะ จินุชิกามิ เจ้าถิ่นเดิม</text>
+  <text x="452" y="422" class="small">• เสนออ่านโคจิกิใหม่เป็น "เทพวาตาไรที่สถิตในเกกู"</text>
+
+  <rect x="438" y="442" width="324" height="88" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="452" y="462" class="bodyBold" style="fill:#2D5A3C;">บทพิสูจน์จากพิธี ซันเซ็ทไซ (Fujimori 2016)</text>
+  <text x="452" y="480" class="small">• ใน ยุกิ โนะ โอมิเคะ: ไนกูถวายข้าวสุก แต่เกกูไม่ถวายในโชเด็น</text>
+  <text x="452" y="497" class="small">• เกกูถวาย ณ มิเคเด็น แด่ 5 เทพ (อามาเตราซุ + โทโยอูเกะ + 3 ร่วม)</text>
+  <text x="452" y="514" class="small">• รองรับความชอบธรรมวาตาไรสู่ ชินโตโกบุโชะ (ยูเค–ทัดเทียมคู่ขนาน)</text>
+
+  <!-- Panel 3: Ritsuryō Legal Transformation -->
+  <rect x="802" y="106" width="356" height="440" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="802" y="106" width="356" height="34" rx="7" fill="#1F3A52"/>
+  <text x="980" y="128" text-anchor="middle" class="boxTitle">3. ระบบกฎหมายพิธีกรรมทวิศูนย์กลาง</text>
+
+  <rect x="818" y="156" width="324" height="104" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="832" y="176" class="bodyBold" style="fill:#1F3A52;">การแยกจากพุทธ &amp; เสา ชิน โนะ มิฮาชิระ (Mitsuhashi 2007)</text>
+  <text x="832" y="195" class="small">• หลังภาวะขาดตอนพิธีสุสานยุคไทกะ–เท็นจิ</text>
+  <text x="832" y="212" class="small">• รัชกาลเท็มมุ–จิโต สร้างระบบ จิงงิ + ชินบุตสึ-คาคุริ</text>
+  <text x="832" y="229" class="small">• "แปรรูปเสาเป็นนามธรรม" ใต้พื้นโชเด็น (อิมิบาชิระ)</text>
+  <text x="832" y="246" class="small">  มิได้รับน้ำหนักโครงสร้างอาคาร แต่เป็นแกนศักดิ์สิทธิ์</text>
+
+  <rect x="818" y="274" width="324" height="148" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="832" y="294" class="bodyBold" style="fill:#2D5A3C;">สำนึกทางกฎหมาย 2 ยุค (Enomura 2010)</text>
+  <text x="832" y="313" class="bodyBold">• ไทโฮ–โยโร จิงงิเรียว (ต้น ศต. 8, 20 มาตรา):</text>
+  <text x="832" y="330" class="small">  กฎหมายอุดมคติจาก ถังสือลิ่ง; เว้นกล่าวถึงจักรพรรดิและไซโอ;</text>
+  <text x="832" y="347" class="small">  ยก คังมิโซะไซ เดือน 9 (ด้ายอาคาบิคิ) สูงกว่าคังนาเมไซ</text>
+  <text x="832" y="366" class="bodyBold">• เอ็งงิจิงงิชิกิ (927 — บังคับใช้จริง):</text>
+  <text x="832" y="383" class="small">  รวม ซันเซ็ทไซ ใต้รัฐเกษตร; จักรพรรดิเป็นประธาน (凡天皇);</text>
+  <text x="832" y="400" class="small">  บัญญัติ ชิเฮคินดัน, ระบบ ไซชุ, และแยก ไซกูชิกิ อิสระ</text>
+
+  <rect x="818" y="434" width="324" height="96" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="832" y="454" class="bodyBold" style="fill:#9A7222;">เอกลักษณ์นิติรัฐชั้นต้น (Ogura 2025)</text>
+  <text x="832" y="473" class="small">• อรรถกถา ไทโฮริตสึ แบ่งศาล ไทฉะ–จูฉะ–โชฉะ:</text>
+  <text x="832" y="490" class="bodyBold" style="fill:#8B261D;">  คำว่า "ไทฉะ" สงวนไว้อิเสะเพียงแห่งเดียวในประเทศ!</text>
+  <text x="832" y="507" class="small">• ชินกุง แห่งอิเสะเป็นเขตเดียวที่ยังคงสมรรถนะจริงหลัง ศต. 8</text>
+  <text x="832" y="523" class="small">  ก่อนเคลื่อนสู่ยุคฟุจิวาระ (ริงจิไซ &amp; 16–22 ศาลเจ้า)</text>
+
+  <!-- Bottom Strip: Structural Architecture Comparison of the Dual Centers -->
+  <rect x="42" y="564" width="1116" height="224" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="564" width="1116" height="32" rx="7" fill="#1F2B38"/>
+  <text x="600" y="585" text-anchor="middle" class="boxTitle">สถาปัตยกรรมคู่ขนานและเกื้อกูลกันของ "ระบบทวิศูนย์กลาง" อิเสะจิงงู (皇大神宮 ⇄ 豊受大神宮)</text>
+
+  <!-- Naikū Box -->
+  <rect x="66" y="612" width="350" height="156" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.5"/>
+  <text x="241" y="634" text-anchor="middle" class="bodyBold" style="font-size:13.5px;fill:#8B261D;">ไนกู / โคไทจิงงู (皇大神宮)</text>
+  <text x="82" y="656" class="small">• เทพประธาน: อามาเตราซุ โอมิคามิ (สุริยเทวี)</text>
+  <text x="82" y="674" class="small">• ประมวลพิธี 804: โคไทจิงงูกิชิกิโจ (23 มาตรา)</text>
+  <text x="82" y="692" class="small">• หลังคา: 10 คัตสึโองิ, จิงิตัดระนาบ, ผ้า ยาคาตะมง</text>
+  <text x="82" y="710" class="small">• ถวายข้าวสุกใน ยุกิ โนะ โอมิเคะ ใต้โชเด็น + พิธี คังมิโซะไซ</text>
+  <text x="82" y="728" class="small">• ยุ้งข้าว: มิชิเนะ โนะ มิคุระ / ตระกูล อาราคิดะ</text>
+  <text x="82" y="746" class="small">• มุมโชเด็น–โฮเด็น: 67° / เซ็ตสึงู 10 ศาล (รวมโทโนะมิยะ 3)</text>
+
+  <!-- Bidirectional Ritual Flow -->
+  <line x1="420" y1="665" x2="494" y2="665" stroke="#9A7222" stroke-width="2.5" marker-end="url(#arrowGold)"/>
+  <line x1="494" y1="715" x2="420" y2="715" stroke="#1F3A52" stroke-width="2.5" marker-end="url(#arrowNavy)"/>
+  <line x1="704" y1="665" x2="778" y2="665" stroke="#9A7222" stroke-width="2.5" marker-end="url(#arrowGold)"/>
+  <line x1="778" y1="715" x2="704" y2="715" stroke="#1F3A52" stroke-width="2.5" marker-end="url(#arrowNavy)"/>
+
+  <rect x="498" y="622" width="204" height="136" rx="8" fill="#FFF8EC" stroke="#C89B3C" stroke-width="2"/>
+  <text x="600" y="646" text-anchor="middle" class="bodyBold" style="font-size:13px;fill:#9A7222;">แกนประสานพิธีกรรม</text>
+  <text x="600" y="668" text-anchor="middle" class="small" style="font-weight:700;fill:#8B261D;">1. เกกูเซ็นไซ (外宮先祭)</text>
+  <text x="600" y="686" text-anchor="middle" class="small">บูชาเกกูนำหน้าไนกูเสมอ</text>
+  <text x="600" y="706" text-anchor="middle" class="small" style="font-weight:700;fill:#1F3A52;">2. นุอิโบะ &amp; มิเคเด็น</text>
+  <text x="600" y="724" text-anchor="middle" class="small">ส่งรวงข้าว + ถวายเช้า–เย็น 2 มื้อ</text>
+  <text x="600" y="744" text-anchor="middle" class="small" style="font-weight:700;fill:#2D5A3C;">3. พันธสัญญา ยูเค (幽契)</text>
+
+  <!-- Gekū Box -->
+  <rect x="782" y="612" width="350" height="156" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.5"/>
+  <text x="957" y="634" text-anchor="middle" class="bodyBold" style="font-size:13.5px;fill:#1F3A52;">เกกู / โทโยอูเกะไดจิงงู (豊受大神宮)</text>
+  <text x="798" y="656" class="small">• เทพประธาน: โทโยอูเกะ โอมิคามิ (มิเค็ตสึคามิ)</text>
+  <text x="798" y="674" class="small">• ประมวลพิธี 804: โทโยอูเกะกูงิชิกิโจ (9 มาตรา)</text>
+  <text x="798" y="692" class="small">• หลังคา: 9 คัตสึโองิ, จิงิตัดแนวดิ่ง, ผ้า ซาชิคุรุมะมง</text>
+  <text x="798" y="710" class="small">• ถวายพระกระยาหาร 5 เทพ ณ มิเคเด็น วันละ 2 มื้อ (~1,500 ปี)</text>
+  <text x="798" y="728" class="small">• ที่ดินยามาดะงาฮาระ / ตระกูล วาตาไร (ชินโตโกบุโชะ)</text>
+  <text x="798" y="746" class="small">• มุมโชเด็น–โฮเด็น: 98° / เบ็ตสึงู 4 ศาล (ทาคามิยะ ฯลฯ)</text>
+
+  <text x="42" y="810" class="small">แหล่งข้อมูล: ch02_sec03 — Jingū Shichō (2025); Sano (2017); Ibaraki (2015); Yoshino (1974, 1976); Hayashi (1997); Fujimori (2016); Mitsuhashi (2007); Enomura (2010); Ogura (2025) [1]–[17]</text>
+</svg>

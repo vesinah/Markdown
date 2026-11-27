@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9A7222"/>
+    </marker>
+    <marker id="arrowNavy" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1F3A52"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 21.5px; font-weight: 700; fill: #FAF7F0; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 500; fill: #E3ECF2; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 700; fill: #26221C; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 10.6px; font-weight: 400; fill: #595248; }
+  </style>
+
+  <rect width="1200" height="840" fill="url(#bgGrad)"/>
+  <rect x="20" y="18" width="1160" height="804" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="1160" height="70" rx="10" fill="#1F2B38"/>
+  <text x="46" y="48" class="title">แผนผัง 4.3: องค์กรช่าง "จิงงูโค" ระบบรับเหมา 1479–1585 และหลัก "มิยะซึกุริ วะ ฮิโตะซึกุริ"</text>
+  <text x="46" y="70" class="subtitle">จากสำนัก ซาคุโชะ ศตวรรษที่ 11 และสิทธิ์ ไดคุชิกิ (Hamajima 2001–2008) สู่คณะช่าง มิยาดาอิกุ ~150 คน และจริยศาสตร์ "ไร้ชื่อช่าง" (Uneno 2007)</text>
+
+  <!-- Left Column: Medieval Sakusho & Jingū-kō -->
+  <rect x="42" y="106" width="356" height="440" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="106" width="356" height="34" rx="7" fill="#1F3A52"/>
+  <text x="220" y="128" text-anchor="middle" class="boxTitle">1. สำนัก ซาคุโชะ &amp; ลำดับชั้นช่าง จิงงูโค</text>
+
+  <rect x="60" y="156" width="320" height="82" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="220" y="176" text-anchor="middle" class="bodyBold" style="fill:#1F3A52;">ราชสำนัก (โซงูโชะ) ⇄ ซาคุโชะ (作所)</text>
+  <text x="74" y="196" class="small">• ตั้งกลาง ศต. 11 โดยนักบวช เนงิ–กนเนงิ เชี่ยวชาญงานช่าง</text>
+  <text x="74" y="213" class="small">• เพิ่มองค์กรย่อย โคซาคุโชะ (ทศวรรษ 1240)</text>
+  <text x="74" y="230" class="small">• ดูแลพิธีสร้าง (ยามางูจิไซ, ชินจิไซ), หลุมเสา, ช่างเหล็ก อิมิคาจิ</text>
+
+  <line x1="220" y1="240" x2="220" y2="262" stroke="#1F3A52" stroke-width="2" marker-end="url(#arrowNavy)"/>
+
+  <rect x="60" y="264" width="320" height="162" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="220" y="284" text-anchor="middle" class="bodyBold" style="fill:#9A7222;">คณะช่าง จิงงูโค (神宮工 — ศต. 12–14 คงที่!)</text>
+  <text x="74" y="304" class="bodyBold">อัตราได้รับค่าตอบแทนพิธี: ไนกู 44 คน | เกกู 33 คน</text>
+  <text x="74" y="324" class="small">1) โทโค (頭工 — หัวหน้าช่าง): ไนกู 1–4 ฝ่าย / เกกู 3 ฝ่าย</text>
+  <text x="74" y="340" class="small">   (ค่าตอบแทน ยามางูจิไซ: ผ้าไหม 1 ฮิกิ + ผ้าขาว 1 ตัน)</text>
+  <text x="74" y="358" class="small">2) โทได (頭代 — ผู้ช่วย): ผ้าไหม 4 โจ</text>
+  <text x="74" y="376" class="small">3) โชโค (小工 — ช่างรอง): เงิน 100 มน; ย้ายสังกัดฝ่ายได้</text>
+  <text x="74" y="394" class="small">• งาน โชเด็น ไนกู 1462: ประสาน 3 ฝ่าย (อิตโต–นิโต–ซันโต)</text>
+  <text x="74" y="411" class="small">  (Maruyama 1992 — ซันโตคาตะ ทำส่วน 1 ใน 3)</text>
+
+  <rect x="60" y="438" width="320" height="92" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="74" y="458" class="bodyBold" style="fill:#8B261D;">การผูกขาด &amp; การเปลี่ยนมือ โทโค (1322–ศต. 15)</text>
+  <text x="74" y="477" class="small">• ปี 1322: อาราคิดะ–วาตาไร–อิโซเบะ ผูกขาด โทโค ไนกู</text>
+  <text x="74" y="494" class="small">  (คัดค้านตัวแทน นากาโตมิ โนะบุฟุจิ จนตกไป)</text>
+  <text x="74" y="511" class="small">• ต่อมาใบแต่งตั้ง บุนินโจ + ค่าธรรมเนียม นินเรียว (5–25 คังมน)</text>
+  <text x="74" y="527" class="small">  เปิดสู่สาย นากาโตมิ และ อุฮานิชิ; ค.ศ. 1474 ซื้อ ไดคุชิกิ 50 คังมน</text>
+
+  <!-- Center Column: Evolution of Craft Contracts 1322-1585 -->
+  <rect x="422" y="106" width="356" height="440" rx="8" fill="#FFFFFF" stroke="#8B261D" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="422" y="106" width="356" height="34" rx="7" fill="#8B261D"/>
+  <text x="600" y="128" text-anchor="middle" class="boxTitle">2. วิวัฒนาการสัญญารับเหมา ค.ศ. 1322–1585</text>
+
+  <!-- Contract Stage 1 -->
+  <rect x="440" y="156" width="320" height="96" rx="6" fill="#F5F3EE" stroke="#554D3E" stroke-width="1.2"/>
+  <text x="454" y="176" class="bodyBold">ระยะ 1: เฉพาะค่าแรง (เทมะอุเกะโออิ) — อาคารรอง</text>
+  <text x="454" y="195" class="small">• ค.ศ. 1198–1421: ระบบประเมินงาน จูชินโจ ผสานรับเหมา</text>
+  <text x="454" y="212" class="small">  อุเกะยะ / อุเกะโค (เฉพาะค่าแรง; ยังไม่ครอบคลุม โชเด็น)</text>
+  <text x="454" y="229" class="small">• ครอบคลุม โทโฮเด็น–ไซโฮเด็น, ประตูมิซึงากิ, เบ็ตสึงู</text>
+  <text x="454" y="245" class="small">• ถือครองสิทธิ์ ไดคุชิกิ ควบซ้อนเกิน 44 ตำแหน่ง</text>
+
+  <line x1="600" y1="254" x2="600" y2="272" stroke="#9A7222" stroke-width="2" marker-end="url(#arrowGold)"/>
+
+  <!-- Contract Stage 2 -->
+  <rect x="440" y="274" width="320" height="72" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="454" y="294" class="bodyBold" style="fill:#9A7222;">ระยะ 2: จุดเปลี่ยน ค.ศ. 1479 (ศาลคาซาฮิโนมิโนะมิยะ)</text>
+  <text x="454" y="313" class="small">• การเรี่ยไร คันจินโซเอ ของนักบวช จิกโกะคุ โจเค็น:</text>
+  <text x="454" y="330" class="small">  เหมาจ่ายทั้งค่าวัสดุและค่าแรงพร้อมกันเป็นครั้งแรก (อาคารรอง)</text>
+
+  <line x1="600" y1="348" x2="600" y2="366" stroke="#9A7222" stroke-width="2" marker-end="url(#arrowGold)"/>
+
+  <!-- Contract Stage 3 -->
+  <rect x="440" y="368" width="320" height="162" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.4"/>
+  <text x="454" y="388" class="bodyBold" style="fill:#8B261D;">ระยะ 3: ฟื้นฟูเซ็งงู 1563 &amp; 1585 (หลังหยุด &gt;100 ปี)</text>
+  <text x="454" y="407" class="small">• ปี 1563 (เอโรคุ 6 — เกกู): แม่ชี เคโคอิน เซย์จุน เรี่ยไรตั้งแต่ 1551;</text>
+  <text x="454" y="424" class="small">  เหมา โชเด็น 3,000 คังมน แบ่งงวด (700+50 / 400 / 350; หัก 3%)</text>
+  <text x="454" y="441" class="small">  + พระราชทาน 20,000 ฮิกิ สำเร็จ 23 เดือน 9 ค.ศ. 1563</text>
+  <text x="454" y="460" class="small">• ปี 1585 (เท็นโช 13 — ทั้ง 2 ศาล): งบตั้งเพดาน 3,000 คังมน</text>
+  <text x="454" y="477" class="small">  (โนบุนางะ 3,000 คังมน; ฮิเดโยชิจ่ายจริงแห่งละทอง 100 แผ่น</text>
+  <text x="454" y="494" class="small">  + ข้าว 1,000 โคคุ; ชิมาซึ 1,000 เรียว)</text>
+  <text x="454" y="512" class="bodyBold" style="fill:#2D5A3C;">→ อาคารรอง 1585 เหมาค่าแรง+วัสดุครั้งแรกในชิกิเน็นเซ็งงู!</text>
+
+  <!-- Right Column: Modern Miyadaiku & Uneno Ethos -->
+  <rect x="802" y="106" width="356" height="440" rx="8" fill="#FFFFFF" stroke="#2D5A3C" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="802" y="106" width="356" height="34" rx="7" fill="#2D5A3C"/>
+  <text x="980" y="128" text-anchor="middle" class="boxTitle">3. ระบบ มิยาดาอิกุ ร่วมสมัย &amp; จริยศาสตร์ช่าง</text>
+
+  <rect x="820" y="156" width="320" height="92" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="834" y="176" class="bodyBold" style="fill:#2D5A3C;">การระดมกำลังก่อสร้างตลอด 9 ปีปฏิทิน (足掛け九年)</text>
+  <text x="834" y="196" class="small">• ช่างประจำ มิยาดาอิกุ ช่วงปกติ: เกือบ 30 คน</text>
+  <text x="834" y="213" class="small">• ขยายช่วงเตรียม ชิกิเน็นเซ็งงู: ~150 คน ร่วมกับช่างมุงคา,</text>
+  <text x="834" y="230" class="small">  ช่างไสไม้, ช่างโลหะทองแดง เตรียมไม้กว่า 80,000 ชิ้น</text>
+
+  <rect x="820" y="260" width="320" height="122" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="834" y="280" class="bodyBold" style="fill:#9A7222;">ปรัชญา 3 หลักของ อุทสึโนะ คาเนฮิโกะ (Utsuno 2009)</text>
+  <text x="834" y="300" class="small">1) คิงุมิ (木組): การเข้าเดือยไม้ฮิโนกิเปลือย โซคิซึคุริ ไร้ตะปู</text>
+  <text x="834" y="317" class="small">2) ฮิโตะกุมิ (人組): ผสมช่าง 3 รุ่น (อาวุโส–กลาง–ใหม่)</text>
+  <text x="834" y="334" class="small">   เพื่อบ่มเพาะผู้เยาว์ขึ้นเป็นหัวหน้าช่าง โทเรียว ในรอบ 20 ปีหน้า</text>
+  <text x="834" y="351" class="small">3) โคโคโระกุมิ (心組): การหลอมรวมจิตใจเป็นหนึ่งเดียว</text>
+  <text x="834" y="370" class="bodyBold" style="fill:#8B261D;">"มิยะซึกุริ วะ ฮิโตะซึกุริ" (สร้างวิหาร = สร้างคน)</text>
+
+  <rect x="820" y="394" width="320" height="136" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="834" y="414" class="bodyBold" style="fill:#1F3A52;">นายช่าง จิงงูงิชิ &amp; จริยศาสตร์ "ไร้ชื่อช่าง" (Uneno 2007)</text>
+  <text x="834" y="433" class="small">• จิงงูงิชิ เริ่มวาดแบบขนาดเท่าจริง เก็นซุนได (原寸大)</text>
+  <text x="834" y="450" class="small">  ด้วยพู่กันและ คาราซึงูจิ ~1,000 แผ่น ล่วงหน้า 7 ปี</text>
+  <text x="834" y="467" class="small">• ช่างฝีมือระดับชาติทุกคนต้องสละอัตตา: ห้ามแทรกความคิด</text>
+  <text x="834" y="484" class="small">  ริเริ่มส่วนตน และห้ามสลักนามลงบนเครื่องถวาย โงเรียว</text>
+  <text x="834" y="501" class="small">• สานต่อการสร้าง องโชโซคุ ชินโป 714 ชนิด 1,576 ชิ้น</text>
+  <text x="834" y="517" class="small">  เคียงคู่สถาปัตยกรรมไม้ทุก 20 ปีอย่างกลมกลืน</text>
+
+  <!-- Bottom Full-Width Strip: Connecting Timber Architecture, Economy, and Craft Legacy -->
+  <rect x="42" y="564" width="1116" height="224" rx="8" fill="#FFFFFF" stroke="#9A7222" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="564" width="1116" height="32" rx="7" fill="#9A7222"/>
+  <text x="600" y="585" text-anchor="middle" class="boxTitle">กลไกส่งต่อความรู้และทรัพยากรจากช่างสถาปัตยกรรมสู่ประณีตศิลป์ 63 วาระ</text>
+
+  <rect x="66" y="614" width="248" height="154" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="190" y="636" text-anchor="middle" class="bodyBold" style="fill:#1F3A52;">1. นอกวิหารสู่ป่า คีวอิกิริน</text>
+  <text x="80" y="656" class="small">• แผนป่า 200 ปี (1923): ไม้สางระยะ 25%</text>
+  <text x="80" y="673" class="small">  จากซุง 8,500 ลบ.ม. ในครั้งที่ 62 (2013)</text>
+  <text x="80" y="690" class="small">• หญ้าคา 23,000 มัด + ฟุคิอิตะ (1609)</text>
+  <text x="80" y="707" class="small">• เสามุนาโมจิหมุนเวียน 60 ปี</text>
+  <text x="80" y="724" class="small">  (โชเด็น → อุจิบาชิ → ประตูโทริอิ)</text>
+  <text x="80" y="741" class="small">• ช่างต่อเรือโอมินาโตะสร้างอุจิบาชิ 101.8 ม.</text>
+
+  <line x1="316" y1="690" x2="342" y2="690" stroke="#9A7222" stroke-width="2.5" marker-end="url(#arrowGold)"/>
+
+  <rect x="344" y="614" width="248" height="154" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="468" y="636" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">2. วิวัฒนาการโชเด็น 766–1462</text>
+  <text x="358" y="656" class="small">• ยุคนาระ (766): จั่ว 3 แป จันทัน 88 ท่อน</text>
+  <text x="358" y="673" class="small">  หน้า 36 ชะกุ, ข้าง 8 ชะกุ, โครัน 4 ชะกุ</text>
+  <text x="358" y="690" class="small">• ยุคกลาง (1462): ช่าง 3 ฝ่าย; หน้า 12.2 ชะกุ</text>
+  <text x="358" y="707" class="small">  ต่อช่วง, ยกพื้น 5.8 ชะกุ, ซาสุ ~48°</text>
+  <text x="358" y="724" class="small">• เปลี่ยนจาก สึคะบะชิระ สู่ นุกิ–โอโอบิกิ</text>
+  <text x="358" y="741" class="small">• แบบจำลองเกกู 1:1 &amp; 1:20 ที่ เซ็งงูกัง</text>
+
+  <line x1="594" y1="690" x2="620" y2="690" stroke="#9A7222" stroke-width="2.5" marker-end="url(#arrowGold)"/>
+
+  <rect x="622" y="614" width="248" height="154" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="746" y="636" text-anchor="middle" class="bodyBold" style="fill:#9A7222;">3. กลไก 33 วาระสู่ 2033</text>
+  <text x="636" y="656" class="small">• ก่อตัวจาก ซาคุตัน อุซุย + ข้าวโฮชิอิ 20 ปี</text>
+  <text x="636" y="673" class="small">• ครั้งที่ 63 (2025–2033): ยามางูจิไซ 2025</text>
+  <text x="636" y="690" class="small">• ชุมชนอุจิ–ยามาดะร่วม โอคิฮิกิ</text>
+  <text x="636" y="707" class="small">  (คาวาบิกิ 19 คณะ + โอคาบิกิ 58 คณะ)</text>
+  <text x="636" y="724" class="small">• โอะชิราอิชิโมจิ ปูกรวดขาว ก.ค.–ต.ค. 2033</text>
+  <text x="636" y="741" class="small">• ธำรง โทโควากะ ผ่านแรงงานศรัทธา</text>
+
+  <line x1="872" y1="690" x2="898" y2="690" stroke="#9A7222" stroke-width="2.5" marker-end="url(#arrowGold)"/>
+
+  <rect x="900" y="614" width="234" height="154" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="1017" y="636" text-anchor="middle" class="bodyBold" style="fill:#2D5A3C;">4. สู่บทที่ 5: ชินโป 714 ชนิด</text>
+  <text x="914" y="656" class="small">• "โชโซอินแห่งยุคปัจจุบัน"</text>
+  <text x="914" y="673" class="small">• 525 องโชโซคุ + 189 ชินโป</text>
+  <text x="914" y="690" class="small">  รวม 1,576 ชิ้นทุก 20 ปี</text>
+  <text x="914" y="707" class="small">• เหล็ก ทาทาระ, กินเฮียวมง 33 ขั้น,</text>
+  <text x="914" y="724" class="small">  ทอผ้า 16 ชนิด &amp; ไหม โคอิชิมารุ</text>
+  <text x="914" y="741" class="small">• หมุนเวียนเป็น โคชินโป 40 ปี</text>
+
+  <text x="42" y="810" class="small">แหล่งข้อมูล: ch04_sec01 &amp; ch04_sec05 — Hamajima (2001, 2002, 2005, 2008); Maruyama (1992, 2015); Jingū Shichō (2026); Sengūkan (2026); Utsuno (2009); Uneno (2007) [1]–[10]</text>
+</svg>

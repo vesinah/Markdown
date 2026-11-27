@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15">
+  <Metadata>
+    <Creator>Bad Example For Lab 03 Debugging</Creator>
+    <Created>2026-11-25T10:00:00Z</Created>
+    <LastChange>2026-11-25T10:00:00Z</LastChange>
+  </Metadata>
+  <Page imageFilename="sample_archival_folio.svg" imageWidth="1000" imageHeight="560">
+    <TextRegion id="r_margin" custom="structure {type:MarginTextZone;}">
+      <Coords points="30,110 125,110 125,470 30,470"/>
+      <!-- BUG 1: MarginalLine does NOT exist in SegmOnto! Must be DefaultLine -->
+      <TextLine id="l_bad1" custom="structure {type:MarginalLine;}">
+        <Coords points="40,150 115,150 115,230 40,230"/>
+        <!-- BUG 2: Missing Baseline element! -->
+        <TextEquiv><Unicode>หมายเหตุ: สอบทานแล้ว</Unicode></TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <!-- BUG 3: HoleZone is non-standard! Must be DamageZone:hole -->
+    <UnknownRegion id="r_bad_hole" custom="structure {type:HoleZone;}">
+      <Coords points="486,341 554,341 554,409 486,409"/>
+    </UnknownRegion>
+  </Page>
+</PcGts>

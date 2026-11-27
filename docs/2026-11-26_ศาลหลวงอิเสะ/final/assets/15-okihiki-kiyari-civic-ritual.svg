@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9A7222"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 22px; font-weight: 700; fill: #FAF7F0; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 500; fill: #E1EFF5; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 700; fill: #26221C; }
+    .body { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 11.5px; font-weight: 400; fill: #332E27; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 10.5px; font-weight: 400; fill: #595248; }
+  </style>
+
+  <rect width="1200" height="840" fill="url(#bgGrad)"/>
+  <rect x="20" y="18" width="1160" height="804" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="1160" height="70" rx="10" fill="#2F6F8F"/>
+  <text x="46" y="48" class="title">แผนผัง 10.3: ระบบพิธีเมือง "โอคิฮิกิ – โอชิราอิชิโมจิ", วิกฤตประชากร "โฮเออิดัง", และดนตรี "อิเสะ คิยาริ"</text>
+  <text x="46" y="70" class="subtitle">จุดเปลี่ยนปี ค.ศ. 1585 (ครั้งที่ 41) กำหนดการครั้งที่ 63 (2026–2033) วิเคราะห์ ArcGIS 77 คณะ (Itai 2025) และโครงสร้างเสียงเฮเทอโรโฟนี (Niwa 2024)</text>
+
+  <!-- Top Band: Okihiki Dual Stream & Oshiraishimochi -->
+  <rect x="42" y="106" width="1116" height="224" rx="8" fill="#FFFFFF" stroke="#2F6F8F" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="42" y="106" width="1116" height="32" rx="7" fill="#1F3A52"/>
+  <text x="64" y="127" class="boxTitle">1. โครงสร้างทวิสายของพิธีชุมชน ชินเรียว มิน (จากครั้งที่ 41 ค.ศ. 1585 สู่ครั้งที่ 63 ค.ศ. 2026–2033)</text>
+
+  <!-- Naikū Kawabiki -->
+  <rect x="62" y="150" width="340" height="162" rx="6" fill="#EAF4F8" stroke="#2F6F8F" stroke-width="1.3"/>
+  <text x="232" y="172" text-anchor="middle" class="bodyBold" style="fill:#2F6F8F;">สายน้ำ: คาวาบิกิ (川曳) → ไนกู</text>
+  <text x="76" y="194" class="small">• ชุมชนรับผิดชอบ: เขต อุจิ 6 ตำบล (宇治六郷)</text>
+  <text x="76" y="211" class="small">• ครั้งที่ 62 (ค.ศ. 2013): เข้าร่วม 19 คณะ</text>
+  <text x="76" y="228" class="small">  (คณะโอมินาโตะร่วมทั้งสายน้ำและสายบก)</text>
+  <text x="76" y="245" class="small">• เส้นทาง: ลากซุงฮิโนกิทวนลำน้ำอิซุซุเข้าเขตไนกู</text>
+  <text x="76" y="262" class="small">• กำหนดการครั้งที่ 63: เม.ย.–ก.ค. 2026 &amp; พ.ค.–ก.ค. 2027</text>
+  <text x="76" y="294" class="small" style="font-weight:700;fill:#2F6F8F;">เริ่มจัดพร้อมกันทั้งสองศาลในปีเดียวตั้งแต่ ค.ศ. 1585</text>
+
+  <!-- Gekū Rikubiki -->
+  <rect x="422" y="150" width="340" height="162" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.3"/>
+  <text x="592" y="172" text-anchor="middle" class="bodyBold" style="fill:#9A7222;">สายบก: ริคุบิกิ / โอกาบิกิ (陸曳) → เกกู</text>
+  <text x="436" y="194" class="small">• ชุมชนรับผิดชอบ: เขต ยามาดะ 12 ตำบล (山田十二郷)</text>
+  <text x="436" y="211" class="small">• ครั้งที่ 62 (ค.ศ. 2013): เข้าร่วม 58 คณะ</text>
+  <text x="436" y="228" class="small">  (รวมทั้งระบบหลังสงคราม 76–80 คณะ โฮเออิดัง)</text>
+  <text x="436" y="245" class="small">• พาหนะ: บรรทุกซุงบนรถลากไม้ขนาดใหญ่ โอคุมะ</text>
+  <text x="436" y="262" class="small">• อาสาสาธารณะ อิจินิจิ ชินเรียว มิน: ~76,000 คน (ครั้งที่ 62)</text>
+  <text x="436" y="294" class="small" style="font-weight:700;fill:#9A7222;">มรดกพื้นบ้านที่จับต้องไม่ได้ของชาติ: ค.ศ. 1966</text>
+
+  <!-- Oshiraishimochi -->
+  <rect x="782" y="150" width="356" height="162" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.3"/>
+  <text x="960" y="172" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">พิธีปูกรวดขาว: โอชิราอิชิโมจิ (お白石持)</text>
+  <text x="796" y="194" class="small">• ช่วงเวลา: โค้งสุดท้ายก่อนพิธี เซ็นเงียว โนะ งิ</text>
+  <text x="796" y="211" class="small">• ครั้งที่ 63: เดือน ก.ค. – ต.ค. 2033 (ก่อนอัญเชิญ ต.ค.)</text>
+  <text x="796" y="228" class="small">• วิธีปฏิบัติ: คัดกรวดขาวจากหาดแม่น้ำมิยางาวะห่อผ้าขาว</text>
+  <text x="796" y="245" class="small">  นำไปวางปูพื้นลานพระวิหารใหม่รอบ โชเด็น</text>
+  <text x="796" y="262" class="small">• วิวัฒนาการทางประวัติศาสตร์: ธรรมนูญ 1641 ห้าม มิยะโมริ</text>
+  <text x="796" y="279" class="small">  รีดไถเงินในนามกรวดขาว (Tanito 2015); ขึ้นทะเบียนชาติ 1973</text>
+
+  <!-- Bottom Left: Itai (2025) ArcGIS Demographic Chart -->
+  <rect x="42" y="350" width="556" height="454" rx="8" fill="#FFFFFF" stroke="#8B261D" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="350" width="556" height="34" rx="7" fill="#8B261D"/>
+  <text x="320" y="372" text-anchor="middle" class="boxTitle">2. วิกฤตประชากรในขอบเขต 77 คณะ "โฮเออิดัง" (2005–2020, Itai 2025)</text>
+
+  <text x="62" y="406" class="bodyBold">การวิเคราะห์ ArcGIS Pro + สำมะโน e-Stat (ประชากรเมืองอิเสะลดลงรวม ~12,000 คน):</text>
+
+  <!-- Summary Split Bar (63 vs 14) -->
+  <rect x="62" y="418" width="422" height="32" rx="4" fill="#8B261D"/>
+  <text x="273" y="439" text-anchor="middle" class="boxTitle" style="font-size:12px;">63 คณะประชากรลดลง (81.8%) — กระจุกในย่านเมืองเก่า</text>
+  <rect x="486" y="418" width="92" height="32" rx="4" fill="#2D5A3C"/>
+  <text x="532" y="439" text-anchor="middle" class="boxTitle" style="font-size:12px;">14 คณะ (18.2%)</text>
+
+  <!-- Diverging Bar Chart Axis (x=310 is 0%) -->
+  <line x1="310" y1="468" x2="310" y2="692" stroke="#554D3E" stroke-width="1.5"/>
+  <text x="310" y="464" text-anchor="middle" class="small">0%</text>
+  <text x="175" y="464" text-anchor="middle" class="small">-35%</text>
+  <text x="455" y="464" text-anchor="middle" class="small">+38%</text>
+
+  <!-- Shrinking Bars (Scale: 1% = 4 px left of 310) -->
+  <text x="318" y="492" class="small">มิยางาวะโจ (เมืองเก่า)</text>
+  <rect x="176" y="478" width="134" height="20" rx="2" fill="#8B261D"/>
+  <text x="170" y="492" text-anchor="end" class="bodyBold" style="fill:#8B261D;">-33.56%</text>
+
+  <text x="318" y="524" class="small">เคียวมาจิ (เมืองเก่า)</text>
+  <rect x="179" y="510" width="131" height="20" rx="2" fill="#A63A30"/>
+  <text x="173" y="524" text-anchor="end" class="bodyBold" style="fill:#8B261D;">-32.66%</text>
+
+  <text x="318" y="556" class="small">โซเนะโจ (เมืองเก่า)</text>
+  <rect x="180" y="542" width="130" height="20" rx="2" fill="#B84B41"/>
+  <text x="174" y="556" text-anchor="end" class="bodyBold" style="fill:#8B261D;">-32.50%</text>
+
+  <!-- Growing Bars (Scale: 1% = 4 px right of 310) -->
+  <text x="302" y="600" text-anchor="end" class="small">มาเอยามะโจ (ชานเมือง)</text>
+  <rect x="310" y="586" width="148" height="20" rx="2" fill="#2D5A3C"/>
+  <text x="464" y="600" class="bodyBold" style="fill:#2D5A3C;">+37.07%</text>
+
+  <text x="302" y="632" text-anchor="end" class="small">โองิโจ (ชานเมือง)</text>
+  <rect x="310" y="618" width="92" height="20" rx="2" fill="#3D7550"/>
+  <text x="408" y="632" class="bodyBold" style="fill:#2D5A3C;">+23.06%</text>
+
+  <text x="302" y="664" text-anchor="end" class="small">คาโนมิโจ (ชานเมือง)</text>
+  <rect x="310" y="650" width="85" height="20" rx="2" fill="#4D8C62"/>
+  <text x="401" y="664" class="bodyBold" style="fill:#2D5A3C;">+21.13%</text>
+
+  <!-- Comparison Box -->
+  <rect x="62" y="706" width="516" height="82" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1"/>
+  <text x="76" y="726" class="bodyBold">ความเหลื่อมล้ำฐานประชากรปี ค.ศ. 2005:</text>
+  <text x="76" y="744" class="small">• 10 คณะที่ลดลงสูงสุด มีประชากรเฉลี่ยเพียง 554.07 คน/คณะ (เสี่ยงขาดคนลากซุง)</text>
+  <text x="76" y="761" class="small">• 10 คณะที่เพิ่มขึ้นสูงสุด มีประชากรเฉลี่ย 1,613.58 คน/คณะ (+โครงการ อิจินิจิ ชินเรียว มิน)</text>
+  <text x="76" y="778" class="small">• ครั้งที่ 62 มี 3 คณะต้องยุบเลิกขณะเกิดคณะใหม่ในเขตชานเมือง</text>
+
+  <!-- Bottom Right: Niwa (2024) Ise Kiyari Heterophony -->
+  <rect x="622" y="350" width="536" height="454" rx="8" fill="#FFFFFF" stroke="#9A7222" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="622" y="350" width="536" height="34" rx="7" fill="#9A7222"/>
+  <text x="890" y="372" text-anchor="middle" class="boxTitle">3. ดุริยางคศิลป์ อิเสะ คิยาริ: โครงสร้าง "เฮเทอโรโฟนี" (Niwa 2024)</text>
+
+  <text x="642" y="406" class="bodyBold">นิรุกติศาสตร์คู่: 木を遣る ("เคลื่อนย้ายไม้") + 気を遣る ("ส่งพลังใจร่วมแรง")</text>
+
+  <!-- Graphic of Sai & Heterophonic Waveforms -->
+  <rect x="642" y="420" width="496" height="156" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="658" y="442" class="bodyBold" style="fill:#9A7222;">ก. การกลับด้านกฎเสียงประสาน (จากบทเพลง《水揚げ》 ชาย 3 คน ~1 นาที 15 วิ)</text>
+
+  <!-- Sai Circle Diagram -->
+  <circle cx="715" cy="505" r="36" fill="none" stroke="#8B261D" stroke-width="2.5" stroke-dasharray="5,3"/>
+  <path d="M 715,469 A 36,36 0 1,1 680,505" fill="none" stroke="#8B261D" stroke-width="3" marker-end="url(#arrowRed)"/>
+  <text x="715" y="502" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">พู่ ไซ</text>
+  <text x="715" y="518" text-anchor="middle" class="small">1 จังหวะ</text>
+  <text x="715" y="556" text-anchor="middle" class="small">หมุนวงแนวตั้ง (มือขวา)</text>
+
+  <!-- Heterophonic Voice Lines -->
+  <path d="M 790,485 Q 830,468 870,488 T 950,484 T 1030,492 T 1115,480" fill="none" stroke="#1F3A52" stroke-width="2.5"/>
+  <path d="M 790,498 Q 835,478 878,500 T 958,494 T 1038,504 T 1115,492" fill="none" stroke="#8B261D" stroke-width="2.2" stroke-dasharray="6,3"/>
+  <path d="M 790,512 Q 825,492 868,510 T 946,506 T 1026,514 T 1115,504" fill="none" stroke="#2D5A3C" stroke-width="2"/>
+  <text x="952" y="538" text-anchor="middle" class="small">ความคลาดเคลื่อนเชิงเวลาต่อเนื่อง &amp; เชิงซ้อนพร้อมกัน (声の密度)</text>
+  <text x="952" y="556" text-anchor="middle" class="small" style="font-weight:700;fill:#8B261D;">ขั้นคู่ 2 ไมเนอร์ (短2度) เป็นฐาน — ระดับเสียงซ้อนกันสร้างความตึงเครียดแทน</text>
+
+  <!-- Types & Institutions -->
+  <rect x="642" y="590" width="496" height="106" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1"/>
+  <text x="658" y="610" class="bodyBold" style="fill:#1F3A52;">ข. จำแนกบทเพลงตามหน้างาน &amp; ระดับเสียงตามบริบทพิธี:</text>
+  <text x="658" y="628" class="small">• มิซึอาเงะ คิยาริ (ลากซุงขึ้นจากบ่อ) → ฮนคิยาริ (บนรถลาก) → โดชูอุตะ (เดินขบวน)</text>
+  <text x="658" y="645" class="small">• 《曳き込み》 (ชักลาก): เริ่มเสียง es–f | 《祝》 (เฉลิมฉลอง): สูงขึ้นราวขั้นคู่ 3 ที่ g–as</text>
+  <text x="658" y="662" class="small">• เทคนิคเอื้อน: ชะคุอิอาเงะ (しゃくい上げ) &amp; อุจินาโอชิ (打ち直し)</text>
+  <text x="658" y="679" class="small">• การสืบทอด: โฮชิไค (1963), ฮัตสึโฮบิกิ ประจำปี (1972), ฝ่ายเยาวชน (10–70 ปี)</text>
+
+  <!-- Hayagake -> Shinsosai box -->
+  <rect x="642" y="708" width="496" height="80" rx="6" fill="#F2F7F4" stroke="#2D5A3C" stroke-width="1"/>
+  <text x="658" y="728" class="bodyBold" style="fill:#2D5A3C;">ค. ศาสนาชุมชนเมืองอุจิ–ยามาดะ (Tsukamoto &amp; Motozawa 2010):</text>
+  <text x="658" y="746" class="small">• สมัยเอโดะ: แยกชัดแต่อยู่ร่วมกับ 227 วัด (1670); ห้ามตีระฆัง 7 วันช่วงเซ็งงู; พิธีศพ ฮายางาเกะ</text>
+  <text x="658" y="763" class="small">• หลังเมจิ 1868: ยุบวัด 146/161 แห่ง; มิคังนางิ คิโยนาโอะ ออก ชินมินโซชิกิ เลิกฮายางาเกะ (1872)</text>
+
+  <text x="42" y="814" class="small">แหล่งข้อมูล: Itai (2025); Jingū Shichō (2026); Tanito (2015); Niwa (2024); Tsukamoto (2010); Motozawa (2010) [1]–[8]</text>
+</svg>

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C89B3C"/>
+      <stop offset="100%" stop-color="#9A7222"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9A7222"/>
+    </marker>
+    <marker id="arrowNavy" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1F3A52"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#8B261D"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 23px; font-weight: 700; fill: #1F2421; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13.5px; font-weight: 500; fill: #554D3E; }
+    .secTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 15.5px; font-weight: 700; fill: #1F2421; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 700; fill: #26221C; }
+    .body { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 400; fill: #332E27; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 11px; font-weight: 400; fill: #595248; }
+    .badge { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 11.5px; font-weight: 700; fill: #FFFFFF; }
+  </style>
+
+  <rect width="1200" height="840" fill="url(#bgGrad)"/>
+  <rect x="24" y="20" width="1152" height="800" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="24" y="20" width="1152" height="74" rx="10" fill="#1F3A52"/>
+  <text x="50" y="52" class="title" style="fill:#FAF7F0;">แผนผัง 8.2: โครงสร้างอำนาจนักบวช ตระกูลอาราคิดะ–วาตาไร สถาบัน *ไซโอ* และเครือข่าย *ชินกุง–มิคุริยะ*</text>
+  <text x="50" y="75" class="subtitle" style="fill:#CFE0ED;">การเปลี่ยนผ่านจากระบบ *ริคีวอิน* สู่ *ไซชุกุดาชิบูมิ* ศต. 11 (Hiki 2025), วิกฤต *เซ็งงู*–แม่ชี *เคโคอิน*, และระบบ *จิงงูชิโจ*</text>
+
+  <!-- Left Panel: Priesthood Hierarchy & 11c Power Shift -->
+  <rect x="48" y="114" width="545" height="440" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="1.8" filter="url(#shadow)"/>
+  <text x="68" y="142" class="secTitle" style="fill:#1F3A52;">1. ลำดับชั้นนักบวชและการเปลี่ยนดุลอำนาจ (โบราณ $\rightarrow$ กลาง $\rightarrow$ ปัจจุบัน)</text>
+
+  <!-- Hierarchy Chain -->
+  <rect x="190" y="158" width="260" height="36" rx="6" fill="#8B261D"/>
+  <text x="320" y="181" text-anchor="middle" class="boxTitle">องค์พระจักรพรรดิ &amp; กรม *จิงงิคัง*</text>
+  <line x1="320" y1="194" x2="320" y2="212" stroke="#9A7222" stroke-width="2" marker-end="url(#arrowGold)"/>
+
+  <rect x="150" y="214" width="340" height="46" rx="6" fill="#FAF5EA" stroke="#C89B3C" stroke-width="1.8"/>
+  <text x="320" y="234" text-anchor="middle" class="bodyBold">ไซชุ (祭主 — เดิมตระกูล *โอนากาโตมิ* / ปัจจุบันราชสกุลหญิง)</text>
+  <text x="320" y="250" text-anchor="middle" class="small">ผู้ถวายคำอธิษฐานและอัญเชิญ *โฮเฮ*; ใช้ *ไซชุกุดาชิบูมิ* เข้าแทรกตั้งแต่ ค.ศ. 1068</text>
+
+  <line x1="320" y1="260" x2="210" y2="282" stroke="#1F3A52" stroke-width="2" marker-end="url(#arrowNavy)"/>
+  <line x1="320" y1="260" x2="430" y2="282" stroke="#1F3A52" stroke-width="2" marker-end="url(#arrowNavy)"/>
+
+  <rect x="68" y="284" width="246" height="72" rx="6" fill="#F4F7FA" stroke="#1F3A52" stroke-width="1.5"/>
+  <text x="191" y="304" text-anchor="middle" class="bodyBold" style="fill:#1F3A52;">ไดกูจิ–โชกูจิ (大宮司・少宮司)</text>
+  <text x="80" y="322" class="small">• เจ้ากรมบริหาร *ไดจิงงูชิ* ณ ริคีวอิน</text>
+  <text x="80" y="338" class="small">• ออก *กูจิฟุ* $\rightarrow$ *กูจิโจเซ็น* (1068–)</text>
+  <text x="80" y="352" class="small">• ดูแล *จิงงู เคบิอิชิ* และกองคลังส่วย</text>
+
+  <rect x="330" y="284" width="246" height="72" rx="6" fill="#FDF2F0" stroke="#8B261D" stroke-width="1.5"/>
+  <text x="453" y="304" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">เจ้าหญิง *ไซโอ* (斎王 — *ไซกูเรียว*)</text>
+  <text x="342" y="322" class="small">• เสี่ยงทาย *โบคุโจ* จากเชื้อพระวงศ์</text>
+  <text x="342" y="338" class="small">• ขบวนเสด็จ *กุนโค* สู่ *ไซกู* (เมวะ)</text>
+  <text x="342" y="352" class="small">• ประวัติ: อิโนอูเอะ (772) ถึง โชชิ (1336)</text>
+
+  <!-- Two Clans -->
+  <rect x="68" y="374" width="246" height="94" rx="6" fill="#FFF8F5" stroke="#8B261D" stroke-width="1.4"/>
+  <text x="191" y="394" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">ตระกูลอาราคิดะ (荒木田氏 — ไนกู)</text>
+  <text x="80" y="414" class="small">• ผูกขาด *เนงิ–กนเนงิ–อูจินโดะ* ไนกู</text>
+  <text x="80" y="430" class="small">• ผู้ปฏิบัติพิธีหลักใกล้ *ยาตะ โนะ คางามิ*</text>
+  <text x="80" y="446" class="small">• สร้างองค์กรร่วม *คีวโจ* ในทศวรรษ 1130</text>
+  <text x="80" y="462" class="small">• นักประพันธ์–เร็นงะ: *เรโจ* (Kumooka 2025)</text>
+
+  <rect x="330" y="374" width="246" height="94" rx="6" fill="#F2F7F4" stroke="#2D5A3C" stroke-width="1.4"/>
+  <text x="453" y="394" text-anchor="middle" class="bodyBold" style="fill:#2D5A3C;">ตระกูลวาตาไร (度会氏 — เกกู)</text>
+  <text x="342" y="414" class="small">• ผูกขาดตำแหน่ง *เนงิ* เกกู + *มิเคเด็น*</text>
+  <text x="342" y="430" class="small">• ขบวนการเทววิทยา *อิเสะชินโต* (*โกบุโชะ*)</text>
+  <text x="342" y="446" class="small">• *วาตาไร อิเอยูกิ*, *โนบูโยชิ*, *โอนชิ*</text>
+  <text x="342" y="462" class="small">• ดูแล *โทโยมิยาซากิ บุงโกะ* (1648)</text>
+
+  <rect x="68" y="482" width="508" height="58" rx="5" fill="#F8F5EE" stroke="#C7B99B" stroke-width="1"/>
+  <text x="80" y="502" class="bodyBold">จุดเปลี่ยนยุคสมัยใหม่ (1871–ปัจจุบัน — *จิงงูชิโจ*):</text>
+  <text x="80" y="520" class="small">• ค.ศ. 1871: ยกเลิกสืบสายตระกูล (*เซชูไฮชิ*) | ค.ศ. 1945: สถานะ *ชูเกียวโฮจิง* (นิติบุคคลศาสนา)</text>
+  <text x="80" y="534" class="small">• ปัจจุบัน: *ไซชุ* จากราชสกุล, พระราชทาน *โกะไนโดคิง* (19 พ.ย. 2026), สถาบันอบรม *จิงงูเค็นชูโจ*</text>
+
+  <!-- Right Panel: Economic Foundation (Shingun, Kanbe, Mikuriya, Yakubukumai) -->
+  <rect x="612" y="114" width="540" height="440" rx="8" fill="#FFFFFF" stroke="#8B261D" stroke-width="1.8" filter="url(#shadow)"/>
+  <text x="632" y="142" class="secTitle" style="fill:#8B261D;">2. เศรษฐกิจฐานราก: *ชินกุง–คัมเบะ–มิคุริยะ–ยาคุบุคุไม*</text>
+
+  <rect x="632" y="160" width="500" height="84" rx="6" fill="#FAF5EA" stroke="#C89B3C" stroke-width="1.2"/>
+  <text x="646" y="182" class="bodyBold" style="fill:#8B651A;">ก. อาณาเขตพิเศษ *ชินกุง* (神郡) &amp; ครัวเรือน *คัมเบะ* (神戸):</text>
+  <text x="646" y="200" class="body">• อิเสะเป็น 1 ใน 7 *ชิงงุน* นอกเขตคินาอิ (อำเภอวาตาไร–ทากิ–อิอิโนะ–ซุซุกะ–อังโกะ ฯลฯ)</text>
+  <text x="646" y="218" class="body">• ระบบบริหารกึ่งอิสระ: ตำรวจ *จิงงู เคบิอิชิ* และศาลตำบล *กุนมันโดโคโระ* (*ฮิคิ* 2025)</text>
+  <text x="646" y="236" class="small">• เสถียรภาพภาษีและส่วยข้าวที่หล่อเลี้ยงการประกอบพิธี 1,500+ วาระ</text>
+
+  <rect x="632" y="256" width="500" height="90" rx="6" fill="#F2F7F4" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="646" y="278" class="bodyBold" style="fill:#1E4029;">ข. เครือข่าย *มิคุริยะ* (御厨) &amp; *ยาคุบุคุไม* (役夫工米):</text>
+  <text x="646" y="296" class="body">• ที่ดิน *มิคุริยะ* กว่าพันแห่งทั่วญี่ปุ่น (เช่น คันโต: โอบะ, ซากุยามะ — *โคมิยามะ* 2026)</text>
+  <text x="646" y="314" class="body">• ภาษีแผ่นดิน *ยาคุบุคุไม* เก็บจากนาข้าวทุกแคว้น (*โชเอ็ง–โคคุเงียว*) เพื่อสร้างศาลทุก 20 ปี</text>
+  <text x="646" y="332" class="small">• ทำเนียบทรัพย์สินยุคกลาง: *ชินโปโช* (神鳳鈔 — มรดกวัฒนธรรมแห่งชาติ)</text>
+
+  <rect x="632" y="358" width="500" height="180" rx="6" fill="#FDF2F0" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="646" y="380" class="bodyBold" style="fill:#8B261D;">ค. วิกฤตการณ์ยุคกลาง การฟื้นฟูของ *เคโคอิน* สู่ *ชูอินโจ* สมัยเอโดะ:</text>
+  <text x="646" y="400" class="body">• สงครามโอนิน–เซ็นโกคุทำให้ *ชิงกุง–มิคุริยะ* ถูกขุนศึกยึดครอง จนเซ็งงูหยุดชะงัก:</text>
+  <text x="646" y="418" class="bodyBold">  – เกกูหยุด **129 ปี** (1434–1563)  |  ไนกูหยุด **123 ปี** (1462–1585)</text>
+  <text x="646" y="438" class="body">• แม่ชี **เคโคอิน เซย์จุน** และ **เคโคอิน ชูโย** ระดมทุน *คันจิน* และได้รับพระราชสาส์นจักรพรรดิ</text>
+  <text x="646" y="456" class="body">  รวมทั้งการอุปถัมภ์จาก โอดะ โนบุนางะ และ โทโยโทมิ ฮิเดโยชิ ฟื้นฟูสำเร็จปี 1563 และ 1585</text>
+  <text x="646" y="476" class="body">• ค.ศ. 1603: โทคุงาวะ อิเอยาสึออกตราประทับ *ชูอินโจ* (朱印状) และดูแลกติกา *โชคุเอะเร*</text>
+  <text x="646" y="494" class="small">  (*ทสึคาโมโตะ* 2000; *ฮามาจิมะ* 2008) ควบคู่กับ *จิงงูฮิชูเกียวรง* และประเด็นรัฐธรรมนูญหลัง 1945</text>
+  <text x="646" y="512" class="small">  (*ทานากะ* 2021)</text>
+
+  <!-- Bottom Strip: Saikū Archaeological Complex & Onshi System -->
+  <rect x="48" y="572" width="1104" height="226" rx="8" fill="#FFFFFF" stroke="#6E5A3E" stroke-width="1.8" filter="url(#shadow)"/>
+  <text x="68" y="600" class="secTitle">3. มหานครตำหนัก *ไซกู* (斎宮跡 — อำเภอเมวะ) และเครือข่ายนายหน้า *ออนชิ* (御師)</text>
+
+  <rect x="68" y="618" width="520" height="162" rx="6" fill="#F4F7FA" stroke="#2F6F8F" stroke-width="1.2"/>
+  <text x="82" y="640" class="bodyBold" style="fill:#1F3A52;">ก. โบราณสถาน *ไซกูอาโตะ* (อ้างอิง *เมวะ* 2025; *เอโนมูระ* 2007; *โอเรียว* 2014):</text>
+  <text x="82" y="660" class="body">• ผังเมืองกริดสี่เหลี่ยมยุคเฮอัง (ห่างไนกู–เกกูตรง *คามิ โนะ ชิคาซาไค* ริมแม่น้ำอิโซเบะ/คุชิดะ)</text>
+  <text x="82" y="678" class="body">• แบ่งเขตใน (*ไนอิน*) เขตกลาง (*ชูอิน*) เขตนอก (*เกอิน*): วิหารเสาฝังดินและที่ว่าการ *ไซกูเรียว*</text>
+  <text x="82" y="696" class="body">• โครงสร้างอำนาจและภัยเหตุ: คดีถอดถอนเจ้าหญิง *อิโนอูเอะ* (772) และปริศนาไฟไหม้ *"ชินกะ"* (神火)</text>
+  <text x="82" y="714" class="small">• เจ้าหญิง *ไซโอ* ทำหน้าที่ *มิทสึเอะชิโระ* เข้า *โชไซอิน–โนโนมิยะ* ก่อนจาริกสู่ *อิเสะ* ต่อเนื่องถึง ~60 พระองค์</text>
+  <text x="82" y="732" class="small">• *มิวอิกิโกะ / โมโนอิมิ* (物忌子): บุตรธิดานักบวชผู้บริสุทธิ์ที่รับใช้ภายในพระตำหนัก (*ทสึดะ* 1993)</text>
+
+  <rect x="612" y="618" width="520" height="162" rx="6" fill="#FAF5EA" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="626" y="640" class="bodyBold" style="fill:#8B651A;">ข. ระบบ *ออนชิ* (御師) สมัยต้นสมัยใหม่ (อ้างอิง *ทานิโตะ* 2015–ch08/ch10; *ฟุรุยะ* 2014):</text>
+  <text x="626" y="660" class="body">• พัฒนาจากผู้ประกอบคำอธิษฐานแทนนักรบและราษฎรสู่เครือข่าย *ดันนะบะ* ระดับชาติ</text>
+  <text x="626" y="678" class="body">• ทำหน้าที่ครบวงจร: อธิษฐานส่วนตัว, แจกจ่าย *โอฮาระเอะ ไทมะ*, บริหารโรงแรมที่พัก (*ชุคุโบะ*),</text>
+  <text x="626" y="696" class="body">  และประสานกับสภาเมือง *ยามาดะ ซันโป* (山田三方) ด้านสิทธิพื้นที่และข้อพิพาทการค้า</text>
+  <text x="626" y="714" class="small">• ช่วงรุ่งเรืองยุคเอโดะมี *ออนชิ* เกือบ 900 สำนัก (ฝั่งเกกูและไนกู) ครอบคลุมครัวเรือนแทบทั้งประเทศ</text>
+  <text x="626" y="732" class="small">• ยกเลิกโดยคำสั่งรัฐเมจิ ค.ศ. 1871 เพื่อแยกกิจการ *จิงงูไทมะ* เข้าสู่ศูนย์กลางทางการ</text>
+</svg>

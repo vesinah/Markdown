@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <defs>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1E293B" flood-opacity="0.10"/>
+    </filter>
+    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <marker id="arrSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="720" fill="#FAF8F3" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#hdrGrad)"/>
+  <text x="48" y="50" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF">ภาพที่ 13: แผนผังเลือกสายการเทรนโมเดล (Track A / B / C) ตามจำนวนข้อมูลจริงและเครื่องที่มี</text>
+  <text x="48" y="77" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="14" fill="#CBD5E1">คู่มือตัดสินใจสำหรับหัวหน้าโครงการวิจัย: เริ่มต้นตอนมีข้อมูลน้อยเท่าไร ใช้วิธีใด และขยับไปสายไหนเมื่อข้อมูลโตขึ้น</text>
+
+  <!-- Top Decision Tree -->
+  <rect x="24" y="112" width="1152" height="270" rx="14" fill="#FFFFFF" stroke="#CBD5E1" filter="url(#shadow)"/>
+  <rect x="424" y="128" width="352" height="44" rx="22" fill="#1E3A8A"/>
+  <text x="600" y="155" text-anchor="middle" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">มีข้อมูลใบลานจริงที่ตรวจแล้ว (verified_gold) กี่บรรทัด?</text>
+
+  <!-- Branches -->
+  <g stroke="#64748B" stroke-width="2" fill="none">
+    <path d="M 460 172 L 160 206" marker-end="url(#arrSlate)"/>
+    <path d="M 550 172 L 450 206" marker-end="url(#arrSlate)"/>
+    <path d="M 650 172 L 750 206" marker-end="url(#arrSlate)"/>
+    <path d="M 740 172 L 1035 206" marker-end="url(#arrSlate)"/>
+  </g>
+
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(38, 210)">
+    <!-- Option 1: < 500 -->
+    <rect x="0" y="0" width="264" height="154" rx="10" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
+    <text x="132" y="24" text-anchor="middle" font-size="13.5" font-weight="700" fill="#92400E">1. เพิ่งเริ่มต้น (&lt; 500 บรรทัด)</text>
+    <text x="14" y="48" font-size="12" fill="#334155">• ผลิตภาพสังเคราะห์ปูพื้น 300k–1.0M</text>
+    <text x="14" y="68" font-size="12" fill="#334155">• ใช้ Forced Alignment (แบบ MIDF)</text>
+    <text x="14" y="88" font-size="12" fill="#334155">  จับคู่คำปริวรรตที่มีแล้ว</text>
+    <text x="14" y="108" font-size="12" fill="#334155">• ถ้ายันต์วงกลม: ใช้ FLAME GNN</text>
+    <text x="14" y="128" font-size="12" fill="#92400E" font-weight="700">เป้าหมาย: เร่งสะสมให้ถึง 2k–3k บรรทัด</text>
+
+    <!-- Option 2: 2k - 5k -->
+    <rect x="280" y="0" width="276" height="154" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2.2"/>
+    <text x="418" y="24" text-anchor="middle" font-size="13.5" font-weight="700" fill="#065F46">2. ระยะหลัก (2,000–5,000 บรรทัด) ⭐</text>
+    <text x="294" y="48" font-size="12.5" font-weight="700" fill="#047857">Track A: PP-OCRv6 Small (H=64)</text>
+    <text x="294" y="68" font-size="12" fill="#334155">• + โล่ 4 ชั้นแก้คำหายาก + Balanced Pool</text>
+    <text x="294" y="88" font-size="12" fill="#334155">• เทียบคู่ Track B1 (OpenOCR SVTRv2)</text>
+    <text x="294" y="108" font-size="12" fill="#334155">  และ Track B2 (Kraken 7.2 / party)</text>
+    <text x="294" y="128" font-size="12" font-weight="700" fill="#059669">ผล: รันออฟไลน์บน CPU โน้ตบุ๊กได้เลย!</text>
+
+    <!-- Option 3: 15k - 30k+ -->
+    <rect x="572" y="0" width="276" height="154" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.8"/>
+    <text x="710" y="24" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1E40AF">3. ระยะโตเต็มที่ (15k–30k+ บรรทัด)</text>
+    <text x="586" y="48" font-size="12.5" font-weight="700" fill="#1D4ED8">Track C2: Routed Specialist ONNX</text>
+    <text x="586" y="68" font-size="12" fill="#334155">• แยกโมเดลเฉพาะทางตามพื้นผิว</text>
+    <text x="586" y="88" font-size="12" fill="#334155">  (ใบลาน vs สมุดไทยดำ vs RTI)</text>
+    <text x="586" y="108" font-size="12" fill="#334155">• ห้าม Merge น้ำหนัก! + Surgical KL</text>
+    <text x="586" y="128" font-size="12" font-weight="700" fill="#1E40AF">ผล: แม่นระดับ &lt; 1.5–2.5% gCER</text>
+
+    <!-- Option 4: VLM Research Lab -->
+    <rect x="864" y="0" width="260" height="154" rx="10" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.5"/>
+    <text x="994" y="24" text-anchor="middle" font-size="13.5" font-weight="700" fill="#5B21B6">4. ห้องแล็บ GPU (วิจัยอ่านทั้งหน้า)</text>
+    <text x="878" y="48" font-size="12.5" font-weight="700" fill="#6D28D9">Track C1: Compact VLM + RL</text>
+    <text x="878" y="68" font-size="12" fill="#334155">• Qwen3.5-2B / Typhoon V2 (GRPO)</text>
+    <text x="878" y="88" font-size="12" fill="#334155">  หรือ OpenThai 2.1 (Unlikelihood)</text>
+    <text x="878" y="108" font-size="12" fill="#334155">• ใช้ทำ Layout / VQA ในแล็บเท่านั้น</text>
+    <text x="878" y="128" font-size="12" font-weight="700" fill="#B91C1C">ไม่ใช้บน CPU เครื่องผู้ใช้ทั่วไป</text>
+  </g>
+
+  <!-- Bottom: Model Zoo Comparison -->
+  <rect x="24" y="398" width="1152" height="280" rx="14" fill="#FFFFFF" stroke="#E2D9C8" filter="url(#shadow)"/>
+  <text x="46" y="428" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="17" font-weight="700" fill="#0F172A">เปรียบเทียบจุดเด่น-จุดควรระวังของแต่ละสถาปัตยกรรม (เทียบวัดจริงบน CPU และคัมภีร์โบราณ)</text>
+
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(46, 446)">
+    <!-- Track A1 -->
+    <rect x="0" y="0" width="264" height="212" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+    <text x="14" y="26" font-size="14.5" font-weight="700" fill="#065F46">⭐ PP-OCRv6 Small (Track A)</text>
+    <text x="14" y="48" font-size="12.5" font-weight="700" fill="#059669">พระเอกของเหมรังษี (~7.7M)</text>
+    <text x="14" y="74" font-size="12.5" fill="#334155">• มีครู NRTR ช่วยสอนตอนเทรน แล้ว</text>
+    <text x="14" y="92" font-size="12.5" fill="#334155">  ตัดทิ้งตอนใช้งานจริง (0 ms ภาระ)</text>
+    <text x="14" y="114" font-size="12.5" fill="#334155">• พิสูจน์ใน MIDF ได้ 3.71% CER</text>
+    <text x="14" y="136" font-size="12.5" fill="#334155">• รัน CPU ~10–15 ms/บรรทัด</text>
+    <rect x="14" y="160" width="236" height="36" rx="6" fill="#059669"/>
+    <text x="132" y="183" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">ขนาด ~10 MB • รันในเหมรังษี</text>
+
+    <!-- Track A2 -->
+    <rect x="282" y="0" width="264" height="212" rx="10" fill="#F8FAFC" stroke="#94A3B8"/>
+    <text x="296" y="26" font-size="14.5" font-weight="700" fill="#0F172A">CRNN BiLSTM (Track A2)</text>
+    <text x="296" y="48" font-size="12.5" font-weight="700" fill="#475569">ตัวเทียบเบาสุด (~2.9M)</text>
+    <text x="296" y="74" font-size="12.5" fill="#334155">• เร็วที่สุดบน CPU เก่า (7.9 ms)</text>
+    <text x="296" y="96" font-size="12.5" fill="#334155">• เทรนจากข้อมูลจริง 4.2k–4.5k</text>
+    <text x="296" y="114" font-size="12.5" fill="#334155">  ได้ 1.70% CER (Manuscribe)</text>
+    <text x="296" y="136" font-size="12.5" fill="#475569">• ใช้เป็นคู่เทียบความเร็วและสูตร</text>
+    <rect x="296" y="160" width="236" height="36" rx="6" fill="#475569"/>
+    <text x="414" y="183" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">Baseline ทดสอบความเร็ว</text>
+
+    <!-- Track B -->
+    <rect x="564" y="0" width="264" height="212" rx="10" fill="#EFF6FF" stroke="#3B82F6"/>
+    <text x="578" y="26" font-size="14.5" font-weight="700" fill="#1E3A8A">OpenOCR SVTRv2 / Kraken 7.2</text>
+    <text x="578" y="48" font-size="12.5" font-weight="700" fill="#2563EB">สายวิจัยเปรียบเทียบ (Track B)</text>
+    <text x="578" y="74" font-size="12.5" fill="#334155">• SVTRv2-B (21M) ทำสถิติเขมร</text>
+    <text x="578" y="92" font-size="12.5" fill="#334155">  ได้ 0.73% CER (Anaksor-OCR)</text>
+    <text x="578" y="114" font-size="12.5" fill="#334155">• Kraken 7.2 / party อ่านทั้งหน้า</text>
+    <text x="578" y="136" font-size="12.5" fill="#334155">• FLAME GNN: อ่านยันต์วงกลม!</text>
+    <rect x="578" y="160" width="236" height="36" rx="6" fill="#2563EB"/>
+    <text x="696" y="183" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">รันเทียบใน GPU Lab (CPU ช้า 6×)</text>
+
+    <!-- Warning: PARSeq & VLM -->
+    <rect x="846" y="0" width="262" height="212" rx="10" fill="#FEF2F2" stroke="#EF4444"/>
+    <text x="860" y="26" font-size="14.5" font-weight="700" fill="#991B1B">⚠️ ตัวที่ห้ามใช้ผิดที่ผิดทาง!</text>
+    <text x="860" y="52" font-size="13" font-weight="700" fill="#B91C1C">1. ห้ามใช้ PARSeq อ่านบรรทัดยาว:</text>
+    <text x="860" y="72" font-size="12" fill="#475569">   Practical-ML พบว่าพังถึง 57.54%</text>
+    <text x="860" y="90" font-size="12" fill="#475569">   (เหมาะเฉพาะคำสั้นใน Intranetr)</text>
+    <text x="860" y="116" font-size="13" font-weight="700" fill="#B91C1C">2. อย่าหวังพึ่ง VLM แทน HTR:</text>
+    <text x="860" y="136" font-size="12" fill="#475569">   ขนาด 9B (P220) ยังผิดลายมือ</text>
+    <text x="860" y="154" font-size="12" fill="#475569">   16.79% และช้ากว่า ~500 เท่า</text>
+    <rect x="860" y="168" width="234" height="30" rx="6" fill="#DC2626"/>
+    <text x="977" y="188" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">เลือกเครื่องมือให้ถูกกับงาน</text>
+  </g>
+
+  <text x="24" y="704" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="12.5" fill="#64748B">อ้างอิงรายงานฉบับเต็ม: 03_KHOM_HTR_MODEL_TRAINING_PLAYBOOK.md (§0.2–0.3, บทที่ 3–5) และ 01_2026_OCR_HTR_STATE_OF_THE_ART_SURVEY.md (§6.2)</text>
+</svg>

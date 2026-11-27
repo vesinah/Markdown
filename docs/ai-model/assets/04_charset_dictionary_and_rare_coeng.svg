@@ -1,149 +1,114 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" width="100%" height="auto" font-family="'Sarabun', 'Noto Sans Thai', 'Leelawadee UI', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
   <defs>
-    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#1e293b"/>
-    </linearGradient>
-    <filter id="sh4" x="-4%" y="-4%" width="108%" height="108%">
-      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.45"/>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1E293B" flood-opacity="0.10"/>
     </filter>
+    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#312E81"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
   </defs>
 
-  <rect width="1200" height="780" rx="16" fill="url(#bg4)"/>
+  <rect width="1200" height="720" fill="#FAF8F3" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#hdrGrad)"/>
+  <text x="48" y="50" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF">ภาพที่ 4: สมุดทะเบียนคำตอบ 5,500 ก้อน (khom_rec_charset.json) และเกราะป้องกัน 4 ชั้นของคำซ้อนเชิงหายาก</text>
+  <text x="48" y="77" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="14" fill="#E0E7FF">เหตุใดแยกสระหน้าช่วยลดขนาดพจนานุกรมได้ 4 เท่า และวิธีสอนให้ AI อ่านคำซ้อนเชิงหายากอย่าง "ฑฺรฺย" ออกแม้ไม่เคยเจอในใบลานชุดแรก</text>
 
-  <!-- Title -->
-  <text x="600" y="42" text-anchor="middle" fill="#f8fafc" font-size="22" font-weight="bold">
-    เจาะลึกพจนานุกรม khom_rec_charset.json (5,000–6,000 ตัว) และการแก้ปัญหาคำซ้อนเชิงหายาก
-  </text>
-  <text x="600" y="70" text-anchor="middle" fill="#94a3b8" font-size="14.5">
-    วิธีสร้างพจนานุกรมคลัสเตอร์ขอม และวิธีสอนให้โมเดลรู้จัก &quot;คำซ้อนเชิงหายาก&quot; ครบทุกตัวแม้ไม่มีในใบลานจริง
-  </text>
+  <!-- Left Column: Charset Dictionary Structure -->
+  <rect x="24" y="112" width="550" height="556" rx="14" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="24" y="112" width="550" height="44" rx="14" fill="#E0E7FF"/>
+  <rect x="24" y="142" width="550" height="14" fill="#E0E7FF"/>
+  <text x="299" y="140" text-anchor="middle" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="17" font-weight="700" fill="#312E81">โครงสร้างสมุดพจนานุกรม khom_rec_charset.json (~5,500 ช่อง)</text>
 
-  <!-- Top Section: Anatomy of khom_rec_charset.json -->
-  <g transform="translate(40, 90)" filter="url(#sh4)">
-    <rect width="1120" height="245" rx="12" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
-    <text x="25" y="30" fill="#fbbf24" font-size="16.5" font-weight="bold">
-      ส่วนที่ 1: โครงสร้างภายในของไฟล์ khom_rec_charset.json (เปรียบเสมือนสมุดทะเบียน 5,500 ช่อง)
-    </text>
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(44, 170)">
+    <!-- Index 0 -->
+    <rect x="0" y="0" width="510" height="44" rx="6" fill="#F1F5F9" stroke="#64748B"/>
+    <text x="14" y="27" font-size="13.5" font-weight="700" fill="#0F172A">ช่อง 0: ช่องว่าง CTC ( "" )</text>
+    <text x="494" y="27" text-anchor="end" font-size="12.5" fill="#475569">จังหวะยกปากกา / คั่นตัวซ้ำ (ห้ามใช้ "[MASK]")</text>
 
-    <!-- 5 Category Blocks -->
-    <g transform="translate(20, 48)">
-      <!-- Block 0 -->
-      <rect x="0" y="0" width="130" height="135" rx="8" fill="#0f172a" stroke="#64748b" stroke-width="1.5"/>
-      <text x="65" y="28" text-anchor="middle" fill="#94a3b8" font-size="13" font-weight="bold">ช่องที่ 0</text>
-      <text x="65" y="64" text-anchor="middle" fill="#f8fafc" font-size="22" font-weight="bold">&quot;&quot;</text>
-      <text x="65" y="95" text-anchor="middle" fill="#cbd5e1" font-size="12">CTC Blank</text>
-      <text x="65" y="115" text-anchor="middle" fill="#64748b" font-size="11">(ตัวคั่นช่องว่าง)</text>
+    <!-- Index 1..5 -->
+    <rect x="0" y="52" width="510" height="68" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5"/>
+    <text x="14" y="76" font-size="14" font-weight="700" fill="#92400E">ช่อง 1–5: สระหน้าอิสระ ( เ  แ  โ  ใ  ไ )</text>
+    <text x="14" y="98" font-size="12.5" fill="#78350F">💡 อยู่คนละคอลัมน์ด้านซ้าย ไม่เอาไปคูณกับ 4,000 ก้อนขวา</text>
+    <text x="14" y="113" font-size="12.5" font-weight="700" fill="#B45309">ช่วยลดขนาดสมุดพจนานุกรมจาก 20,000+ ช่อง เหลือแค่ 5,500 ช่อง!</text>
 
-      <!-- Block 1 -->
-      <rect x="142" y="0" width="215" height="135" rx="8" fill="#083344" stroke="#06b6d4" stroke-width="1.5"/>
-      <text x="249" y="26" text-anchor="middle" fill="#67e8f9" font-size="13" font-weight="bold">ช่องที่ 1 .. 150 (~150 ตัว)</text>
-      <text x="249" y="54" text-anchor="middle" fill="#e0f2fe" font-size="15" font-weight="bold">อักขระเดี่ยว &amp; สระแยกคอลัมน์</text>
-      <text x="249" y="80" text-anchor="middle" fill="#a5f3fc" font-size="13">&quot;ก&quot;..&quot;ฮ&quot;, &quot;ฤ&quot;, &quot;ฦ&quot;</text>
-      <text x="249" y="100" text-anchor="middle" fill="#a5f3fc" font-size="13">สระหน้า: &quot;เ&quot;, &quot;แ&quot;, &quot;โ&quot;, &quot;ใ&quot;, &quot;ไ&quot;</text>
-      <text x="249" y="120" text-anchor="middle" fill="#a5f3fc" font-size="12">ตัวเลข &quot;๐&quot;–&quot;๙&quot;, &quot;๏&quot;, &quot;ฯ&quot;, &quot;๚&quot;</text>
+    <!-- Index 6..150 -->
+    <rect x="0" y="128" width="510" height="58" rx="6" fill="#ECFDF5" stroke="#10B981"/>
+    <text x="14" y="152" font-size="13.5" font-weight="700" fill="#065F46">ช่อง 6–150 (~145 ช่อง): อักขระเดี่ยว &amp; สัญลักษณ์พื้นฐาน</text>
+    <text x="14" y="173" font-size="12.5" fill="#475569">ก–ฮ, สระลอย ฤ ฦ, สระอา/อำ/ะ, เลขไทย ๐–๙, เครื่องหมาย ๏ ฯ ๚ ๛</text>
 
-      <!-- Block 2 -->
-      <rect x="369" y="0" width="235" height="135" rx="8" fill="#064e3b" stroke="#10b981" stroke-width="1.5"/>
-      <text x="486" y="26" text-anchor="middle" fill="#6ee7b7" font-size="13" font-weight="bold">ช่องที่ 151 .. 1,100 (~950 ตัว)</text>
-      <text x="486" y="54" text-anchor="middle" fill="#d1fae5" font-size="15" font-weight="bold">ตัวตั้ง + สระบน/ล่าง/วรรณยุกต์</text>
-      <text x="486" y="80" text-anchor="middle" fill="#a7f3d0" font-size="13">&quot;กั&quot;, &quot;กิ&quot;, &quot;กี&quot;, &quot;กุ&quot;, &quot;กู&quot;, &quot;กํ&quot;</text>
-      <text x="486" y="100" text-anchor="middle" fill="#a7f3d0" font-size="13">&quot;กิํ&quot;, &quot;กึํ&quot;, &quot;ก่&quot;, &quot;ก้&quot;, &quot;กั่&quot;, &quot;กี้&quot;</text>
-      <text x="486" y="120" text-anchor="middle" fill="#a7f3d0" font-size="12">(ซ้อนแนวดิ่งแบบไม่มีเชิงพยัญชนะ)</text>
+    <!-- Index 151..1100 -->
+    <rect x="0" y="194" width="510" height="58" rx="6" fill="#EFF6FF" stroke="#3B82F6"/>
+    <text x="14" y="218" font-size="13.5" font-weight="700" fill="#1E40AF">ช่อง 151–1,100 (~950 ช่อง): ตัวตั้ง + สระ/นิคหิต 1 ชั้น</text>
+    <text x="14" y="239" font-size="12.5" fill="#475569">เช่น กิ, กี, กุ, กู, กํ, กิํ, มฺ, นฺ, สฺ (ตัวสะกดพินทุ), ก่, ก้, ก์</text>
 
-      <!-- Block 3 -->
-      <rect x="616" y="0" width="330" height="135" rx="8" fill="#3b0764" stroke="#a855f7" stroke-width="2"/>
-      <text x="781" y="26" text-anchor="middle" fill="#f3e8ff" font-size="13" font-weight="bold">⭐ ช่องที่ 1,101 .. 5,498 (~4,400 ตัว)</text>
-      <text x="781" y="54" text-anchor="middle" fill="#fde68a" font-size="15.5" font-weight="bold">คำซ้อนเชิงขอม 1–2 ชั้น + สระ/นิคหิต</text>
-      <text x="781" y="80" text-anchor="middle" fill="#e9d5ff" font-size="13">จากฐานข้อมูล ~4,000 รูปแบบของคุณ:</text>
-      <text x="781" y="100" text-anchor="middle" fill="#f3e8ff" font-size="13" font-weight="bold">&quot;กฺข&quot;, &quot;ตฺต&quot;, &quot;พฺร&quot;, &quot;สฺมิํ&quot;, &quot;นฺตฺร&quot;, &quot;นฺตฺรี&quot;, &quot;สฺตฺรี&quot;</text>
-      <text x="781" y="120" text-anchor="middle" fill="#d8b4fe" font-size="12">รวมถึงคำซ้อนเชิงหายากและรูปควบสระอาขอม</text>
+    <!-- Index 1101..5300 -->
+    <rect x="0" y="260" width="510" height="96" rx="6" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.8"/>
+    <text x="14" y="284" font-size="14" font-weight="700" fill="#5B21B6">ช่อง 1,101–5,300 (~4,200 ช่อง): หัวใจคลัสเตอร์ซ้อนเชิง 1–2 ชั้น</text>
+    <text x="14" y="306" font-size="12.5" fill="#475569">จากคลังรูปแบบการประสม ~4,000 รูปแบบของคุณ + ที่พบจริงใน GT:</text>
+    <text x="14" y="326" font-size="12.5" fill="#4C1D95">• ซ้อน 1 ชั้น: กฺข, ตฺต, ตฺถ, ทฺธ, นฺต, สฺส, สฺมิํ, พฺรา ...</text>
+    <text x="14" y="345" font-size="12.5" fill="#4C1D95">• ซ้อน 2 ชั้น: สฺตฺรี, นฺตฺรี, คฺนฺธ, มฺพฺร, ฑฺรฺย ...</text>
 
-      <!-- Block 4 -->
-      <rect x="958" y="0" width="120" height="135" rx="8" fill="#0f172a" stroke="#64748b" stroke-width="1.5"/>
-      <text x="1018" y="28" text-anchor="middle" fill="#94a3b8" font-size="12" font-weight="bold">ช่องสุดท้าย</text>
-      <text x="1018" y="64" text-anchor="middle" fill="#f8fafc" font-size="20" font-weight="bold">&quot; &quot;</text>
-      <text x="1018" y="95" text-anchor="middle" fill="#cbd5e1" font-size="12">Space Token</text>
-      <text x="1018" y="115" text-anchor="middle" fill="#64748b" font-size="11">(วรรคตอนใบลาน)</text>
-    </g>
+    <!-- Index 5301..end -->
+    <rect x="0" y="364" width="510" height="54" rx="6" fill="#FFF1F2" stroke="#F43F5E"/>
+    <text x="14" y="387" font-size="13.5" font-weight="700" fill="#9F1239">ช่อง 5,301–5,598 (~300 ช่อง): รูปควบเปลี่ยนทรงพิเศษ</text>
+    <text x="14" y="407" font-size="12.5" fill="#475569">เช่น พยัญชนะเชื่อมสระอาแบบเฉพาะของขอม (กา, ตา, ภา, กฺรา)</text>
 
-    <text x="25" y="212" fill="#fde68a" font-size="13.5" font-weight="bold">
-      💡 เคล็ดลับสำคัญ: สระหน้า (&quot;เ&quot;, &quot;แ&quot;, &quot;โ&quot;, &quot;ใ&quot;, &quot;ไ&quot;) อยู่คนละคอลัมน์ทางซ้าย จึงแยกเป็นตัวเดี่ยวในหมวดที่ 1 ไม่ต้องเอาไปคูณกับ 4,000 คลัสเตอร์!
-    </text>
-    <text x="25" y="232" fill="#cbd5e1" font-size="13">
-      ทำให้พจนานุกรมมีขนาดกะทัดรัดเพียง ~5,500 ตัว (แทนที่จะบวมเป็น 25,000 ตัว) และไฟล์โมเดล khom_rec.onnx มีขนาดเล็กเพียง ~8–12 MB เท่านั้น
-    </text>
+    <!-- Last Index -->
+    <rect x="0" y="426" width="510" height="44" rx="6" fill="#1E293B"/>
+    <text x="14" y="453" font-size="13.5" font-weight="700" fill="#FDE68A">ช่องสุดท้าย: สัญลักษณ์วรรคจริง ( " " Space Token )</text>
+    <text x="494" y="453" text-anchor="end" font-size="12" fill="#E2E8F0">คงวรรคตามใบลานจริง (มติ SSOT)</text>
   </g>
 
-  <!-- Bottom Section: How to Train Rare Multi-Tier Coeng Clusters -->
-  <g transform="translate(40, 355)" filter="url(#sh4)">
-    <rect width="1120" height="395" rx="12" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
-    <rect width="1120" height="40" rx="12" fill="#78350f"/>
-    <text x="560" y="26" text-anchor="middle" fill="#fef3c7" font-size="16.5" font-weight="bold">
-      ส่วนที่ 2: จะทำอย่างไรให้โมเดลอ่าน &quot;คำซ้อนเชิงหายาก&quot; ในพจนานุกรมออก ทั้งที่ในใบลานจริงแทบไม่เจอคำนั้นเลย?
-    </text>
+  <!-- Right Column: Zipf Long-Tail + 4-Layer Shields -->
+  <rect x="594" y="112" width="582" height="556" rx="14" fill="#FFFFFF" stroke="#E2D9C8" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="594" y="112" width="582" height="44" rx="14" fill="#FEF2F2"/>
+  <rect x="594" y="142" width="582" height="14" fill="#FEF2F2"/>
+  <text x="885" y="140" text-anchor="middle" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="17" font-weight="700" fill="#991B1B">ปัญหา Long-Tail ("ฑฺรฺย" พบน้อย) &amp; เกราะป้องกัน 4 ชั้น</text>
 
-    <!-- Solution 1: Synthetic Lego Compositor -->
-    <g transform="translate(22, 58)">
-      <rect width="525" height="315" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
-      <text x="262" y="28" text-anchor="middle" fill="#38bdf8" font-size="15.5" font-weight="bold">
-        กลไกที่ 1: โรงงานประกอบร่างตัวต่อเลโก้ (Synthetic Compositor)
-      </text>
-      <text x="262" y="50" text-anchor="middle" fill="#94a3b8" font-size="12.5">
-        สร้างภาพฝึกสอนเทียมให้ครบทั้ง 5,500 คลัสเตอร์ (คลัสเตอร์ละ 100 ภาพ = 550,000 ภาพ)
-      </text>
+  <!-- Long-Tail Chart -->
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(618, 172)">
+    <rect x="0" y="0" width="534" height="156" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="16" y="24" font-size="13.5" font-weight="700" fill="#0F172A">ความถี่ของก้อนอักขระในใบลานจริง (กฎ Zipf's Law)</text>
+    <!-- Axes -->
+    <line x1="42" y1="130" x2="508" y2="130" stroke="#64748B" stroke-width="1.5"/>
+    <line x1="42" y1="36" x2="42" y2="130" stroke="#64748B" stroke-width="1.5"/>
+    <!-- Bar + curve -->
+    <path d="M 48 44 Q 90 54 130 98 T 280 123 L 498 126 L 498 130 L 48 130 Z" fill="#6366F1" fill-opacity="0.22"/>
+    <path d="M 48 44 Q 90 54 130 98 T 280 123 L 498 126" stroke="#4F46E5" stroke-width="3" fill="none"/>
+    <!-- Annotations -->
+    <rect x="64" y="48" width="142" height="40" rx="6" fill="#EEF2FF" stroke="#818CF8"/>
+    <text x="135" y="65" text-anchor="middle" font-size="12" font-weight="700" fill="#312E81">~300 ก้อนแรก (พบบ่อย)</text>
+    <text x="135" y="81" text-anchor="middle" font-size="11.5" fill="#4338CA">ครองเนื้อหา 85% เช่น น โ ม ต สฺส</text>
 
-      <!-- Lego blocks diagram -->
-      <rect x="25" y="70" width="135" height="45" rx="6" fill="#064e3b" stroke="#10b981"/><text x="92" y="98" text-anchor="middle" fill="#6ee7b7" font-size="13" font-weight="bold">ชิ้นตัวตั้ง: &quot;ฑ&quot;</text>
-      <text x="175" y="98" text-anchor="middle" fill="#fbbf24" font-size="20" font-weight="bold">+</text>
-      <rect x="190" y="70" width="135" height="45" rx="6" fill="#2e1065" stroke="#a855f7"/><text x="257" y="98" text-anchor="middle" fill="#d8b4fe" font-size="13" font-weight="bold">ชิ้นเชิง 1: &quot;ฺร&quot;</text>
-      <text x="340" y="98" text-anchor="middle" fill="#fbbf24" font-size="20" font-weight="bold">+</text>
-      <rect x="355" y="70" width="145" height="45" rx="6" fill="#4c0519" stroke="#f43f5e"/><text x="427" y="98" text-anchor="middle" fill="#fda4af" font-size="13" font-weight="bold">ชิ้นเชิง 2: &quot;ฺย&quot;</text>
-
-      <text x="262" y="140" text-anchor="middle" fill="#fbbf24" font-size="14" font-weight="bold">⬇ นำมาประกอบซ้อนกัน + วางบนพื้นผิวใบลานจริง + จำลองรอยจาร ⬇</text>
-
-      <rect x="45" y="155" width="435" height="65" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
-      <text x="262" y="185" text-anchor="middle" fill="#1c1917" font-size="16" font-weight="bold">ได้ภาพจำลองของคำหายาก &quot;ฑฺรฺย&quot; นับร้อยรูปแบบ!</text>
-      <text x="262" y="207" text-anchor="middle" fill="#78350f" font-size="12">ช่วยให้ช่องคำตอบที่ #4912 ในโมเดลเคยเห็นหน้าตาของ &quot;ฑฺรฺย&quot; มาแล้วอย่างโชกโชน</text>
-
-      <text x="25" y="248" fill="#e2e8f0" font-size="13">• ใช้ฝึกสอนใน **รอบที่ 1 (Stage 1 Pre-training)** ให้จำครบทั้ง 5,500 ตัว</text>
-      <text x="25" y="272" fill="#e2e8f0" font-size="13">• ใน **รอบที่ 2 (Fine-tuning ภาพใบลานจริง)** จะสุ่มผสมภาพคำหายากเข้าไป 20%</text>
-      <text x="25" y="294" fill="#6ee7b7" font-size="13" font-weight="bold">• ป้องกันไม่ให้โมเดลลืมคำซ้อนเชิงหายากเมื่อเรียนจากใบลานจริง!</text>
-    </g>
-
-    <!-- Solution 2: Compositional Weight-Tied Embedding -->
-    <g transform="translate(572, 58)">
-      <rect width="525" height="315" rx="10" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
-      <text x="262" y="28" text-anchor="middle" fill="#34d399" font-size="15.5" font-weight="bold">
-        กลไกที่ 2: การผูกความจำระดับชิ้นส่วน (Weight-Tied Composition)
-      </text>
-      <text x="262" y="50" text-anchor="middle" fill="#94a3b8" font-size="12.5">
-        ให้โมเดลแชร์ความรู้ระหว่าง &quot;ตัวตั้ง&quot; และ &quot;เชิง&quot; ที่เคยเห็นในคำอื่นเข้าสู่คำหายากโดยตรง!
-      </text>
-
-      <!-- Formula Visual -->
-      <rect x="25" y="68" width="475" height="86" rx="8" fill="#1e293b" stroke="#10b981"/>
-      <text x="262" y="95" text-anchor="middle" fill="#fde68a" font-size="14" font-weight="bold">
-        ความจำของก้อน &quot;ฑฺรฺย&quot;  =  ความจำตัวตั้ง(&quot;ฑ&quot;) + ความจำเชิง(&quot;ฺร&quot;) + ความจำเชิง(&quot;ฺย&quot;)
-      </text>
-      <text x="262" y="122" text-anchor="middle" fill="#a7f3d0" font-size="12.5">
-        • เมื่อโมเดลฝึกอ่านคำว่า &quot;ฑา&quot; ในใบลานจริง ➔ ความจำของตัวตั้ง &quot;ฑ&quot; เก่งขึ้น!
-      </text>
-      <text x="262" y="142" text-anchor="middle" fill="#a7f3d0" font-size="12.5">
-        • เมื่อโมเดลฝึกอ่านคำว่า &quot;พฺร&quot; และ &quot;สฺย&quot; ➔ ความจำของเชิง &quot;ฺร&quot; และ &quot;ฺย&quot; เก่งขึ้น!
-      </text>
-
-      <rect x="25" y="168" width="475" height="62" rx="8" fill="#064e3b" stroke="#34d399"/>
-      <text x="262" y="194" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold">
-        ✨ ผลลัพธ์: ก้อนคำหายาก &quot;ฑฺรฺย&quot; จึงเก่งขึ้นตามโดยอัตโนมัติ!
-      </text>
-      <text x="262" y="216" text-anchor="middle" fill="#d1fae5" font-size="12.5">
-        แม้ในใบลานชุดเทรนจริงจะไม่เคยมีคำว่า &quot;ฑฺรฺย&quot; เลยแม้แต่บรรทัดเดียวก็ตาม!
-      </text>
-
-      <text x="25" y="254" fill="#e2e8f0" font-size="13">• ตอนส่งออกเป็นไฟล์ **khom_rec.onnx** ระบบจะบวกค่าความจำเก็บไว้ล่วงหน้า</text>
-      <text x="25" y="278" fill="#e2e8f0" font-size="13">• ทำให้ไฟล์ .onnx มีโครงสร้างตารางเดี่ยว 5,500 ช่องเหมือน AksonOCR-Lite เป๊ะ</text>
-      <text x="25" y="300" fill="#fbbf24" font-size="13" font-weight="bold">• ไม่เสียความเร็วตอนใช้งานจริงในโปรแกรมเหมรังษีแม้แต่มิลลิวินาทีเดียว!</text>
-    </g>
+    <circle cx="448" cy="125" r="6" fill="#DC2626"/>
+    <rect x="304" y="66" width="212" height="46" rx="6" fill="#FEF2F2" stroke="#EF4444"/>
+    <text x="410" y="86" text-anchor="middle" font-size="12.5" font-weight="700" fill="#991B1B">หางยาวหายาก (Long-Tail): "ฑฺรฺย"</text>
+    <text x="410" y="103" text-anchor="middle" font-size="11.5" fill="#7F1D1D">อาจเจอ 0–5 ครั้ง → ถ้าไม่ป้องกัน AI จะลืม!</text>
   </g>
+
+  <!-- 4-Layer Defense Shields -->
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(618, 342)">
+    <text x="0" y="16" font-size="14.5" font-weight="700" fill="#065F46">🛡️ มาตรการ 4 ชั้นของเหมรังษีเพื่อปกป้องคำหายากทั้ง 5,500 ก้อน:</text>
+
+    <rect x="0" y="28" width="534" height="62" rx="8" fill="#ECFDF5" stroke="#10B981"/>
+    <text x="14" y="51" font-size="13.5" font-weight="700" fill="#065F46">ชั้นที่ 1: ปูพื้นจากโรงงานสังเคราะห์ครบ 100% (CURIO / UniLipi)</text>
+    <text x="14" y="72" font-size="12.5" fill="#334155">ทุกก้อนใน 5,500 ช่อง ต้องมีภาพจำลองให้ AI หัดอ่านอย่างน้อย 100–200 ครั้ง ก่อนเจอใบลานจริง</text>
+
+    <rect x="0" y="98" width="534" height="68" rx="8" fill="#EFF6FF" stroke="#3B82F6"/>
+    <text x="14" y="121" font-size="13.5" font-weight="700" fill="#1E40AF">ชั้นที่ 2: ผสมทบทวนคำหายาก 25% + ถ่วงดุลทุกลายมือ + Focal CTC</text>
+    <text x="14" y="142" font-size="12.5" fill="#334155">ตอนฝึกใบลานจริง 75% ให้แทรกภาพสังเคราะห์คำหายาก 25% ทุกรอบ + เกลี่ยโควตาเท่ากันทุกมือ</text>
+    <text x="14" y="158" font-size="12" fill="#1D4ED8">(Equal-per-Hand Pool) และเร่งน้ำหนักบทเรียนที่โมเดลยังตอบไม่มั่นใจ</text>
+
+    <rect x="0" y="174" width="534" height="72" rx="8" fill="#F5F3FF" stroke="#8B5CF6"/>
+    <text x="14" y="197" font-size="13.5" font-weight="700" fill="#5B21B6">ชั้นที่ 3: สมองประกอบร่างชิ้นส่วน (Compositional Weight-Tying)</text>
+    <text x="14" y="218" font-size="12.5" fill="#334155">เรียนรู้แยกส่วน: ความจำ("ฑฺรฺย") = ฑ + เชิง ฺร + เชิง ฺย → แค่อ่าน ฑ, ฺร, ฺย ในคำอื่นบ่อยๆ</text>
+    <text x="14" y="236" font-size="12" font-weight="700" fill="#6D28D9">สมอง "ฑฺรฺย" ก็ฉลาดตามอัตโนมัติ! และพับรวมเป็นชั้นเดียวตอน Export (ไม่ช้าลงเลย 0 ms)</text>
+
+    <rect x="0" y="254" width="534" height="54" rx="8" fill="#FFFBEB" stroke="#F59E0B"/>
+    <text x="14" y="277" font-size="13.5" font-weight="700" fill="#92400E">ชั้นที่ 4: ตัวช่วยนับจำนวนก้อนอักขระ (Auxiliary Count Head — UniLipi)</text>
+    <text x="14" y="297" font-size="11.8" fill="#334155">ช่วยไม่ให้รวบ/ข้ามคลัสเตอร์บนบรรทัดยาว (ลด CER 9.3% → 6.9% แล้วตัดทิ้งตอน Export)</text>
+  </g>
+
+  <text x="24" y="698" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="12.5" fill="#64748B">อ้างอิงรายงานฉบับเต็ม: khom_ocr_akson_cluster_blueprint.md (§6.1–6.3) และ 03_KHOM_HTR_MODEL_TRAINING_PLAYBOOK.md (§1.2–1.3)</text>
 </svg>

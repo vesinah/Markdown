@@ -1,0 +1,182 @@
+[
+  {
+    "key": "01_unilipi_2608.28195",
+    "group": "papers",
+    "method": "arXiv HTML (Partial) + Full PyMuPDF Supplement",
+    "pdf_bytes": 30404933,
+    "md_bytes": 110684,
+    "th_md_bytes": 124989,
+    "images": 10
+  },
+  {
+    "key": "02_curio_wacv2026",
+    "group": "papers",
+    "method": "Official PDF + PyMuPDF Extraction",
+    "pdf_bytes": 14116274,
+    "md_bytes": 47940,
+    "th_md_bytes": 112655,
+    "images": 8
+  },
+  {
+    "key": "03_uktr_2603.00702",
+    "group": "papers",
+    "method": "arXiv HTML + PDF",
+    "pdf_bytes": 5582781,
+    "md_bytes": 46668,
+    "th_md_bytes": 104864,
+    "images": 17
+  },
+  {
+    "key": "04_palmleaf_vqa_2609.31651",
+    "group": "papers",
+    "method": "arXiv HTML (Partial) + Full PyMuPDF Supplement",
+    "pdf_bytes": 9297739,
+    "md_bytes": 214926,
+    "th_md_bytes": 216888,
+    "images": 14
+  },
+  {
+    "key": "05_typhoon_ocr2_2611.27494",
+    "group": "papers",
+    "method": "arXiv HTML (Partial) + Full PyMuPDF Supplement",
+    "pdf_bytes": 1848076,
+    "md_bytes": 84392,
+    "th_md_bytes": 153701,
+    "images": 18
+  },
+  {
+    "key": "06_indicphotoocr_2511.23071",
+    "group": "papers",
+    "method": "arXiv HTML + PDF",
+    "pdf_bytes": 7811320,
+    "md_bytes": 104954,
+    "th_md_bytes": 159964,
+    "images": 13
+  },
+  {
+    "key": "07_midf_sanskrit_ocr",
+    "group": "papers",
+    "method": "HF Model/Dataset Cards + LaTeX + PDF",
+    "pdf_bytes": 69915,
+    "md_bytes": 55360,
+    "th_md_bytes": 125961,
+    "images": 2
+  },
+  {
+    "key": "08_docres_2405.04408",
+    "group": "papers",
+    "method": "arXiv HTML (Partial) + Full PyMuPDF Supplement",
+    "pdf_bytes": 17689533,
+    "md_bytes": 127061,
+    "th_md_bytes": 129601,
+    "images": 127
+  },
+  {
+    "key": "09_uvdoc_2302.02887",
+    "group": "papers",
+    "method": "arXiv HTML + PDF",
+    "pdf_bytes": 50222938,
+    "md_bytes": 76482,
+    "th_md_bytes": 156338,
+    "images": 117
+  },
+  {
+    "key": "10_monkeyocrv2_2607.11562",
+    "group": "papers",
+    "method": "arXiv HTML + PDF",
+    "pdf_bytes": 30249447,
+    "md_bytes": 183820,
+    "th_md_bytes": 264531,
+    "images": 13
+  },
+  {
+    "key": "11_ppocrv6_2606.13108",
+    "group": "papers",
+    "method": "arXiv HTML + PDF",
+    "pdf_bytes": 12509635,
+    "md_bytes": 77194,
+    "th_md_bytes": 143523,
+    "images": 15
+  },
+  {
+    "key": "12_xiaomi_ocr0_2609.36136",
+    "group": "papers",
+    "method": "arXiv HTML (Partial) + Full PyMuPDF Supplement",
+    "pdf_bytes": 4916553,
+    "md_bytes": 200208,
+    "th_md_bytes": 180924,
+    "images": 7
+  },
+  {
+    "key": "13_unlimited_ocr2_2610.39308",
+    "group": "papers",
+    "method": "arXiv HTML (Partial) + Full PyMuPDF Supplement",
+    "pdf_bytes": 1509242,
+    "md_bytes": 104100,
+    "th_md_bytes": 101581,
+    "images": 15
+  },
+  {
+    "key": "14_augraphy",
+    "group": "docs",
+    "method": "GitHub/HF Raw Docs + Local Images",
+    "pdf_bytes": 0,
+    "md_bytes": 37536,
+    "th_md_bytes": 47667,
+    "images": 14
+  },
+  {
+    "key": "15_aksonocr_lite",
+    "group": "docs",
+    "method": "GitHub/HF Raw Docs + Local Images",
+    "pdf_bytes": 0,
+    "md_bytes": 21160,
+    "th_md_bytes": 49747,
+    "images": 16
+  },
+  {
+    "key": "16_chakkhu_and_netra_khmer",
+    "group": "docs",
+    "method": "GitHub/HF Raw Docs + Local Images",
+    "pdf_bytes": 0,
+    "md_bytes": 17343,
+    "th_md_bytes": 39856,
+    "images": 0
+  },
+  {
+    "key": "17_devanagari_manuscript_ocr",
+    "group": "docs",
+    "method": "GitHub/HF Raw Docs + Local Images",
+    "pdf_bytes": 0,
+    "md_bytes": 62434,
+    "th_md_bytes": 171762,
+    "images": 0
+  },
+  {
+    "key": "18_kraken7_ecosystem",
+    "group": "docs",
+    "method": "GitHub/HF Raw Docs + Local Images",
+    "pdf_bytes": 0,
+    "md_bytes": 59189,
+    "th_md_bytes": 88773,
+    "images": 1
+  },
+  {
+    "key": "19_diffu2_and_verifier",
+    "group": "docs",
+    "method": "GitHub/HF Raw Docs + Local Images",
+    "pdf_bytes": 0,
+    "md_bytes": 81005,
+    "th_md_bytes": 168118,
+    "images": 0
+  },
+  {
+    "key": "20_openthai21_sansar_hippocraft",
+    "group": "docs",
+    "method": "GitHub/HF Raw Docs + Local Images",
+    "pdf_bytes": 0,
+    "md_bytes": 72740,
+    "th_md_bytes": 125167,
+    "images": 3
+  }
+]

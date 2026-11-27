@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowNavy" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1F3A52"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#2D5A3C"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 21.5px; font-weight: 700; fill: #FAF7F0; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 500; fill: #E3ECF2; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 700; fill: #26221C; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 10.6px; font-weight: 400; fill: #595248; }
+  </style>
+
+  <rect width="1200" height="840" fill="url(#bgGrad)"/>
+  <rect x="20" y="18" width="1160" height="804" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="1160" height="70" rx="10" fill="#8B261D"/>
+  <text x="46" y="48" class="title">แผนผัง 2.3: วัฒนธรรมข้าว ฮิโมโรงิ และ 10 สำนักคิดจุดกำเนิดศาลหลวงอิเสะ ภายใต้กรอบ "เก็งเค–เซเต"</text>
+  <text x="46" y="70" class="subtitle">การสังเคราะห์ข้อถกเถียงตั้งแต่ปลาย ศต. 3 ถึง ค.ศ. 717 (Hayashi 1997; Ibaraki 2015) บนสองระนาบประวัติศาสตร์ของ Takenaka &amp; Sasō (2014)</text>
+
+  <!-- Top Strip: Chronological Distribution of the 10 Origin Schools (Hayashi 1997) -->
+  <rect x="42" y="106" width="1116" height="278" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="106" width="1116" height="34" rx="7" fill="#1F3A52"/>
+  <text x="600" y="128" text-anchor="middle" class="boxTitle">1. สเปกตรัม 10 สำนักคิดทางประวัติศาสตร์–โบราณคดีว่าด้วยปีสถาปนาศาลหลวงอิเสะ (Hayashi 1997; Ibaraki 2015)</text>
+
+  <!-- Timeline baseline inside top panel -->
+  <line x1="78" y1="194" x2="1122" y2="194" stroke="#C89B3C" stroke-width="3" marker-end="url(#arrowNavy)"/>
+
+  <!-- Cluster 1: Late 3rd C (Suinin) -->
+  <rect x="64" y="210" width="194" height="156" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.4"/>
+  <circle cx="161" cy="194" r="8" fill="#8B261D"/>
+  <text x="161" y="176" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">(1) ปลาย ศต. 3 (ซุยนิน)</text>
+  <text x="76" y="232" class="bodyBold" style="fill:#8B261D;">สายซุยนิน–นิฮงโชกิ</text>
+  <text x="76" y="250" class="small">• ทานากะ ทากุ &amp; จิงงูชิโจ</text>
+  <text x="76" y="267" class="small">• อิบารากิ โยชิยูกิ (2015):</text>
+  <text x="76" y="284" class="small">  หีบ มิฟุนะชิโระ เทียบโลงหิน</text>
+  <text x="76" y="301" class="small">  ทรงเรือ ศต. 4 + วัตถุ ศต. 5</text>
+  <text x="76" y="318" class="small">  ในเขตไนกู + อิโซโนมิยะ</text>
+  <text x="76" y="335" class="small">• โต้แย้งสาย 477 และ 698</text>
+  <text x="76" y="352" class="small">  แต่ขาดจารึกร่วมสมัย ศต. 3</text>
+
+  <!-- Cluster 2: 477 CE (Yūryaku) -->
+  <rect x="272" y="210" width="194" height="156" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.4"/>
+  <circle cx="369" cy="194" r="8" fill="#9A7222"/>
+  <text x="369" y="176" text-anchor="middle" class="bodyBold" style="fill:#9A7222;">(2) ค.ศ. 477 (ยูเรียคุ)</text>
+  <text x="284" y="232" class="bodyBold" style="fill:#9A7222;">สายปีเทชิ &amp; จารีตเกกู</text>
+  <text x="284" y="250" class="small">• โอกาดะ เซจิ: เทียบวัน โคชิ</text>
+  <text x="284" y="267" class="small">  เดือน 10 ปี เทชิ ใน อิสโช</text>
+  <text x="284" y="284" class="small">• คำวิจารณ์ของฮายาชิ (1997):</text>
+  <text x="284" y="301" class="small">  ปี เทชิ มีวันโคชิเกิดได้ทุก</text>
+  <text x="284" y="318" class="small">  60 ปี (357–657) จึงเป็นเพียง</text>
+  <text x="284" y="335" class="small">  การเทียบเชิงสัมพัทธ์และ</text>
+  <text x="284" y="352" class="small">  ผูกเรื่องกับศาลโอยามาโตะ</text>
+
+  <!-- Cluster 3: 6th C (4 scholars) -->
+  <rect x="480" y="210" width="204" height="156" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.4"/>
+  <circle cx="582" cy="194" r="8" fill="#1F3A52"/>
+  <text x="582" y="176" text-anchor="middle" class="bodyBold" style="fill:#1F3A52;">(3–6) คริสต์ศตวรรษที่ 6</text>
+  <text x="492" y="232" class="bodyBold" style="fill:#1F3A52;">สายวิพากษ์สมัยใหม่ตอนต้น</text>
+  <text x="492" y="250" class="small">• 4 สำนักย่อย: (3) นาโอกิ โคจิโร</text>
+  <text x="492" y="267" class="small">  (4) นิชิดะ (5) สึดะ โซคิจิ</text>
+  <text x="492" y="284" class="small">  และ (6) ฟุคุยามะ โทชิโอะ</text>
+  <text x="492" y="301" class="small">• ฮายาชิวิจารณ์ทฤษฎีเทพท้องถิ่น</text>
+  <text x="492" y="318" class="small">  ของนาโอกิและ ไซโอ ก่อนไทกะ</text>
+  <text x="492" y="335" class="small">• (7) คันซากิ (ค.ศ. 657) &amp;</text>
+  <text x="492" y="352" class="small">  (8) โทริโกเอะ (685–690)</text>
+
+  <!-- Cluster 4: 672-698 CE (Temmu-Monmu) -->
+  <rect x="698" y="210" width="236" height="156" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.4"/>
+  <circle cx="816" cy="194" r="8" fill="#2D5A3C"/>
+  <text x="816" y="176" text-anchor="middle" class="bodyBold" style="fill:#2D5A3C;">(9) ค.ศ. 672–698 (เท็มมุ–มมมุ)</text>
+  <text x="710" y="232" class="bodyBold" style="fill:#2D5A3C;">สายรัฐริตสึเรียว &amp; 3 ขั้นตอน</text>
+  <text x="710" y="250" class="small">• สึคุชิ, คาวาโซเอะ, ซากุราอิ, ทามุระ</text>
+  <text x="710" y="267" class="small">• ฮายาชิ (1997) ปรับปรุงเป็น 3 ขั้น:</text>
+  <text x="710" y="284" class="small">  672 กบฏจินชิน (แม่น้ำอาซาเคะ)</text>
+  <text x="710" y="301" class="small">  → 690–692 เซ็งงู &amp; โชเด็นไนกู</text>
+  <text x="710" y="318" class="small">  → 698 ย้าย ทาเคะ ตั้ง เกกู</text>
+  <text x="710" y="335" class="small">• คู่กับ มิตสึฮาชิ (2007) &amp; เอโนมุระ (2010)</text>
+  <text x="710" y="352" class="small">  สู่ ไซกูเรียว (701–718) &amp; จิงงิชิกิ</text>
+
+  <!-- Cluster 5: 717 CE -->
+  <rect x="948" y="210" width="190" height="156" rx="6" fill="#F5F3EE" stroke="#554D3E" stroke-width="1.4"/>
+  <circle cx="1043" cy="194" r="8" fill="#554D3E"/>
+  <text x="1043" y="176" text-anchor="middle" class="bodyBold">(10) ค.ศ. 717 &amp; ดาราศาสตร์</text>
+  <text x="960" y="232" class="bodyBold">สำนักหลังสุด &amp; โยชิโนะ</text>
+  <text x="960" y="250" class="small">• (10) สึรุโอกะ: ค.ศ. 717</text>
+  <text x="960" y="267" class="small">• กรอบคติชน–ดาราศาสตร์:</text>
+  <text x="960" y="284" class="small">  โยชิโนะ ฮิโรโกะ (1975):</text>
+  <text x="960" y="301" class="small">  ยุคฮาคุโฮปรับแกน ทิศ ตอ.–ตต.</text>
+  <text x="960" y="318" class="small">  สู่แกนเหนือ–ใต้ (ไท่อิจิ–โฮคุโตะ)</text>
+  <text x="960" y="335" class="small">  (ตีความเฉพาะตัว ขาดเอกสาร</text>
+  <text x="960" y="352" class="small">  ร่วมสมัยรับรองโดยตรง)</text>
+
+  <!-- Bottom Left: Layer 1 Genkei (3rd-5th C Material & Ritual Roots) -->
+  <rect x="42" y="402" width="540" height="384" rx="8" fill="#FFFFFF" stroke="#2D5A3C" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="402" width="540" height="34" rx="7" fill="#2D5A3C"/>
+  <text x="312" y="424" text-anchor="middle" class="boxTitle">2. ระนาบที่หนึ่ง: "เก็งเค" (元型) — รากเหง้าข้าว ยุ้งฉาง และเสา ฮิโมโรงิ (ศต. 3–5)</text>
+
+  <rect x="60" y="452" width="504" height="106" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1"/>
+  <text x="74" y="472" class="bodyBold" style="fill:#2D5A3C;">อารยธรรมข้าวนาดำ ยุ้งฉางยกพื้น และเสา ฮิโมโรงิ (ข้อเท็จจริงสำคัญ)</text>
+  <text x="74" y="490" class="small">• ยุยอิตสึ ชินเม-ซึคุริ (เสาฝังดิน โฮตตาเตะบาชิระ) พัฒนาจากยุ้งฉางยกพื้น (ทาคายูกะกูระ)</text>
+  <text x="74" y="507" class="small">• จาก คุระ (ยุ้งข้าว) สู่ จิงงู; วงจร มิชิเนะ โนะ มิคุระ ⇄ มิเคเด็น; แขวนรวง คาเคะจิกะระ</text>
+  <text x="74" y="524" class="small">• อิวาคุระ vs ฮิโมโรงิ: ยังไม่พบหลักฐานขุดค้นแท่นหิน อิวาคุระ ภายในเขตไนกู–เกกูโดยตรง</text>
+  <text x="74" y="541" class="small">  แต่เด่นชัดในสาย ฮิโมโรงิ (อิโซคาตากิ / อามัตสึ), พิธีเสา (ฮาชิระไซชิ), และ ฟุโตตามางูชิ</text>
+
+  <rect x="60" y="570" width="504" height="96" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1"/>
+  <text x="74" y="590" class="bodyBold" style="fill:#9A7222;">โบราณคดีพิธีกรรมเกาะโอกิโนะชิมะ &amp; ศาลเสด็จ (Sasō 2014)</text>
+  <text x="74" y="608" class="small">• แหล่งพิธีหมายเลข 7 และ 22 แห่งโอกิโนะชิมะ (ศต. 5–7): ดาบเทียบ ทามามาคิ โนะ ทาจิ,</text>
+  <text x="74" y="625" class="small">  เครื่องม้าสัมฤทธิ์, เครื่องทอผ้าจำลอง, พิณ โคโตะ, และยุ้งฉาง ทาคายูกะกูระ</text>
+  <text x="74" y="642" class="small">• สอดคล้องพิธี 3 ขั้นตอนใน โคไทจิงงูกิชิกิโจ (804) &amp; ชุดตำนานถ้ำ อามาโนะอิวาโตะ (Nitta 2013)</text>
+  <text x="74" y="658" class="small">• สิ้น ศต. 8 แยก เฮฮาคุ ออกเป็นเครื่องสมบัติ ชินโป และอาภรณ์เทพ</text>
+
+  <rect x="60" y="678" width="504" height="90" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1"/>
+  <text x="74" y="698" class="bodyBold" style="fill:#8B261D;">ซันชุ โนะ จินงิ &amp; วิธีวิทยา "เก็งเค–เซเต" (Takenaka 2014)</text>
+  <text x="74" y="716" class="small">• สังเคราะห์ วาทสึจิ เท็ตสึโร, ฟุคุนากะ มิตสึจิ, และเขตวัฒนธรรมมางาตามะของ มิซุโนะ ยู</text>
+  <text x="74" y="733" class="small">• เสนอแยก "เก็งเค" (ต้นแบบศรัทธาปฐมกาลต่อ กระจก–ดาบ–หยก)</text>
+  <text x="74" y="750" class="small">  ออกจาก "เซเต" (การบัญญัติเชิงการเมืองให้เป็นสัญลักษณ์การสืบราชบัลลังก์)</text>
+
+  <!-- Synthesis Arrow -->
+  <line x1="584" y1="594" x2="616" y2="594" stroke="#2D5A3C" stroke-width="3" marker-end="url(#arrowGreen)"/>
+
+  <!-- Bottom Right: Layer 2 Seitei (672-698 Political & Legal Institutionalization) -->
+  <rect x="620" y="402" width="538" height="384" rx="8" fill="#FFFFFF" stroke="#9A7222" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="620" y="402" width="538" height="34" rx="7" fill="#9A7222"/>
+  <text x="889" y="424" text-anchor="middle" class="boxTitle">3. ระนาบที่สอง: "เซเต" (制定) — การสถาปนาสถาบันรัฐราชวงศ์ (ค.ศ. 672–718)</text>
+
+  <rect x="638" y="452" width="502" height="108" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1"/>
+  <text x="652" y="472" class="bodyBold" style="fill:#1F3A52;">กบฏจินชิน (672) และ ฮัตสึเสะ ไซกู (673) — จุดเปลี่ยนการเมือง</text>
+  <text x="652" y="490" class="small">• 26 เดือน 6 ค.ศ. 672: เจ้าชายโออามะถวายบังคม อามาเตราซุ ณ แม่น้ำอาซาเคะ → ตั้ง อิสึงิ โนะ มิยะ</text>
+  <text x="652" y="507" class="small">• ค.ศ. 673: ส่งเจ้าหญิงโอคุสู่ ฮัตสึเสะ ไซกู (อดีตวังยูเรียคุ); Suzuki (2023) ชี้เท็มมุเชิดชูยูเรียคุ</text>
+  <text x="652" y="524" class="small">  ผ่าน มันโยชู 53 บท พร้อมวางแนวศาลสู่อิเสะทางทิศตะวันออกตรง</text>
+  <text x="652" y="541" class="small">• เกิดโครงสร้างทวิมิติในรัชกาลเท็มมุ–จิโต เพื่อแยกพระราชอำนาจออกจากอิทธิพลพุทธในเมืองหลวง</text>
+
+  <rect x="638" y="572" width="502" height="106" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1"/>
+  <text x="652" y="592" class="bodyBold" style="fill:#9A7222;">ชิน โนะ มิฮาชิระ &amp; ชิกิเน็นเซ็งงู ครั้งที่ 1 (ค.ศ. 690 / 692 / 698)</text>
+  <text x="652" y="610" class="small">• มิตสึฮาชิ (2007): "แปรรูปเสาศักดิ์สิทธิ์เป็นนามธรรม" ใต้พื้นเรือนเป็น ชิน โนะ มิฮาชิระ</text>
+  <text x="652" y="627" class="small">• ค.ศ. 690 (ไนกู) &amp; ค.ศ. 692 (เกกู/เสด็จอิเสะ): เริ่มรอบเซ็งงู 20 ปี คู่สถาปนาฟุจิวาระเคียว</text>
+  <text x="652" y="644" class="small">• ค.ศ. 698: ย้าย ทาเคะ โอคามิ โนะ มิยะ สู่วาตาไร ตั้งเกกู (701–718 ตั้งกรม ไซกูเรียว)</text>
+  <text x="652" y="661" class="small">• โยงถึง 10 สำนักคิด: เกิดการปักหลักสถาบันถาวรทับซ้อนบนพื้นที่พิธีกรรมเดิม</text>
+
+  <rect x="638" y="690" width="502" height="78" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1"/>
+  <text x="652" y="710" class="bodyBold" style="fill:#8B261D;">เสาหลักคติชน–นิติปรัชญาสมัยเอโดะ (Xiao Yue 2018)</text>
+  <text x="652" y="728" class="small">• วาตาไร โนบูโยชิ ยก "เสาแกนแผ่นดิน" (国中之柱) สู่ เท็นจิจิน ซังเคียวขุ</text>
+  <text x="652" y="745" class="small">• ริว ฮิโรจิกะ เปิดเสรี คิเซ็น + โยมูระ ฮิโรมาสะ ประสาน กิชิ–คิชิง ใต้กฎ ชิเฮคินดัน</text>
+
+  <text x="42" y="810" class="small">แหล่งข้อมูล: ch02_sec04 — Jingū Shichō (2026); Yoshino (1975, 1976); Sasō (2014); Mitsuhashi (2007); Nitta (2013); Xiao Yue (2018); Hayashi (1997); Ibaraki (2015); Takenaka (2014); Suzuki (2023) [1]–[14]</text>
+</svg>

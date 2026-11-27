@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C89B3C"/>
+      <stop offset="100%" stop-color="#9A7222"/>
+    </linearGradient>
+    <linearGradient id="crimsonGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B261D"/>
+      <stop offset="100%" stop-color="#6B1A13"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9A7222"/>
+    </marker>
+    <marker id="arrowNavy" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1F3A52"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#8B261D"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 23px; font-weight: 700; fill: #1F2421; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13.5px; font-weight: 500; fill: #554D3E; }
+    .secTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 15.5px; font-weight: 700; fill: #1F2421; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 700; fill: #26221C; }
+    .body { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 400; fill: #332E27; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 11px; font-weight: 400; fill: #595248; }
+    .badge { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 11.5px; font-weight: 700; fill: #FFFFFF; }
+  </style>
+
+  <rect width="1200" height="840" fill="url(#bgGrad)"/>
+  <rect x="24" y="20" width="1152" height="800" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="24" y="20" width="1152" height="74" rx="10" fill="#1F2B38"/>
+  <text x="50" y="52" class="title" style="fill:#FAF7F0;">แผนผัง 4.1: เปรียบเทียบสถาปัตยกรรม "ยุยอิตสึ ชินเม-ซึคุริ" ไนกู vs เกกู, รั้ว 4 ชั้น, และเสา *ชิน โนะ มิฮาชิระ*</text>
+  <text x="50" y="75" class="subtitle" style="fill:#D6C7A9;">โครงสร้าง *เคียวโระงูมิ* vs *โอริโอกิงูมิ*, วิวัฒนาการคติ *จิงิ* ตัดใน–ตัดนอก (ค.ศ. 1277–1318), และผังล้อมรั้ว 4 ชั้นรอบ *โชเด็น*</text>
+
+  <!-- Left: Naikū vs Gekū Architectural Diagrams -->
+  <rect x="48" y="114" width="545" height="352" rx="8" fill="#FFFFFF" stroke="#8B261D" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="48" y="114" width="545" height="30" rx="7" fill="#8B261D"/>
+  <text x="320" y="134" text-anchor="middle" class="boxTitle">1. โคไทจิงงู (ไนกู) vs โทโยอูเกะไดจิงงู (เกกู): จุดต่างเชิงโครงสร้าง</text>
+
+  <!-- Naikū Mini Cross Section -->
+  <rect x="66" y="158" width="248" height="218" rx="6" fill="#FFF8F5" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="190" y="180" text-anchor="middle" class="secTitle" style="fill:#8B261D;">ไนกู (内宮 — อามาเตราซุ)</text>
+  <!-- Roof & Horizontal-cut Chigi + 10 Katsuogi -->
+  <polygon points="106,252 190,198 274,252" fill="#D7B98E" stroke="#5D4037" stroke-width="2"/>
+  <line x1="170" y1="211" x2="206" y2="188" stroke="#9A7222" stroke-width="4"/>
+  <line x1="210" y1="211" x2="174" y2="188" stroke="#9A7222" stroke-width="4"/>
+  <!-- Flat horizontal tips highlight -->
+  <line x1="168" y1="188" x2="180" y2="188" stroke="#8B261D" stroke-width="3"/>
+  <line x1="200" y1="188" x2="212" y2="188" stroke="#8B261D" stroke-width="3"/>
+  <!-- Building base & earth-fast pillars -->
+  <rect x="122" y="252" width="136" height="42" fill="#E6C995" stroke="#8C6D3F" stroke-width="1.5"/>
+  <line x1="136" y1="294" x2="136" y2="314" stroke="#5D4037" stroke-width="4"/>
+  <line x1="244" y1="294" x2="244" y2="314" stroke="#5D4037" stroke-width="4"/>
+  <line x1="112" y1="312" x2="268" y2="312" stroke="#8C6D3F" stroke-width="1.5"/>
+  <text x="78" y="334" class="bodyBold">• โครงคาน: เคียวโระงูมิ (京呂組)</text>
+  <text x="78" y="352" class="small">• คัตสึโองิ: **10 ท่อน** (เลขคู่) | จิงิ: ตัดราบ (内削)</text>
+  <text x="78" y="368" class="small">• หอสมบัติ (東・西宝殿): อยู่ **ด้านหลัง** โชเด็น</text>
+
+  <!-- Gekū Mini Cross Section -->
+  <rect x="328" y="158" width="248" height="218" rx="6" fill="#F2F7F4" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="452" y="180" text-anchor="middle" class="secTitle" style="fill:#2D5A3C;">เกกู (外宮 — โทโยอูเกะ)</text>
+  <polygon points="368,252 452,198 536,252" fill="#D7B98E" stroke="#3E2723" stroke-width="2"/>
+  <line x1="432" y1="211" x2="468" y2="188" stroke="#9A7222" stroke-width="4"/>
+  <line x1="472" y1="211" x2="436" y2="188" stroke="#9A7222" stroke-width="4"/>
+  <!-- Vertical tips highlight -->
+  <line x1="436" y1="184" x2="436" y2="194" stroke="#2D5A3C" stroke-width="3"/>
+  <line x1="468" y1="184" x2="468" y2="194" stroke="#2D5A3C" stroke-width="3"/>
+  <rect x="384" y="252" width="136" height="42" fill="#E6C995" stroke="#8C6D3F" stroke-width="1.5"/>
+  <line x1="398" y1="294" x2="398" y2="314" stroke="#5D4037" stroke-width="4"/>
+  <line x1="506" y1="294" x2="506" y2="314" stroke="#5D4037" stroke-width="4"/>
+  <line x1="374" y1="312" x2="530" y2="312" stroke="#8C6D3F" stroke-width="1.5"/>
+  <text x="340" y="334" class="bodyBold">• โครงคาน: โอริโอกิงูมิ (折置組)</text>
+  <text x="340" y="352" class="small">• คัตสึโองิ: **9 ท่อน** (เลขคี่) | จิงิ: ตัดตั้ง (外削)</text>
+  <text x="340" y="368" class="small">• หอสมบัติ (東・西宝殿): อยู่ **ด้านหน้า** โชเด็น</text>
+
+  <rect x="66" y="388" width="510" height="64" rx="5" fill="#FAF5EA" stroke="#C89B3C" stroke-width="1.2"/>
+  <text x="78" y="408" class="bodyBold">ข้อค้นพบประวัติศาสตร์วาทกรรม *จิงิ* (Tong &amp; Fujita 2024–2025):</text>
+  <text x="78" y="426" class="small">คติ "เทพชายตัดนอก / เทพหญิงตัดใน" ไม่ได้มีมาแต่โบราณ แต่เริ่มจาก *โฮกิฮงกิ* (1277: เทพสวรรค์/ปฐพี)</text>
+  <text x="78" y="442" class="small">สู่ *ชินโตคันโย* (1318) ของวาตาไร อิเอยูกิ ก่อนแพร่หลายในตำราช่าง *โชเม* สมัยเอโดะปลายศต.ที่ 18</text>
+
+  <!-- Right Top: 4 Concentric Fences Plan -->
+  <rect x="612" y="114" width="540" height="352" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="612" y="114" width="540" height="30" rx="7" fill="#1F3A52"/>
+  <text x="882" y="134" text-anchor="middle" class="boxTitle">2. ผังรั้วศักดิ์สิทธิ์ 4 ชั้นรอบพระมหาวิหาร (四重の御垣)</text>
+
+  <!-- Nested rectangles representing the 4 fences -->
+  <rect x="646" y="160" width="320" height="226" rx="4" fill="#F8F5EE" stroke="#6E5A3E" stroke-width="2"/>
+  <rect x="676" y="184" width="260" height="178" rx="4" fill="#F4F0E6" stroke="#9A7222" stroke-width="2"/>
+  <rect x="706" y="208" width="200" height="130" rx="4" fill="#EFE6D5" stroke="#8B261D" stroke-width="2"/>
+  <rect x="736" y="232" width="140" height="82" rx="4" fill="#FDF2F0" stroke="#8B261D" stroke-width="2.5"/>
+  <rect x="766" y="256" width="80" height="36" fill="#C89B3C" stroke="#5D4037" stroke-width="1.5"/>
+  <text x="806" y="279" text-anchor="middle" class="badge">โชเด็น</text>
+
+  <!-- Fence labels -->
+  <text x="654" y="176" class="small" style="font-weight:700;">4. อิตะกะกิ (板垣 - รั้วนอกสุด)</text>
+  <text x="684" y="200" class="small" style="font-weight:700;">3. โซโตะทามะกะกิ (外玉垣)</text>
+  <text x="714" y="224" class="small" style="font-weight:700;">2. อุจิทามะกะกิ (内玉垣)</text>
+  <text x="744" y="248" class="small" style="font-weight:700; fill:#8B261D;">1. มิสึกะกิ (瑞垣 - ชั้นในสุด)</text>
+
+  <!-- Gate annotations right of nested boxes -->
+  <rect x="980" y="160" width="154" height="226" rx="6" fill="#F4F7FA" stroke="#8FA8BE" stroke-width="1.2"/>
+  <text x="990" y="182" class="bodyBold" style="fill:#1F3A52;">เขตลำดับศักดิ์:</text>
+  <text x="990" y="202" class="small">• โทริอิ &amp; ประตู *โชโตะ-</text>
+  <text x="990" y="218" class="small">  กูจิ* ล้อมลาน *มิชิคิจิ*</text>
+  <text x="990" y="240" class="small">• ผู้สักการะทั่วไปยืนกราบ</text>
+  <text x="990" y="256" class="small">  นอก *อิตะกะกิ* มินามิ-งูจิ</text>
+  <text x="990" y="278" class="small">• พระราชวงศ์–นักบวชเข้า</text>
+  <text x="990" y="294" class="small">  ภายในม่านขาว *มิโตบาริ*</text>
+  <text x="990" y="316" class="small">• อุทสึโนะ (2009): รั้ว 4 ชั้น</text>
+  <text x="990" y="332" class="small">  โอบล้อมมิได้ปิดกั้นธรรมชาติ</text>
+  <text x="990" y="352" class="small">• ปูกรวด *ชิราอิชิ* (5–10 ซม.)</text>
+  <text x="990" y="368" class="small">  กันดินลาดเอียงพังทลาย</text>
+
+  <text x="646" y="414" class="bodyBold">เสาไม้เฉพาะตัวของยุยอิตสึ ชินเม-ซึคุริ:</text>
+  <text x="646" y="434" class="body">• *โฮตตาเตะบาชิระ* (掘立柱): เสาฝังดินไร้ฐานหิน รับแรงดึงลมไต้ฝุ่นและแรงสั่นสะเทือน</text>
+  <text x="646" y="452" class="body">• *มุนาโมจิบาชิระ* (棟持柱): เสาอิสระหัวท้ายรองรับคานอกไก่ (อายุใช้งานแรก 20 ปี ก่อนส่งต่อเป็นโทริอิ)</text>
+
+  <!-- Bottom Wide Panel: Shin no Mihashira Cross-Section & Structural Engineering -->
+  <rect x="48" y="484" width="1104" height="314" rx="8" fill="#FFFFFF" stroke="#6E5A3E" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="48" y="484" width="1104" height="30" rx="7" fill="url(#goldGrad)"/>
+  <text x="600" y="504" text-anchor="middle" class="boxTitle">3. รูปตัดวิศวกรรมเสาใจกลาง "ชิน โนะ มิฮาชิระ" (心御柱) และหลักการ *โคเด็นจิ* ยุคโบราณ–ปัจจุบัน</text>
+
+  <!-- Cross-section Schematic -->
+  <rect x="70" y="532" width="460" height="244" rx="6" fill="#FAF5EA" stroke="#8C6D3F" stroke-width="1.2"/>
+  <!-- Floor line -->
+  <rect x="130" y="612" width="340" height="14" fill="#C89B3C" stroke="#5D4037" stroke-width="1.5"/>
+  <text x="140" y="604" class="small" style="font-weight:700;">ระดับพื้นพระแท่น (พระฉาย *ยาตะ โนะ คางามิ* ประดิษฐานเบื้องบน)</text>
+  <!-- Ground line -->
+  <line x1="90" y1="674" x2="510" y2="674" stroke="#5D4037" stroke-width="2.5"/>
+  <text x="96" y="692" class="small">ระดับผิวดิน (ชั้นกรวด *ชิราอิชิ*)</text>
+  <!-- Central Shin no Mihashira stopping BELOW floor -->
+  <rect x="282" y="630" width="36" height="114" fill="#8B261D" stroke="#3E2723" stroke-width="1.8"/>
+  <text x="330" y="654" class="bodyBold" style="fill:#8B261D;">ชิน โนะ มิฮาชิระ (心御柱 / 忌柱)</text>
+  <text x="330" y="672" class="small">• ไม่รับน้ำหนักพื้นหรือหลังคาอาคาร!</text>
+  <text x="330" y="690" class="small">• ฝังลึกลงใต้ดินตรงจุดศูนย์กลางพระวิหาร</text>
+  <text x="330" y="708" class="small">• มีเสาล้อม &amp; กรอบปิดคลุม (*โออิยา*)</text>
+  <text x="330" y="726" class="small">• เสาเก่า *โคเด็นจิ* ถูกเก็บไว้ในอาคารเล็ก</text>
+  <text x="330" y="744" class="small">  *โออิยะ* กลางลานร้างตลอด 20 ปีถัดมา</text>
+
+  <!-- Right text blocks explaining archaeology & 8th c. -->
+  <rect x="550" y="532" width="580" height="116" rx="6" fill="#FDF2F0" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="566" y="554" class="bodyBold" style="fill:#8B261D;">สถานะทางวิศวกรรม–เทววิทยา (Maruyama 1992, 2015; Inoue 1976):</text>
+  <text x="566" y="574" class="body">• เสาศักดิ์สิทธิ์ใต้พื้นนี้เป็น "แกนจักรวาลจำลอง" (Axis Mundi) มิใช่เสารับแรงโครงสร้าง</text>
+  <text x="566" y="592" class="body">• มารุยามะ ชิเงรุ (2015) วิเคราะห์ *โซไดจิงงูโยโดะโจอัน* (ยุคนาระกลาง) พบร่องรอยสัดส่วน</text>
+  <text x="566" y="610" class="body">  ตัวอาคาร *โชเด็น* ที่พัฒนาการต่อเนื่องและมีโครงสร้างรับแรงสมมาตรโดยไม่ต้องอาศัยเสากลาง</text>
+  <text x="566" y="628" class="small">• *มิฟุนะชิโระ* (พระแท่นทรงเรือ) วางประทับเหนือตำแหน่งแกนของ *ชิน โนะ มิฮาชิระ* พอดี</text>
+
+  <rect x="550" y="660" width="580" height="116" rx="6" fill="#F2F7F4" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="566" y="682" class="bodyBold" style="fill:#1E4029;">การเปลี่ยนผ่านทางประวัติศาสตร์: ยุคกลาง–สมัยเอโดะ (Katō 2008; Maruyama 2017):</text>
+  <text x="566" y="702" class="body">• *ชินเม-ซึคุริ* มีต้นแบบจาก *โชเด็น* อิเสะที่แยกตัวจากพระราชวังในศต.ที่ 7–8 (Hayashi 1997)</text>
+  <text x="566" y="720" class="body">• หลังวิกฤตยุคเซ็นโกคุ คาโต โยชิอากิ (2008) พบว่าในศต.ที่ 17 เมื่อต้องฟื้นฟูอาคารศาลต่าง ๆ</text>
+  <text x="566" y="738" class="body">  สถาปนิกยุคเอโดะหวนกลับมาสืบค้นแบบแผนจาก *เอ็นเรียคุกิชิกิโจ* (804) เพื่อบูรณะความถูกต้อง</text>
+  <text x="566" y="756" class="small">• จึงเป็นหลักฐานเชิงสถาปัตยกรรมว่า "รูปทรงนิรันดร์" เกิดจากการตรวจชำระตัวบทและการปรับตัวร่วมสมัย</text>
+</svg>

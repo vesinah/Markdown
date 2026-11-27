@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9A7222"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#8B261D"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 22px; font-weight: 700; fill: #FAF7F0; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 500; fill: #F5E6D3; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 700; fill: #26221C; }
+    .body { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 11.5px; font-weight: 400; fill: #332E27; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 10.5px; font-weight: 400; fill: #595248; }
+    .badge { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 11.5px; font-weight: 700; fill: #FFFFFF; }
+  </style>
+
+  <rect width="1200" height="840" fill="url(#bgGrad)"/>
+  <rect x="20" y="18" width="1160" height="804" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="1160" height="70" rx="10" fill="#8B261D"/>
+  <text x="46" y="48" class="title">แผนผัง 10.2: คลื่นมหาชน "โอคาเงะไมริ – นุเกไมริ" และระบบนิเวศทานบารมี "เซเงียว"</text>
+  <text x="46" y="70" class="subtitle">หลักฐานประวัติศาสตร์ระลอก ค.ศ. 1705–1868 ความต่างเชิงพื้นที่ "มาจิ–ไซ" (Tachibana 2018) และเครือข่ายถนนยามาโตะ (Aoki 2023)</text>
+
+  <!-- Section 1: Historical Timeline & Surge Intensity -->
+  <rect x="42" y="106" width="1116" height="270" rx="8" fill="#FFFFFF" stroke="#9A7222" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="42" y="106" width="1116" height="32" rx="7" fill="#1F3A52"/>
+  <text x="64" y="127" class="boxTitle">1. ลำดับพัฒนาการและหลักฐานยืนยันคลื่นการแสวงบุญสู่อิเสะ (คริสต์ศตวรรษที่ 17–19)</text>
+
+  <!-- Baseline note -->
+  <rect x="64" y="150" width="320" height="58" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1"/>
+  <text x="224" y="170" text-anchor="middle" class="bodyBold" style="fill:#1F3A52;">ภาวะปกติสมัยเอโดะ: ~400,000–500,000 คน/ปี</text>
+  <text x="224" y="188" text-anchor="middle" class="small">คติ "โอคาเงะไมริ": กล่าวขานว่า "1 ใน 6 ของประชากรทั้งประเทศ"</text>
+  <text x="224" y="202" text-anchor="middle" class="small">(จาก โคไมริ ท้องถิ่นสู่การเดินทางข้ามภูมิภาค)</text>
+
+  <rect x="404" y="150" width="732" height="58" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1"/>
+  <text x="420" y="170" class="bodyBold" style="fill:#9A7222;">หมายเหตุวิพากษ์หลักฐาน (Zero Hallucination):</text>
+  <text x="420" y="188" class="small">เอกสารวิชาการที่ตรวจทานในคลังวิจัยยืนยันคลื่นมหาชนปี ค.ศ. 1705, 1771 (เมวะ 8), และ 1830 (บุงเซ 13) พร้อมหลักฐานวัตถุปี 1867–1868</text>
+  <text x="420" y="202" class="small">(ส่วนคลื่นปี ค.ศ. 1650 และเรื่องสุนัข โอคาเงะ-อินุ ยังไม่พบหลักฐานชั้นต้นยืนยันตรงในเอกสารที่ตรวจสอบ)</text>
+
+  <!-- Timeline Spine -->
+  <line x1="80" y1="248" x2="1120" y2="248" stroke="#C89B3C" stroke-width="3.5" marker-end="url(#arrowGold)"/>
+
+  <!-- Nodes -->
+  <circle cx="135" cy="248" r="8" fill="#554D3E" stroke="#FAF7F0" stroke-width="2"/>
+  <text x="135" y="232" text-anchor="middle" class="bodyBold">1641–1642</text>
+  <text x="135" y="274" text-anchor="middle" class="bodyBold">นุเกไมริ ยุคแรก</text>
+  <text x="135" y="290" text-anchor="middle" class="small">บันทึก มิยะจู โมโนงาตาริ</text>
+  <text x="135" y="305" text-anchor="middle" class="small">ทุพภิกขภัยคนลด 1/100</text>
+  <text x="135" y="320" text-anchor="middle" class="small">(เด็ก–ผู้เฒ่าหนีบ้านมา)</text>
+
+  <circle cx="305" cy="248" r="8" fill="#554D3E" stroke="#FAF7F0" stroke-width="2"/>
+  <text x="305" y="232" text-anchor="middle" class="bodyBold">1686–1692</text>
+  <text x="305" y="274" text-anchor="middle" class="bodyBold">กฎหมายปราบ &amp; วรรณกรรม</text>
+  <text x="305" y="290" text-anchor="middle" class="small">โคโชคุ โกนินอนนะ (1686)</text>
+  <text x="305" y="305" text-anchor="middle" class="small">ทากานาเบะ (1692): โยธา 50 วัน</text>
+  <text x="305" y="320" text-anchor="middle" class="small">ห้ามชาย–หญิง อิตาซึระไมริ</text>
+
+  <circle cx="475" cy="248" r="10" fill="#8B261D" stroke="#FAF7F0" stroke-width="2.5"/>
+  <text x="475" y="232" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">1705</text>
+  <text x="475" y="274" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">โอคาเงะไมริ ระลอกแรก</text>
+  <text x="475" y="290" text-anchor="middle" class="small">คลื่นแสวงบุญครั้งใหญ่</text>
+  <text x="475" y="305" text-anchor="middle" class="small">เชื่อมข่าวลือ โอฟุดะฟุริ</text>
+  <text x="475" y="320" text-anchor="middle" class="small">(แผ่นยันต์ร่วงจากฟ้า)</text>
+
+  <circle cx="645" cy="248" r="11" fill="#8B261D" stroke="#FAF7F0" stroke-width="2.5"/>
+  <text x="645" y="232" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">1771 (เมวะ 8)</text>
+  <text x="645" y="274" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">โอคาเงะไมริ &amp; ทุนเมือง</text>
+  <text x="645" y="290" text-anchor="middle" class="small">เกิดท่ามกลางทุพภิกขภัย</text>
+  <text x="645" y="305" text-anchor="middle" class="small">พ่อค้าโดจิมะโอซากะ 8 ราย</text>
+  <text x="645" y="320" text-anchor="middle" class="small">+ 28 หมู่บ้านอุ้มชูจุดยางิ</text>
+
+  <circle cx="825" cy="248" r="13" fill="#8B261D" stroke="#FAF7F0" stroke-width="2.5"/>
+  <text x="825" y="230" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">1830–31 (บุงเซ 13)</text>
+  <text x="825" y="274" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">จุดสูงสุดเซเงียว–รำหมู่</text>
+  <text x="825" y="290" text-anchor="middle" class="small">ปะทุจากอาวะ (เดือน 3)</text>
+  <text x="825" y="305" text-anchor="middle" class="small">ตั้ง เซเงียว ทุก 500 ม.–1 กม.</text>
+  <text x="825" y="320" text-anchor="middle" class="small">ตามด้วย โอคาเงะโอโดริ 1831</text>
+
+  <circle cx="1005" cy="248" r="9" fill="#1F3A52" stroke="#FAF7F0" stroke-width="2"/>
+  <text x="1005" y="232" text-anchor="middle" class="bodyBold" style="fill:#1F3A52;">1867–68 &amp; 1889</text>
+  <text x="1005" y="274" text-anchor="middle" class="bodyBold" style="fill:#1F3A52;">เอจาไนกะ สู่รถไฟเมจิ</text>
+  <text x="1005" y="290" text-anchor="middle" class="small">โคมหินเคโอ 3–4 (1867–68)</text>
+  <text x="1005" y="305" text-anchor="middle" class="small">ทางรถไฟโทไคโด 1889</text>
+  <text x="1005" y="320" text-anchor="middle" class="small">ลดเวลาเดินทางเหลือครึ่งเดียว</text>
+
+  <!-- Bottom Left: Tachibana (2018) Machi vs Zai Spread Model -->
+  <rect x="42" y="394" width="546" height="410" rx="8" fill="#FFFFFF" stroke="#8B261D" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="394" width="546" height="34" rx="7" fill="#8B261D"/>
+  <text x="315" y="416" text-anchor="middle" class="boxTitle">2. พลวัตข่าวสาร "มาจิ (เมือง)" กับ "ไซ (ชนบท)" ปี ค.ศ. 1830 (Tachibana 2018)</text>
+
+  <text x="62" y="450" class="bodyBold">คำเตือนราชการ: หมายเวียน โดจูบุเงียว ไคโจ (23 เดือน 3 อธิกมาส 1830) &amp; ฟุเรงากิ โอวาริ</text>
+
+  <!-- Machi Card -->
+  <rect x="62" y="466" width="506" height="162" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="78" y="488" class="bodyBold" style="fill:#8B261D;">ก. เขตเมือง &amp; สถานีพักแรม ("มาจิ" 町 บนสายโทไคโด)</text>
+  <text x="78" y="508" class="small" style="font-weight:700;">1) นาโงยะ – โอกาซากิ (กระแสปาฏิหาริย์นำ):</text>
+  <rect x="92" y="516" width="130" height="24" rx="4" fill="#8B261D"/>
+  <text x="157" y="532" text-anchor="middle" class="badge">ยันต์ตก (お札降り)</text>
+  <line x1="224" y1="528" x2="250" y2="528" stroke="#8B261D" stroke-width="2" marker-end="url(#arrowRed)"/>
+  <rect x="254" y="516" width="142" height="24" rx="4" fill="#9A7222"/>
+  <text x="325" y="532" text-anchor="middle" class="badge">โอคาเงะ / นุเกไมริ</text>
+  <line x1="398" y1="528" x2="424" y2="528" stroke="#8B261D" stroke-width="2" marker-end="url(#arrowRed)"/>
+  <rect x="428" y="516" width="124" height="24" rx="4" fill="#2D5A3C"/>
+  <text x="490" y="532" text-anchor="middle" class="badge">เซเงียว / เซ็ตไต</text>
+
+  <text x="78" y="560" class="small" style="font-weight:700;">2) ชิมาดะ (จัดตั้งจุดช่วยเหลือแล้วข่าวลือจึงขยาย):</text>
+  <rect x="92" y="568" width="130" height="24" rx="4" fill="#2D5A3C"/>
+  <text x="157" y="584" text-anchor="middle" class="badge">เซเงียว / เซ็ตไต</text>
+  <line x1="224" y1="580" x2="250" y2="580" stroke="#8B261D" stroke-width="2" marker-end="url(#arrowRed)"/>
+  <rect x="254" y="568" width="142" height="24" rx="4" fill="#8B261D"/>
+  <text x="325" y="584" text-anchor="middle" class="badge">ยันต์ตก (お札降り)</text>
+  <line x1="398" y1="580" x2="424" y2="580" stroke="#8B261D" stroke-width="2" marker-end="url(#arrowRed)"/>
+  <rect x="428" y="568" width="124" height="24" rx="4" fill="#9A7222"/>
+  <text x="490" y="584" text-anchor="middle" class="badge">โอคาเงะไมริ</text>
+
+  <text x="78" y="616" class="small">3) โยชิดะ – ฟุทางาวะ: โดดเด่นเฉพาะการจัดตั้งจุดรับรอง [เซเงียว / เซ็ตไต] รองรับผู้เดินทางผ่าน</text>
+
+  <!-- Zai Card -->
+  <rect x="62" y="642" width="506" height="142" rx="6" fill="#F2F7F4" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="78" y="664" class="bodyBold" style="fill:#2D5A3C;">ข. เขตชนบทและหมู่บ้าน ("ไซ" 在) — รูปแบบพื้นฐานร่วมกัน</text>
+  <rect x="78" y="678" width="146" height="30" rx="4" fill="#9A7222"/>
+  <text x="151" y="697" text-anchor="middle" class="badge">นุเกไมริ / โอคาเงะไมริ</text>
+  <line x1="226" y1="693" x2="256" y2="693" stroke="#9A7222" stroke-width="2" marker-end="url(#arrowGold)"/>
+  <rect x="260" y="678" width="140" height="30" rx="4" fill="#8B261D"/>
+  <text x="330" y="697" text-anchor="middle" class="badge">ยันต์ตก (お札降り)</text>
+  <line x1="402" y1="693" x2="432" y2="693" stroke="#9A7222" stroke-width="2" marker-end="url(#arrowGold)"/>
+  <rect x="436" y="678" width="118" height="30" rx="4" fill="#2D5A3C"/>
+  <text x="495" y="697" text-anchor="middle" class="badge">เซเงียว / เซ็ตไต</text>
+
+  <text x="78" y="732" class="small">• ชาวบ้านชนบทริเริ่มหนีออกจาริก (นุเกไมริ) ก่อน จากนั้นข่าวลือเรื่องยันต์ตก</text>
+  <text x="78" y="749" class="small">  และการระดมทุนตั้งจุดบริจาคทานจึงตามมาในหมู่บ้านภายหลัง</text>
+  <text x="78" y="766" class="small">• สะท้อนศักยภาพทะลุกรอบทะเบียน โกนิงงุมิโจ ของเจ้าผู้ครองแคว้นเป็นการชั่วคราว</text>
+
+  <!-- Bottom Right: Aoki (2023) Routes & Segyō Network + Fujiko -->
+  <rect x="612" y="394" width="546" height="410" rx="8" fill="#FFFFFF" stroke="#2F6F8F" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="612" y="394" width="546" height="34" rx="7" fill="#2F6F8F"/>
+  <text x="885" y="416" text-anchor="middle" class="boxTitle">3. โครงข่ายถนนยามาโตะ – "เซเงียว" (Aoki 2023) &amp; คลังเอกสารร่วมสมัย</text>
+
+  <rect x="632" y="444" width="506" height="106" rx="6" fill="#F2F8FB" stroke="#2F6F8F" stroke-width="1.2"/>
+  <text x="648" y="466" class="bodyBold" style="fill:#2F6F8F;">โครงข่ายเส้นทางจาริกในแคว้นยามาโตะสู่อิเสะ:</text>
+  <text x="648" y="486" class="small">• ทางหลวงหลัก 4 สาย: คุรางาริโกเอะ นาระไคโด, คามิไคโด, นาคาไคโด, โยโกะโอจิ</text>
+  <text x="648" y="503" class="small">• ทางรอง: เซกิยะโกเอะ อิเสะไคโด, มิวะไคโด 3 แนวขนาน (ผังโจริวาริ), ชิโยะไคโด</text>
+  <text x="648" y="520" class="small">• ท่าข้ามแม่น้ำยามาโตะ (หมู่บ้านคาเมะเซะ-ฟุจิอิ) &amp; แนว โยโกะโอจิ–ฮัตสึเสะ</text>
+  <text x="648" y="537" class="small">• เส้นทางต่อเนื่องหลังอิเสะ: เขาอาซามะ (คงโกโชจิ) → เส้นทาง 33 วัดไซโกคุ</text>
+
+  <rect x="632" y="564" width="506" height="114" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="648" y="586" class="bodyBold" style="fill:#9A7222;">ระบบบริการทานบารมี "เซเงียว" &amp; สถาบันชุมชน:</text>
+  <text x="648" y="606" class="small">• ความถี่ปี 1830: ตั้งจุด เซเงียว ทุก ~500 เมตร – 1 กิโลเมตร</text>
+  <text x="648" y="623" class="small">• บริการ: ข้าวบาร์เลย์, ตำโมจิพร้อมชามิเซ็น–กลอง–โคคิว, เกี้ยว เซเงียวคาโงะ ~70 หลัง/วัน</text>
+  <text x="648" y="640" class="small">• การระดมทุน: มติเอกฉันท์ มูระจูอิตโต ในประชุม โยริไอ เก็บตามฐานะ บุนเง็นโซโอ</text>
+  <text x="648" y="657" class="small">• จารึกความทรงจำ: หลักหิน อิชิโดเฮียว, แผ่นภาพ เอมะ, โคมหิน ไทจิงงูโทโร</text>
+
+  <rect x="632" y="692" width="506" height="92" rx="6" fill="#F5F3EE" stroke="#554D3E" stroke-width="1"/>
+  <text x="648" y="712" class="bodyBold">จุดตัดเครือข่าย ฟุจิโค &amp; คลังเอกสารบริหาร (1649–1709):</text>
+  <text x="648" y="730" class="small">• จิงงูบุงโกะ: พบสำเนาคัมภีร์ ฟุจิโค (1730, 1791) เชื่อมตระกูลในแคว้นอิเสะกับฟุจิโยชิดะ</text>
+  <text x="648" y="747" class="small">• มัตสึคิ มนโจ (11 ฉบับ): สายงาน ยามาดะบูเงียว – ไซชุ – ซาคุโชะ &amp; ย้ายตัดไม้</text>
+  <text x="648" y="764" class="small">  จากหุบเขาโอสุงิดานิสู่ป่า คิโซะ ในรอบปี ค.ศ. 1709 (โคบายาชิ 2020; คามอริ 2014)</text>
+
+  <text x="42" y="814" class="small">แหล่งข้อมูล: Hayami (2015); Tachibana (2018); Aoki (2023); Tsukamoto (2010); Kamori (2014); Kobayashi (2020); Itai (2017); Jingū Shichō (2026) [1]–[11]</text>
+</svg>

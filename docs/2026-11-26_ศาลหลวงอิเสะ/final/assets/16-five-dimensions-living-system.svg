@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 860" width="1240" height="860">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C89B3C"/>
+      <stop offset="100%" stop-color="#9A7222"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9A7222"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 22px; font-weight: 700; fill: #FAF7F0; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 500; fill: #E3ECF2; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 700; fill: #26221C; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 10.6px; font-weight: 400; fill: #595248; }
+  </style>
+
+  <rect width="1240" height="860" fill="url(#bgGrad)"/>
+  <rect x="20" y="18" width="1200" height="824" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="1200" height="70" rx="10" fill="#1F3A52"/>
+  <text x="46" y="48" class="title">แผนผัง 11.3: บทสังเคราะห์องค์รวม — 5 มิติแห่งความยั่งยืนและระบบนิเวศวัฒนธรรมมีชีวิตกว่า 1,300 ปี</text>
+  <text x="46" y="70" class="subtitle">กลไกหมุนเวียนข้ามมิติที่ธำรง "ความไม่แปรเปลี่ยนผ่านความแปรเปลี่ยน" (ค.ศ. 690–2033) จากการสังเคราะห์ทั้ง 11 บท</text>
+
+  <!-- Outer Pentagonal Loop Connectors -->
+  <circle cx="620" cy="480" r="245" fill="none" stroke="#C89B3C" stroke-width="3" stroke-dasharray="8,5"/>
+
+  <!-- Central Hub -->
+  <circle cx="620" cy="480" r="108" fill="#FFFFFF" stroke="#8B261D" stroke-width="3.5" filter="url(#shadow)"/>
+  <circle cx="620" cy="480" r="96" fill="#FDF5F4" stroke="#C89B3C" stroke-width="1.5"/>
+  <text x="620" y="450" text-anchor="middle" class="bodyBold" style="font-size:16px;fill:#8B261D;">ศาลหลวงอิเสะ</text>
+  <text x="620" y="472" text-anchor="middle" class="bodyBold" style="font-size:13px;fill:#1F3A52;">1,343 ปี (690–2033)</text>
+  <text x="620" y="494" text-anchor="middle" class="small" style="font-weight:700;fill:#9A7222;">อุดมการณ์ โทโควากะ (常若)</text>
+  <text x="620" y="514" text-anchor="middle" class="small">"ความไม่แปรเปลี่ยน</text>
+  <text x="620" y="530" text-anchor="middle" class="small">ผ่านความแปรเปลี่ยน" (Itai 2017)</text>
+
+  <!-- Dimension 1: Forest & Ecology (Top Center) -->
+  <rect x="370" y="106" width="500" height="156" rx="8" fill="#FFFFFF" stroke="#2D5A3C" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="370" y="106" width="500" height="32" rx="7" fill="#2D5A3C"/>
+  <text x="620" y="127" text-anchor="middle" class="boxTitle">1. มิติป่าศักดิ์สิทธิ์และระบบนิเวศ (จิงงู คีวอิกิริน)</text>
+  <text x="388" y="156" class="small">• พื้นที่ ~5,500 ha (1/4 เมืองอิเสะ): สัตว์ ~2,800 ชนิด, นก ~140, พืช ~850 ชนิด</text>
+  <text x="388" y="173" class="small">• แผนป่าไม้ 1923 (คาวาเสะ–ฮอนดะ) + เขต ฟูจิชิกุ 1936 (มุมมอง 150° &amp; 55°)</text>
+  <text x="388" y="190" class="small">• ห้ามตัดไม้ในเขต ชินอิกิ เพื่อสืบพันธุ์ตามธรรมชาติ (เท็นเน็นคะชุโคชิน)</text>
+  <text x="388" y="207" class="small">• แผนปลูกฮิโนกิรอบ 200 ปี สู่การใช้ไม้สางระยะครั้งที่ 62 (2013) ครั้งแรกใน ~700 ปี</text>
+  <line x1="620" y1="264" x2="620" y2="364" stroke="#9A7222" stroke-width="2.5" marker-end="url(#arrowGold)"/>
+
+  <!-- Dimension 2: Architecture & Crafts (Top Right) -->
+  <rect x="820" y="294" width="376" height="206" rx="8" fill="#FFFFFF" stroke="#9A7222" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="820" y="294" width="376" height="32" rx="7" fill="#9A7222"/>
+  <text x="1008" y="315" text-anchor="middle" class="boxTitle">2. มิติสถาปัตยกรรมและศาสตร์ช่าง</text>
+  <text x="836" y="344" class="small">• ยุยอิตสึ ชินเม-ซึคุริ เสาฝังดิน + รั้ว 4 ชั้น</text>
+  <text x="836" y="361" class="small">• เทียบ ไนกู (เคียวโระงุมิ, 10 คัตสึโองิ, ตัดระนาบ)</text>
+  <text x="836" y="378" class="small">  vs เกกู (โอริโอกิงุมิ, 9 คัตสึโองิ, ตัดแนวดิ่ง)</text>
+  <text x="836" y="395" class="small">• วงจรเสา 60 ปี (20 วิหาร + 20 อุจิบาชิ + 20 ศาลอื่น)</text>
+  <text x="836" y="412" class="small">• ใช้ซุง ~8,500 ลบ.ม., ช่าง มิยาดาอิกุ ~150 คน,</text>
+  <text x="836" y="429" class="small">  องโชโซคุ ชินโป 714 ชนิด 1,576 ชิ้น (40 ปี)</text>
+  <text x="836" y="446" class="small">• ฐานรอบ 20 ปี: ซาคุตัน อุซุย + ข้าว โฮชิอิ 20 ปี</text>
+  <text x="836" y="463" class="small">  (Ono 2025; ข้ามข้อถกเถียงซุยนิน vs เท็มมุ–จิโต)</text>
+  <line x1="816" y1="418" x2="728" y2="448" stroke="#9A7222" stroke-width="2.5" marker-end="url(#arrowGold)"/>
+
+  <!-- Dimension 3: Self-Sufficient Sacred Economy (Bottom Right) -->
+  <rect x="772" y="558" width="424" height="236" rx="8" fill="#FFFFFF" stroke="#2F6F8F" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="772" y="558" width="424" height="32" rx="7" fill="#2F6F8F"/>
+  <text x="984" y="579" text-anchor="middle" class="boxTitle">3. มิติอาหารและเศรษฐกิจพึ่งพาตนเอง (โกะเรียวจิ 7 แห่ง)</text>
+  <text x="788" y="608" class="small">• พิธี ฮิโกโตะ อาซายุ โอมิเคะไซ วันละ 2 มื้อต่อเนื่อง ~1,500 ปี</text>
+  <text x="788" y="625" class="small">• ไฟ ฮิคิริงุ + น้ำ คามิ โนะ มิอิ ที่ มิเคเด็น ตามหลัก เกกูเซ็นไซ</text>
+  <text x="788" y="642" class="small">• นา จิงงูชินเด็น (คุสุเบะ) ปลูกข้าวเจ้า–เหนียว + อิเสะฮิคาริ</text>
+  <text x="788" y="659" class="small">• สวนผัก จิงงูมิโซโนะ ที่ฟุตามิ (~50 ชนิด), นาเกลือ มิชิโอะฮามะ</text>
+  <text x="788" y="676" class="small">• มิชิโอะเด็น, โรงทอ ฮาตาโดโนะ (มัตสึซากะ), หอยคุซากิ–ปลาชิโนะจิมะ</text>
+  <text x="788" y="693" class="small">• ภาชนะดินเผา คาวาราเกะ (เมวะ ~60,000 ชิ้น/ปี) ใช้ครั้งเดียวคืนสู่ดิน</text>
+  <text x="788" y="710" class="small">• พิธี คังนาเมไซ: ข้าวทรงปลูกเคียงข้างรวงข้าว คาเคะจิกะระ ทั่วชาติ</text>
+  <line x1="770" y1="598" x2="708" y2="548" stroke="#9A7222" stroke-width="2.5" marker-end="url(#arrowGold)"/>
+
+  <!-- Dimension 4: Textual Memory & Clergy Training (Bottom Left) -->
+  <rect x="44" y="558" width="424" height="236" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="44" y="558" width="424" height="32" rx="7" fill="#1F3A52"/>
+  <text x="256" y="579" text-anchor="middle" class="boxTitle">4. มิติคัมภีร์ ความทรงจำสถาบัน และระบบนักบวช</text>
+  <text x="60" y="608" class="small">• ประมวลพิธีกรรม เอ็นเรียคุกิชิกิโจ (804) &amp; เอ็งงิชิกิ (927)</text>
+  <text x="60" y="625" class="small">• ไดจิงงูโชโซจิกิ (รักษาบันทึกโองการเท็มมุ–จิโต 685/688)</text>
+  <text x="60" y="642" class="small">• ชินโตโกบุโชะ ยุคกลาง &amp; การสอบทานเชิงประจักษ์ (โคโชงาคุ) ยุคเอโดะ</text>
+  <text x="60" y="659" class="small">• รวมหอสมุด โทโยมิยาซากิ (1648) &amp; ฮายาชิซากิ (1686/90)</text>
+  <text x="60" y="676" class="small">  → จิงงูบุงโกะ (1907): ~310,000 เล่ม (หนังสือโบราณ 200,000 เล่ม)</text>
+  <text x="60" y="693" class="small">• สถาบัน จิงงูเค็นชูโจ (หลักสูตรนักบวช 2 ปี) &amp; ปฏิทิน จิงงูเรกิ (1883)</text>
+  <text x="60" y="710" class="small">• ธำรงมาตรฐานพิธีกรรมและตัวบทคัมภีร์ข้ามนับพันปีอย่างเป็นระบบ</text>
+  <line x1="470" y1="598" x2="532" y2="548" stroke="#9A7222" stroke-width="2.5" marker-end="url(#arrowGold)"/>
+
+  <!-- Dimension 5: Community, State & Public Legitimacy (Top Left) -->
+  <rect x="44" y="294" width="376" height="206" rx="8" fill="#FFFFFF" stroke="#8B261D" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="44" y="294" width="376" height="32" rx="7" fill="#8B261D"/>
+  <text x="232" y="315" text-anchor="middle" class="boxTitle">5. มิติชุมชน รัฐ และสาธารณชน</text>
+  <text x="60" y="344" class="small">• ออนชิ เชื่อม 4,218,584 ครัวเรือน (89%) + ไดไดคางูระ</text>
+  <text x="60" y="361" class="small">• โอคาเงะไมริ (1771, 1830): จุด เซเงียว ทุก 500 ม.–1 กม.</text>
+  <text x="60" y="378" class="small">  ทะลุการควบคุมเจ้าแคว้นชั่วคราว (Aoki 2023)</text>
+  <text x="60" y="395" class="small">• ชุมชนอุจิ–ยามาดะร่วม โอคิฮิกิ &amp; โอชิราอิชิโมจิ</text>
+  <text x="60" y="412" class="small">• หลัง 1945: โคคุมิ่งเซ็งงู, จิงงูไทมะ, ผู้สักการะ >7 ล้าน/ปี</text>
+  <text x="60" y="429" class="small">• จุดบอด เซเคียวบุนริ (1957–2018) &amp; G7 (2016)</text>
+  <text x="60" y="446" class="small">• การเมือง "จากความทรงจำสู่เทพปกรณัม" (Tanaka 2021)</text>
+  <text x="60" y="463" class="small">  &amp; "สัญญะล่องลอย" ของ ฟาบิโอ รัมเบลลี (Itai 2017)</text>
+  <line x1="424" y1="418" x2="512" y2="448" stroke="#9A7222" stroke-width="2.5" marker-end="url(#arrowGold)"/>
+
+  <text x="44" y="824" class="small">แหล่งข้อมูล: Hayashi &amp; Hamada (2023); Jingū Shichō (2026); Ibaraki (2015); Ono (2025); Aoki (2023); Tanaka (2021); Itai (2017) [1]–[7]</text>
+</svg>

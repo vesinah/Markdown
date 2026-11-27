@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9A7222"/>
+    </marker>
+    <marker id="arrowBrown" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#3B2A1E"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 21.5px; font-weight: 700; fill: #FAF7F0; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 500; fill: #E6D7C3; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 700; fill: #26221C; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 10.6px; font-weight: 400; fill: #595248; }
+    .numBig { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 21px; font-weight: 700; fill: #8B261D; }
+  </style>
+
+  <rect width="1200" height="840" fill="url(#bgGrad)"/>
+  <rect x="20" y="18" width="1160" height="804" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="1160" height="70" rx="10" fill="#3B2A1E"/>
+  <text x="46" y="48" class="title">แผนผัง 9.1: นิรุกติศาสตร์ เอ็นเรียคุกิชิกิโจ (804) — สายสำเนา 266 ต้นฉบับ และ เอ็งงิชิกิ (927)</text>
+  <text x="46" y="70" class="subtitle">โครงสร้างฎีกา เกะบูมิ 23 vs 9 มาตรา, แผนผังสำรวจต้นฉบับ 266 รายการ (Sano 2015–2017), และบทบัญญัติบรรพ 4–5 สู่ ชินบุตสึ-คาคุริ</text>
+
+  <!-- Left Panel: Enryaku Gishikichō (804) Structural Asymmetry -->
+  <rect x="42" y="106" width="546" height="328" rx="8" fill="#FFFFFF" stroke="#8B261D" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="106" width="546" height="34" rx="7" fill="#8B261D"/>
+  <text x="315" y="128" text-anchor="middle" class="boxTitle">1. ฎีกาคู่แฝด เอ็นเรียคุกิชิกิโจ (ค.ศ. 804): 23 vs 9 มาตรา</text>
+
+  <!-- Proportion Bars showing Sengū focus -->
+  <rect x="62" y="156" width="246" height="162" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="185" y="176" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">โคไทจิงงูกิชิกิโจ (ไนกู)</text>
+  <text x="76" y="196" class="small">• ลงวันที่ 28 เดือน 8 ค.ศ. 804 (23 มาตรา)</text>
+  <text x="76" y="213" class="small">• อาราคิดะ คิมินาริ + อิโซเบะ โอตสึนะ</text>
+  <text x="76" y="230" class="small">  (ลงนามกำกับ: ไดกูจิ โอนากาโตมิ มาสึงุ)</text>
+  <text x="76" y="249" class="bodyBold" style="fill:#8B261D;">• สัดส่วนเรื่อง ชิกิเน็นเซ็งงู: 14 / 23 (60.9%)</text>
+  <rect x="76" y="258" width="218" height="14" rx="3" fill="#E6D8D6"/>
+  <rect x="76" y="258" width="133" height="14" rx="3" fill="#8B261D"/>
+  <text x="76" y="290" class="small">• แทรกตำนานรับรอง อาราคิดะ–อิโซเบะ</text>
+  <text x="76" y="307" class="small">• ถวายข้าวสุกใน ยุยคิ โนะ โอมิเคะ + อิมิโคโตบะ</text>
+
+  <rect x="322" y="156" width="246" height="162" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="445" y="176" text-anchor="middle" class="bodyBold" style="fill:#1F3A52;">โทโยอูเกะกูงิชิกิโจ (เกกู)</text>
+  <text x="336" y="196" class="small">• ลงวันที่ 14 เดือน 3 ค.ศ. 804 (9 มาตรา)</text>
+  <text x="336" y="213" class="small">  ยื่นก่อนไนกู 5 เดือน พร้อม "神祇官撿"</text>
+  <text x="336" y="230" class="small">• เนงิ ซัทสึกิมาโระ + อุจินโดะ 3 นาย (+ มาสึงุ)</text>
+  <text x="336" y="249" class="bodyBold" style="fill:#1F3A52;">• สัดส่วนเรื่อง ชิกิเน็นเซ็งงู: 4 / 9 (44.4%)</text>
+  <rect x="336" y="258" width="218" height="14" rx="3" fill="#D5DEE6"/>
+  <rect x="336" y="258" width="97" height="14" rx="3" fill="#1F3A52"/>
+  <text x="336" y="290" class="small">• แกน: ชินเซ็น เช้า–เย็น ณ มิเคเด็น</text>
+  <text x="336" y="307" class="small">• Sano (2017): สายสำเนาวางเกกูก่อนไนกู!</text>
+
+  <rect x="62" y="330" width="506" height="88" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1"/>
+  <text x="76" y="350" class="bodyBold" style="fill:#9A7222;">มูลเหตุแท้จริงในรูปฎีกา 解文 (Kamo 2016) &amp; การแยกหน้าที่ (Yamaguchi 2018):</text>
+  <text x="76" y="368" class="small">• มิใช่เพียงเอกสารร่าง โคนินชิกิ — นักบวชใช้โอกาสยื่นฎีกาทูลขอรักษารอบเซ็งงู 804/806 หลังเพลิงไหม้ 791</text>
+  <text x="76" y="385" class="small">• แยกบทบาทชัดเจนระหว่าง ไดกูจิ (統括行政職) กับ เนงิ–อุจินโดะ (祭祀専門職); เก่ากว่า เอ็งงิชิกิ ~120 ปี</text>
+
+  <!-- Right Panel: Sano Masato 266 Manuscript Collation Stemmatology -->
+  <rect x="612" y="106" width="546" height="328" rx="8" fill="#FFFFFF" stroke="#9A7222" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="612" y="106" width="546" height="34" rx="7" fill="#9A7222"/>
+  <text x="885" y="128" text-anchor="middle" class="boxTitle">2. แผนผังวงศ์ตระกูลต้นฉบับ 266 รายการ (Sano 2015–2017)</text>
+
+  <!-- Top KPI strip inside Right Panel -->
+  <rect x="630" y="156" width="162" height="68" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="711" y="182" text-anchor="middle" class="numBig">266 รายการ</text>
+  <text x="711" y="200" text-anchor="middle" class="small" style="font-weight:700;">(~270 ฉบับ; สูญหายต้นฉบับ 804)</text>
+  <text x="711" y="215" text-anchor="middle" class="small">ไนกู 136 + เกกู 130</text>
+
+  <rect x="804" y="156" width="162" height="68" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="885" y="182" text-anchor="middle" class="numBig" style="fill:#2D5A3C;">95 รายการ</text>
+  <text x="885" y="200" text-anchor="middle" class="small" style="font-weight:700;">คลังหลัก จิงงูบุงโกะ</text>
+  <text x="885" y="215" text-anchor="middle" class="small">ไนกู 46 + เกกู 49 (2 มรดกชาติ)</text>
+
+  <rect x="978" y="156" width="162" height="68" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="1059" y="182" text-anchor="middle" class="numBig" style="fill:#1F3A52;">1775–2017</text>
+  <text x="1059" y="200" text-anchor="middle" class="small" style="font-weight:700;">ระยะเวลาอรรถกถา–ชำระ</text>
+  <text x="1059" y="215" text-anchor="middle" class="small">ทสึเนะจิกะ (1775) → ซาโนะ</text>
+
+  <rect x="630" y="236" width="510" height="182" rx="6" fill="#FFFDF8" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="644" y="256" class="bodyBold" style="fill:#9A7222;">ร่องรอยการแทรกเติม &amp; การแบ่งสายต้นฉบับ (Stemmatology):</text>
+  <text x="644" y="275" class="small">• สายบันทึกท้าย (โอคุงาคิ) ของ วาตาไร จิสโซ: ไนกู (1354 จากอิเอยูกิ) &amp; เกกู (1357 จากซาดาโอะ 1001–35)</text>
+  <text x="644" y="292" class="small">  เผยว่าเกกูถูก "แก้ไขเขียนใหม่ช่วงกลางถึงท้าย" ปี ค.ศ. 1222/1223! (vs สายไร้บันทึกท้ายที่ขาดส่วนนำ)</text>
+  <text x="644" y="309" class="bodyBold" style="fill:#2D5A3C;">• ฉบับก่อนโจคีวหายาก: ไนกู 一門八一三五 (คามาคุระต้น) &amp; เกกู 一門七二四 + ซนเคคาคุ 一函六架書</text>
+  <text x="644" y="326" class="small">• คำแทรกยุคหลังในไนกู: 荒木田神主 (หลัง 879), 正殿四区 สึคิโยมิ (Otowa 2016), ขนาดศาลอิซานางิ (&gt;867)</text>
+  <text x="644" y="343" class="small">• ฉบับหลักที่ซาโนะใช้ชำระ: อาราคิดะ ฮิซาโออิ (1779, ไนกู) &amp; คุโรเสะ มาสึฮิโระ (1681, เกกู — เตรียมเซ็งงู 1689)</text>
+  <text x="644" y="360" class="small">  สอบทานกับฉบับ ทานิงาวะ โคโตะซึงะ (เซคาโดบุงโกะ) + แก้บัญชี 5 ฉบับฮิโรชิมาที่สูญหายในเพลิงสงคราม</text>
+  <text x="644" y="378" class="small">• ขีดจำกัดอรรถกถา: ไนกูมี ไดจิงงูกิชิกิไค (1775) สมบูรณ์ แต่เกกูมี เกกูกิชิกิไค (ฮาชิมุระ) แค่ 4/30 เล่ม</text>
+
+  <!-- Bottom Full Strip: Engishiki (927) & Imikotoba–Keka Paradox -->
+  <rect x="42" y="452" width="1116" height="336" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="452" width="1116" height="34" rx="7" fill="#1F3A52"/>
+  <text x="600" y="474" text-anchor="middle" class="boxTitle">3. จาก เอ็นเรียคุกิชิกิโจ (804) สู่ เอ็งงิชิกิ บรรพ 4–5 (ค.ศ. 927) และพลวัตการแยก–ผสานพุทธศาสนา</text>
+
+  <rect x="64" y="502" width="346" height="266" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="237" y="524" text-anchor="middle" class="bodyBold" style="fill:#1F3A52;">บรรพ 4: อิเสะไทจิงงูชิกิ (太神宮式)</text>
+  <text x="78" y="546" class="small">• ยกอิเสะเป็นยอดสูงสุดของราชพิธีแห่งรัฐ</text>
+  <text x="78" y="563" class="small">  (กฎหมายบริหารจริง — Enomura 2010)</text>
+  <text x="78" y="582" class="small">• รวม คังนาเมไซ + ทสึคินามิไซ มิ.ย./ธ.ค.</text>
+  <text x="78" y="599" class="small">  เป็นระบอบ ซันเซ็ทไซ เหนือ คังมิโซะไซ</text>
+  <text x="78" y="618" class="small">• จารึก เบ็ตสึงู ใน ค.ศ. 927 (Otowa 2016):</text>
+  <text x="78" y="635" class="small">  ไนกู 6 ศาล (อารามัตสึริ, อิซานางิ, สึคิโยมิ,</text>
+  <text x="78" y="652" class="small">  ทาคิฮาระ, นาระบิ, อิซาวะ) + เกกู 1 (ทากะ)</text>
+  <text x="78" y="669" class="small">  ก่อนเพิ่ม 1128 (ทสึจิ), 1210 (สึคิโยมิเกกู),</text>
+  <text x="78" y="686" class="small">  1293 (คาเซะฮิโนมิ &amp; คาเซะโนะมิยะ)</text>
+  <text x="78" y="705" class="small">• จัด เนงิ เป็น โจโจคัง ใต้ ไดกูจิ ชั้นโชโรคุอิ</text>
+
+  <rect x="427" y="502" width="346" height="266" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="600" y="524" text-anchor="middle" class="bodyBold" style="fill:#9A7222;">บรรพ 5: ไซกูชิกิ (斎宮式 — 69 มาตรา / 104 ข้อ)</text>
+  <text x="441" y="546" class="small">• แยกกฎหมาย ไซโอ–ไซกู เป็นบรรพเอกเทศ</text>
+  <text x="441" y="563" class="small">  (หลัง จิงงิเรียว ละเว้นไว้) โดยมีองค์จักรพรรดิ</text>
+  <text x="441" y="580" class="small">  (凡天皇) เป็นประธานแห่งราชพิธีโดยตรง</text>
+  <text x="441" y="599" class="small">• วงจรพรต 3 ปี: เสี่ยงทาย โบคุโจ → โชไซอิน</text>
+  <text x="441" y="616" class="small">  → โนโนมิยะ (+ เด็ก เฮซะ &amp; ฮิตาคิเมะ)</text>
+  <text x="441" y="635" class="small">• อำลา ณ ไดโกคุเด็น → ขบวน กุนโค ผ่าน</text>
+  <text x="441" y="652" class="small">  ทงกู 5 แห่ง &amp; แม่น้ำชำระล้าง 6 สาย</text>
+  <text x="441" y="671" class="small">• งบสำนัก ชุชินชิ + ครัว 6 แผนก สำหรับ</text>
+  <text x="441" y="688" class="small">  ซันจิมัตสึริ (16 เกกู + แจกทานคนจน / 17 ไนกู)</text>
+  <text x="441" y="705" class="small">  และเครื่องพลี 115 ศาลในทากิ–วาตาไร</text>
+
+  <rect x="790" y="502" width="346" height="266" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="963" y="524" text-anchor="middle" class="bodyBold" style="fill:#2D5A3C;">อิมิโคโตบะ 16 คำ &amp; ชินบุตสึ-คาคุริ (Satō 2007)</text>
+  <text x="804" y="546" class="small">• อิมิโคโตบะ (ไนไง ชิจิเง็ง 7+7+2 คำ):</text>
+  <text x="804" y="563" class="small">  ใน 7 คำเลี่ยงพุทธ (中子, 染紙, 阿良々伎, 瓦葺,</text>
+  <text x="804" y="580" class="small">  髪長, 女髪長, 片膳) + นอก 7 + เสริม 2</text>
+  <text x="804" y="599" class="small">• Hagiwara (1969): กักกันวัฒนธรรมต่างถิ่น</text>
+  <text x="804" y="618" class="small">• Tsuda (1993): ข้อย้อนแย้งใน กิชิกิโจ 804 —</text>
+  <text x="804" y="635" class="small">  แม้นักบวชห้ามคำพุทธ แต่รับวิธี เคะกะ (悔過)</text>
+  <text x="804" y="652" class="small">  มาสารภาพบาปริมแม่น้ำอิซุซุเช้าวันที่ 16</text>
+  <text x="804" y="671" class="small">• Satō (2007): 804 → 866 → โจกันชิกิ (871)</text>
+  <text x="804" y="688" class="small">  → เอ็งงิชิกิ (927) สร้างระบอบ สุมิวาเกะ</text>
+  <text x="804" y="705" class="small">  (แบ่งพื้นที่อยู่ร่วมกัน) หลังวิกฤตโดเกียว 769</text>
+
+  <text x="42" y="810" class="small">แหล่งข้อมูล: ch09_sec02 — Sano (2015, 2016, 2017); Kamo (2016); Tsuda (1993); Yamaguchi (2018); Otowa (2016); Katō (2008); Enomura (2010); Engishiki; Hagiwara (1969); Satō (2007) [1]–[13]</text>
+</svg>

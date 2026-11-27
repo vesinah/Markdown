@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="100%" height="100%" font-family="'Noto Sans Thai', 'Sarabun', 'Segoe UI', sans-serif">
+  <rect width="1200" height="620" rx="16" fill="#f8fafc"/>
+  <text x="600" y="44" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">กฎการแพร่ความผิดพลาด 4 ด่าน (End-to-End Error Propagation)</text>
+  <text x="600" y="72" text-anchor="middle" font-size="14" fill="#475569">แม้ใช้ตัวรู้จำ AI ตัวเดิมที่แม่น 95% แต่ถ้าภาพ/โครงร่าง/การตัดบรรทัดพลาดทีละนิด ความแม่นยำรวมจะร่วงเหลือ 64% (CER ~36%)!</text>
+
+  <!-- Pipeline Top: Bad Pre-Pipeline -->
+  <rect x="34" y="98" width="1132" height="222" rx="14" fill="#ffffff" stroke="#ef4444" stroke-width="2.5"/>
+  <text x="58" y="130" font-size="16" font-weight="700" fill="#b91c1c">ท่อ A (Baseline หยาบ): ตัวรู้จำ AI แม่น 95% เหมือนกัน แต่ปล่อยความผิดสะสม 3 ด่านแรก</text>
+
+  <!-- Stage boxes A -->
+  <rect x="58" y="152" width="215" height="114" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+  <text x="165" y="176" text-anchor="middle" font-size="13.5" font-weight="700" fill="#991b1b">ด่าน 1: ภาพ (150 DPI + Otsu)</text>
+  <text x="165" y="206" text-anchor="middle" font-size="24" font-weight="700" fill="#dc2626">88.0%</text>
+  <text x="165" y="232" text-anchor="middle" font-size="11.5" fill="#7f1d1d">แปลงขาวดำแข็งกินเส้น/เบลอ</text>
+  <text x="165" y="250" text-anchor="middle" font-size="11.5" fill="#7f1d1d">สระบน-ล่างจางหาย</text>
+
+  <text x="290" y="216" text-anchor="middle" font-size="22" font-weight="700" fill="#64748b">×</text>
+
+  <rect x="308" y="152" width="215" height="114" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+  <text x="415" y="176" text-anchor="middle" font-size="13.5" font-weight="700" fill="#991b1b">ด่าน 2: โซน &amp; คอลัมน์</text>
+  <text x="415" y="206" text-anchor="middle" font-size="24" font-weight="700" fill="#dc2626">85.0%</text>
+  <text x="415" y="232" text-anchor="middle" font-size="11.5" fill="#7f1d1d">อ่านตราประทับปน (IndicPhoto</text>
+  <text x="415" y="250" text-anchor="middle" font-size="11.5" fill="#7f1d1d">พลาด crop ร่วงเหลือ 0.48 F1!)</text>
+
+  <text x="540" y="216" text-anchor="middle" font-size="22" font-weight="700" fill="#64748b">×</text>
+
+  <rect x="558" y="152" width="215" height="114" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+  <text x="665" y="176" text-anchor="middle" font-size="13.5" font-weight="700" fill="#991b1b">ด่าน 3: ตัดบรรทัด</text>
+  <text x="665" y="206" text-anchor="middle" font-size="24" font-weight="700" fill="#dc2626">90.0%</text>
+  <text x="665" y="232" text-anchor="middle" font-size="11.5" fill="#7f1d1d">เส้นตรงผ่าสระบน-เชิงล่าง</text>
+  <text x="665" y="250" text-anchor="middle" font-size="11.5" fill="#7f1d1d">โพลีกอนทับกัน (MIDF 392p)</text>
+
+  <text x="790" y="216" text-anchor="middle" font-size="22" font-weight="700" fill="#64748b">×</text>
+
+  <rect x="808" y="152" width="150" height="114" rx="10" fill="#e0f2fe" stroke="#38bdf8" stroke-width="2"/>
+  <text x="883" y="176" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0369a1">ด่าน 4: ตัวรู้จำ AI</text>
+  <text x="883" y="206" text-anchor="middle" font-size="24" font-weight="700" fill="#0284c7">95.0%</text>
+  <text x="883" y="236" text-anchor="middle" font-size="11.5" fill="#0369a1">(โมเดลเดียวกัน!)</text>
+
+  <text x="974" y="216" text-anchor="middle" font-size="22" font-weight="700" fill="#64748b">=</text>
+
+  <rect x="990" y="152" width="152" height="114" rx="10" fill="#991b1b"/>
+  <text x="1066" y="180" text-anchor="middle" font-size="13" font-weight="700" fill="#fecaca">ความแม่นสุทธิ</text>
+  <text x="1066" y="216" text-anchor="middle" font-size="30" font-weight="700" fill="#ffffff">64.0%</text>
+  <text x="1066" y="246" text-anchor="middle" font-size="12" fill="#fca5a5">(ผิดรวม ~36%)</text>
+
+  <text x="58" y="298" font-size="12.5" font-weight="700" fill="#991b1b">อาการที่นักวิจัยพบบ่อย: มัวแต่เสียเงินเปลี่ยนโมเดล AI จาก 95% เป็น 97% ผลลัพธ์สุทธิก็ยังอยู่แค่ 65%!</text>
+
+  <!-- Pipeline Bottom: Clean Pipeline -->
+  <rect x="34" y="346" width="1132" height="236" rx="14" fill="#ffffff" stroke="#10b981" stroke-width="2.5"/>
+  <text x="58" y="378" font-size="16" font-weight="700" fill="#065f46">ท่อ B (Clean Pipeline): ใช้ตัวรู้จำ AI เดิมเป๊ะ 95% แต่ซ่อมคุณภาพ 3 ด่านแรกให้สะอาด</text>
+
+  <rect x="58" y="400" width="215" height="114" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="2"/>
+  <text x="165" y="424" text-anchor="middle" font-size="13.5" font-weight="700" fill="#065f46">ด่าน 1: ภาพ (400 PPI / RTI)</text>
+  <text x="165" y="454" text-anchor="middle" font-size="24" font-weight="700" fill="#059669">99.0%</text>
+  <text x="165" y="480" text-anchor="middle" font-size="11.5" fill="#047857">เกรย์สเกล/สีแท้ + CloudRTI</text>
+  <text x="165" y="498" text-anchor="middle" font-size="11.5" fill="#047857">x-height ≥ 28–40 px</text>
+
+  <text x="290" y="464" text-anchor="middle" font-size="22" font-weight="700" fill="#64748b">×</text>
+
+  <rect x="308" y="400" width="215" height="114" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="2"/>
+  <text x="415" y="424" text-anchor="middle" font-size="13.5" font-weight="700" fill="#065f46">ด่าน 2: โซน SegmOnto</text>
+  <text x="415" y="454" text-anchor="middle" font-size="24" font-weight="700" fill="#059669">98.0%</text>
+  <text x="415" y="480" text-anchor="middle" font-size="11.5" fill="#047857">แยก Stamp/DamageZone</text>
+  <text x="415" y="498" text-anchor="middle" font-size="11.5" fill="#047857">เรียงลำดับคอลัมน์ถูกต้อง</text>
+
+  <text x="540" y="464" text-anchor="middle" font-size="22" font-weight="700" fill="#64748b">×</text>
+
+  <rect x="558" y="400" width="215" height="114" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="2"/>
+  <text x="665" y="424" text-anchor="middle" font-size="13.5" font-weight="700" fill="#065f46">ด่าน 3: Seam &amp; Baseline</text>
+  <text x="665" y="454" text-anchor="middle" font-size="24" font-weight="700" fill="#059669">97.0%</text>
+  <text x="665" y="480" text-anchor="middle" font-size="11.5" fill="#047857">CloudAuto DP Seam Carving</text>
+  <text x="665" y="498" text-anchor="middle" font-size="11.5" fill="#047857">อ้อมหลบสระบนและตัวเชิง</text>
+
+  <text x="790" y="464" text-anchor="middle" font-size="22" font-weight="700" fill="#64748b">×</text>
+
+  <rect x="808" y="400" width="150" height="114" rx="10" fill="#e0f2fe" stroke="#38bdf8" stroke-width="2"/>
+  <text x="883" y="424" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0369a1">ด่าน 4: ตัวรู้จำ AI</text>
+  <text x="883" y="454" text-anchor="middle" font-size="24" font-weight="700" fill="#0284c7">95.0%</text>
+  <text x="883" y="484" text-anchor="middle" font-size="11.5" fill="#0369a1">(โมเดลเดิม 100%!)</text>
+
+  <text x="974" y="464" text-anchor="middle" font-size="22" font-weight="700" fill="#64748b">=</text>
+
+  <rect x="990" y="400" width="152" height="114" rx="10" fill="#059669"/>
+  <text x="1066" y="428" text-anchor="middle" font-size="13" font-weight="700" fill="#d1fae5">ความแม่นสุทธิ</text>
+  <text x="1066" y="464" text-anchor="middle" font-size="30" font-weight="700" fill="#ffffff">89.4%</text>
+  <text x="1066" y="494" text-anchor="middle" font-size="12" fill="#a7f3d0">(พุ่ง +25.4%!)</text>
+
+  <text x="58" y="550" font-size="13" font-weight="700" fill="#047857">✅ กฎทอง 80/20: ก่อนฝึกหรือเปลี่ยนโมเดล AI จงเปิดตรวจภาพตัดบรรทัด 20 บรรทัดแรกก่อนเสมอ!</text>
+</svg>

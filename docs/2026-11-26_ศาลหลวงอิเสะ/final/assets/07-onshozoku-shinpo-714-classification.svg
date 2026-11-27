@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" width="1200" height="820">
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C89B3C"/>
+      <stop offset="100%" stop-color="#9A7222"/>
+    </linearGradient>
+    <linearGradient id="crimsonGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B261D"/>
+      <stop offset="100%" stop-color="#6B1A13"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9A7222"/>
+    </marker>
+    <marker id="arrowNavy" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1F3A52"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#8B261D"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 23px; font-weight: 700; fill: #1F2421; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13.5px; font-weight: 500; fill: #554D3E; }
+    .secTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 15.5px; font-weight: 700; fill: #1F2421; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 700; fill: #26221C; }
+    .body { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 400; fill: #332E27; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 11px; font-weight: 400; fill: #595248; }
+    .badge { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 11.5px; font-weight: 700; fill: #FFFFFF; }
+  </style>
+
+  <rect width="1200" height="820" fill="url(#bgGrad)"/>
+  <rect x="24" y="20" width="1152" height="780" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="24" y="20" width="1152" height="74" rx="10" fill="#4A2545"/>
+  <text x="50" y="52" class="title" style="fill:#FAF7F0;">แผนผัง 5.1: โครงสร้าง "องโชโซคุ ชินโป" 714 ชนิด 1,576 ชิ้น และวงจรจัดการ *โคชินโป* 40 ปี</text>
+  <text x="50" y="75" class="subtitle" style="fill:#EAD6E6;">จำแนกตามบัญชี *องโชโซคุ ชินโป ชิกิโมกุ* (Uneno 2007), มาตรฐาน *เอ็งงิชิกิ*, และปรัชญา "รีมาสเตอร์" วัตถุศักดิ์สิทธิ์ (Shibamoto 2023)</text>
+
+  <!-- Top Panel: Proportional Breakdown & Categories -->
+  <rect x="48" y="114" width="1104" height="316" rx="8" fill="#FFFFFF" stroke="#4A2545" stroke-width="1.8" filter="url(#shadow)"/>
+  <text x="68" y="142" class="secTitle" style="fill:#4A2545;">1. จำแนกประเภท *องโชโซคุ ชินโป* ("โชโซอินแห่งยุคปัจจุบัน") — รวม 714 ชนิด 1,576 ชิ้น (ชิ้นส่วนย่อยจริง ≥ 10 เท่า)</text>
+
+  <!-- Proportional Split Bar (1040 width: 525/714 = 73.5% = 765px; 189/714 = 26.5% = 275px) -->
+  <rect x="68" y="160" width="765" height="36" fill="#8B261D"/>
+  <rect x="833" y="160" width="295" height="36" fill="#C89B3C"/>
+  <text x="450" y="183" text-anchor="middle" class="badge">องโชโซคุ (御装束) — 525 ชนิด (73.5%) / 1,085 ชิ้น</text>
+  <text x="980" y="183" text-anchor="middle" class="badge">ชินโป (神宝) — 189 ชนิด (26.5%) / 491 ชิ้น</text>
+
+  <!-- Two Detail Columns -->
+  <rect x="68" y="212" width="520" height="198" rx="6" fill="#FFF8F5" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="82" y="236" class="bodyBold" style="fill:#8B261D;">หมวด ก: องโชโซคุ (เครื่องทรง อาภรณ์ และเครื่องประดับศาล)</text>
+  <text x="82" y="256" class="body">• ผ้าประดับภายในโชเด็น–ม่านประตู *มิโตบาริ* และผ้าคลุม *มิฟุซุมะ* (御被)</text>
+  <text x="82" y="274" class="body">• อาภรณ์เทพเจ้า, ผ้าทอ 16 ชนิด (*นิชิกิ*, *คารานิชิกิ*, *ระ*, *ชะ*), ย้อมสีพืชธรรมชาติ</text>
+  <text x="82" y="292" class="body">• เครื่องประกอบเกียรติยศขบวน *เซ็นเงียว* (*อิริงุ* 威儀具) และม่านกั้นขบวน (*คินไก/คันไก*)</text>
+  <text x="82" y="310" class="body">• การพระราชทานรังไหมสด *โคอิชิมารุ* (小石丸) จากสมเด็จพระจักรพรรดินีทอถวาย</text>
+  <text x="82" y="330" class="small">• อิงจารีต *โคไทจิงงูกิชิกิโจ* (804: 54 รายการ) + *เอ็งงิชิกิ* ขยายสู่ระบบ *ชิกิโมกุ* ปัจจุบัน</text>
+  <text x="82" y="348" class="small">• เทคนิคมัดย้อมหนีบไม้ *อิตาจิเมะ* (板締め), ตัดเย็บไร้ร่องรอยส่วนตัวช่าง</text>
+  <text x="82" y="376" class="bodyBold">หลักจริยศาสตร์ช่าง (Uneno 2007): เขียนแบบเท่าจริง ~1,000 แผ่น, ห้ามแทรกอัตตา/ห้ามสลักนาม</text>
+
+  <rect x="612" y="212" width="520" height="198" rx="6" fill="#FAF5EA" stroke="#C89B3C" stroke-width="1.2"/>
+  <text x="626" y="236" class="bodyBold" style="fill:#8B651A;">หมวด ข: ชินโป (วัตถุศักดิ์สิทธิ์และเครื่องใช้ประจำพระองค์)</text>
+  <text x="626" y="256" class="body">• **อุปกรณ์ทอผ้าทอง–เงิน (金銅紡織具):** *คาเซะฮิ* (綛), *ทาทาริ* (紡), กรรไกร, เข็ม</text>
+  <text x="626" y="274" class="body">• **ศาสตราวุธ (武器・武具):** ดาบ *ทามามาคิ โนะ ออนทาจิ*, *สึงาริ โนะ องทาจิ* (ขนนกโทกิ)</text>
+  <text x="626" y="292" class="body">  โล่–หอก–ธนู (*มิทาเตะ–มิโฮโกะ–มิยุมิ*) ประดับหน้าพระทวาร *โชเด็น* (Shibamoto 2023)</text>
+  <text x="626" y="310" class="body">• **เครื่องม้า–ดนตรี–เครื่องเขียน:** อานม้าสำริดชุบทอง, พิณ *วากง*, กลอง *คักโกะ*, กล่อง *โรคุโรบะโค*</text>
+  <text x="626" y="330" class="small">• **ประณีตศิลป์ 7 สาขา:** ลงรัก *อุรุชิ* 33 ชั้น, ฟื้นฟู *กินเฮียวมง* (銀平文) แทน *มากิเอะ*</text>
+  <text x="626" y="348" class="small">  และลายโบราณ *โฮโซเงะ คาราคุสะมง* สมัยเฮอันกลางในครั้งที่ 62 (ค.ศ. 2013)</text>
+  <text x="626" y="376" class="bodyBold">บางชิ้นใช้เวลาประดิษฐ์ต่อเนื่องเกือบ 10 ปี เพื่อความแม่นยำตามต้นแบบ *ฮนโย*</text>
+
+  <!-- Bottom Panel: 40-Year Koshinpō Lifecycle -->
+  <rect x="48" y="450" width="1104" height="330" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="1.8" filter="url(#shadow)"/>
+  <text x="68" y="478" class="secTitle" style="fill:#1F3A52;">2. วงจร 40 ปี และระเบียบจัดการหลังปลดระวาง *โคชินโป* (古神宝 — Shibamoto 2023; S-2026-isejingu-07)</text>
+
+  <!-- 3 Flow Phases -->
+  <rect x="68" y="498" width="320" height="156" rx="7" fill="#FFF8F5" stroke="#8B261D" stroke-width="1.8"/>
+  <rect x="68" y="498" width="320" height="26" rx="6" fill="#8B261D"/>
+  <text x="228" y="516" text-anchor="middle" class="badge">ระยะที่ 1 (ปีที่ 1–20): ประดิษฐานใน *โชเด็น*</text>
+  <text x="82" y="544" class="bodyBold">พิธีส่งมอบ: *องโชโซคุ ชินโป โทคุโก*</text>
+  <text x="82" y="564" class="body">ตรวจนับส่งมอบจาก *โซเอโจ* ให้ *จิงงูชิโจ*</text>
+  <text x="82" y="582" class="body">และอัญเชิญประดับในขบวน *เซ็นเงียว โนะ งิ*</text>
+  <text x="82" y="602" class="body">ประดิษฐานคู่พระองค์ 20 ปีจนครบรอบวาระ</text>
+  <text x="82" y="622" class="small">อาภรณ์ชั้นในสุด (*คิริทาเคะมง โกคิง*) ห้ามแตะต้อง</text>
+
+  <line x1="388" y1="576" x2="424" y2="576" stroke="#9A7222" stroke-width="2.5" marker-end="url(#arrowGold)"/>
+
+  <rect x="426" y="498" width="340" height="156" rx="7" fill="#FAF5EA" stroke="#C89B3C" stroke-width="1.8"/>
+  <rect x="426" y="498" width="340" height="26" rx="6" fill="#C89B3C"/>
+  <text x="596" y="516" text-anchor="middle" class="badge">ระยะที่ 2 (ปีที่ 21–40): คลังสำรอง *ไซโฮเด็น*</text>
+  <text x="440" y="544" class="bodyBold">พิธีเคลื่อนย้าย: *โคโมะตสึ-วาตาชิ* (古物渡)</text>
+  <text x="440" y="564" class="body">ย้ายเข้า *ไซโฮเด็น* (西宝殿) แห่งศาลใหม่</text>
+  <text x="440" y="582" class="body">ทำหน้าที่ 2 บทบาทตลอด 20 ปีถัดไป:</text>
+  <text x="440" y="600" class="body">1) **คลังสำรองฉุกเฉิน (*โกะโยอิ* 御用意)**</text>
+  <text x="440" y="618" class="body">2) **ต้นแบบมาตรฐาน (*ฮนโย* 本様)** + วาด *เอะโย*</text>
+  <text x="440" y="638" class="small">เพื่อคุมความถูกต้องของรอบผลิตชุดใหม่ (หลัก *เพิ่มได้ห้ามลด*)</text>
+
+  <line x1="766" y1="576" x2="802" y2="576" stroke="#1F3A52" stroke-width="2.5" marker-end="url(#arrowNavy)"/>
+
+  <rect x="804" y="498" width="328" height="156" rx="7" fill="#F4F7FA" stroke="#1F3A52" stroke-width="1.8"/>
+  <rect x="804" y="498" width="328" height="26" rx="6" fill="#1F3A52"/>
+  <text x="968" y="516" text-anchor="middle" class="badge">ระยะที่ 3 (ปีที่ 41+): จัดการ *เท็กกะ* (撤下)</text>
+  <text x="818" y="544" class="bodyBold">4 ช่องทางจัดการวัตถุทรงเกียรติ (*ซงคิบุตสึ*):</text>
+  <text x="818" y="564" class="body">1) **ชิโย/ฮันชิ:** มอบดาบแก่ *เนงิ*, ผ้าแก่ผู้ศรัทธา</text>
+  <text x="818" y="582" class="body">   (ทำม้วน *ชินโงจิกุ*, ธงวัด, เครื่องราง *โอมาโมริ*)</text>
+  <text x="818" y="600" class="body">2) **โชคิ (焼棄):** เผาทำลายอาภรณ์ใช้งานตรงอย่างสมเกียรติ</text>
+  <text x="818" y="618" class="body">3) **ไมโน (埋納):** ฝังกลบศักดิ์สิทธิ์ (เช่น ใต้เขาทสึจิโนะมิยะ)</text>
+  <text x="818" y="638" class="body">4) **พิพิธภัณฑ์จิงงู:** จัดแสดง *เท็กกะโงเรียว* สู่สาธารณะ</text>
+
+  <!-- Museum Network Strip -->
+  <rect x="68" y="672" width="1064" height="88" rx="6" fill="#F2F7F4" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="82" y="694" class="bodyBold" style="fill:#1E4029;">เครือข่ายพิพิธภัณฑ์จิงงู (จัดแสดงและอนุรักษ์มรดกศิลปกรรมเซ็งงู):</text>
+  <text x="82" y="716" class="body">• **จิงงูโจโกกัง (神宮徴古館, ค.ศ. 1909):** อาคารเรอเนสซองส์โดย *ชินเอ็นไค* จัดแสดง *เท็กกะโงเรียว* จริงจาก *องโชโซคุ ชินโป* และดาบโบราณ (ขุดพบปี 1869)</text>
+  <text x="82" y="734" class="body">• **จิงงูโนเงียวกัง (神宮農業館, 1891/1905):** พิพิธภัณฑ์อุตสาหกรรมเกษตรเก่าแก่ที่สุดของญี่ปุ่น ออกแบบโดย คาตายามะ โทคุมะ</text>
+  <text x="82" y="752" class="body">• **จิงงูบิจุตสึคัง (神宮美術館, 1993)** และ **เซ็งงูกัง (せんぐう館, 2012):** แบบจำลอง *เกกู โชเด็น* เท่าจริง 1:1 และกระบวนการช่างเซ็งงู</text>
+</svg>

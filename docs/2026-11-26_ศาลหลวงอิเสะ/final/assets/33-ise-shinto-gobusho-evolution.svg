@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9A7222"/>
+    </marker>
+    <marker id="arrowNavy" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1F3A52"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 21px; font-weight: 700; fill: #FAF7F0; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 500; fill: #F5E6D3; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 700; fill: #26221C; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 10.6px; font-weight: 400; fill: #595248; }
+  </style>
+
+  <rect width="1200" height="840" fill="url(#bgGrad)"/>
+  <rect x="20" y="18" width="1160" height="804" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="1160" height="70" rx="10" fill="#8B261D"/>
+  <text x="46" y="48" class="title">แผนผัง 9.2: วิวัฒนาการทางปัญญาของ "อิเสะชินโต" — ชินโตโกบุโชะ, นิชิโย ชินโต, และสำนักวิพากษ์ กิโชะ</text>
+  <text x="46" y="70" class="subtitle">จาก ซันบุโชะ–จิกาฟุสะ (ทิวา–จันทรา &amp; ยูเค) สู่ปฏิรูปศตวรรษที่ 17 (ฮิโรจิกะ–โนบูโยชิ–ฮิโรมาสะ–นาโอกาตะ) และการสอบทาน กิโชะ (ศต. 18–19)</text>
+
+  <!-- 3 Horizontal Evolutionary Columns -->
+  <!-- Col 1: Medieval (12th-14th C) -->
+  <rect x="42" y="106" width="356" height="540" rx="8" fill="#FFFFFF" stroke="#8B261D" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="106" width="356" height="34" rx="7" fill="#8B261D"/>
+  <text x="220" y="128" text-anchor="middle" class="boxTitle">ยุคที่ 1: คัมภีร์ ชินโตโกบุโชะ (ศต. 12–14)</text>
+
+  <rect x="60" y="156" width="320" height="142" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="74" y="176" class="bodyBold" style="fill:#8B261D;">จาก จิงงู ซันบุโชะ → ชินโตโกบุโชะ 5 เล่ม:</text>
+  <text x="74" y="195" class="small">• เดิมรวม 3 เล่ม (ชิดาอิกิ–เด็งกิ–ฮงงิ) ก่อน โนบูโยชิ</text>
+  <text x="74" y="212" class="small">  ผนวก โฮคิฮงกิ &amp; ยามาโตฮิเมะ เซกิ เป็น 5 เล่ม</text>
+  <text x="74" y="229" class="small">• หลักฐาน โฮคิฮงกิ (1214 ของอาราคิดะ อุจิโยชิ) &amp; เซกิ (1285)</text>
+  <text x="74" y="246" class="small">  ยกย่องไนกูว่า 無上無二の元神 (Shirayama 1984)</text>
+  <text x="74" y="263" class="small">• ราว 1295: วาตาไร ยูคิทาดะ แทรกอักษร 皇 ใน เด็งกิ</text>
+  <text x="74" y="280" class="small">  นำสู่คดี โคจิ รนโซ (1296–1297)</text>
+
+  <rect x="60" y="310" width="320" height="178" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="74" y="330" class="bodyBold" style="fill:#9A7222;">3 แกน "ทัดเทียมคู่ขนาน" (Hashimoto 2024):</text>
+  <text x="74" y="349" class="small">• "เกกูเหนือกว่า" (Yoshimi, Itō) vs "ทัดเทียมคู่ขนาน" (Shirayama,</text>
+  <text x="74" y="366" class="small">  Kubota, Okada, Hashimoto 2024 — ไม่พบการกดข่มไนกู!):</text>
+  <text x="74" y="385" class="small">  1) ทิวา/ไฟ/ขาว (อามาเตราซุ) คู่ จันทรา/น้ำ/แดง (โทโยอูเกะ:</text>
+  <text x="74" y="402" class="small">     คุณธรรมแห่งน้ำ ซุยโทคุ สืบต่อชีวิต มิเค็ตสึคามิ)</text>
+  <text x="74" y="419" class="small">  2) ปรับพงศาวลี อาเมะโนะมินาคานุชิ = พระปัยกาของ นินิงิ</text>
+  <text x="74" y="436" class="small">  3) ยืมคติ ยูเค (幽契 พันธสัญญาเร้นลับ) จาก โคโงชูอิ</text>
+  <text x="74" y="453" class="small">     ให้ทั้งสองพระองค์ประทับคู่ 一処隻座 ณ อิเสะ</text>
+
+  <rect x="60" y="500" width="320" height="130" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="74" y="520" class="bodyBold" style="fill:#1F3A52;">วาตาไร อิเอยูกิ → คิตาบาตาเกะ จิกาฟุสะ:</text>
+  <text x="74" y="539" class="small">• อุดมการณ์ ชินโคคุ หลังชัยชนะมองโกล (1274, 1281)</text>
+  <text x="74" y="556" class="small">• จิกาฟุสะ ใช้ตำราอิเอยูกิแต่ง เก็งเง็งชู &amp; จินโนโชโตกิ</text>
+  <text x="74" y="573" class="small">• ชูหลัก "ความซื่อตรง" (正直 โชจิกิ) และเทววิทยา ชินอน</text>
+  <text x="74" y="590" class="small">  (สำนึกคุณ น้ำ และ ข้าว) แต่ปฏิเสธคำขอ 皇 ใน นิจูอิชชากิ</text>
+  <text x="74" y="607" class="small">  และเปิดรับทุกศาสนา (ต่างสาย ไซกู)</text>
+
+  <line x1="400" y1="376" x2="420" y2="376" stroke="#9A7222" stroke-width="2.5" marker-end="url(#arrowGold)"/>
+
+  <!-- Col 2: 17th C Nichiyō Shintō -->
+  <rect x="422" y="106" width="356" height="540" rx="8" fill="#FFFFFF" stroke="#9A7222" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="422" y="106" width="356" height="34" rx="7" fill="#9A7222"/>
+  <text x="600" y="128" text-anchor="middle" class="boxTitle">ยุคที่ 2: ปฏิรูปสู่ นิชิโย ชินโต (ศตวรรษที่ 17)</text>
+
+  <rect x="440" y="156" width="320" height="84" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="454" y="176" class="bodyBold" style="fill:#9A7222;">วิกฤตอัตลักษณ์จากการปะทะ "ผู้อื่น" (他者):</text>
+  <text x="454" y="195" class="small">• ขงจื๊อวิจารณ์พุทธ, ระบบ จิดังเซโดะ, กฎ คันนูชิ ฮัตโตะ (1665)</text>
+  <text x="454" y="212" class="small">• ที่ดิน 4,066.5 โคคุ (ชูอินโจ 1603) ใต้ ซันโป–ไคโก–เคโคอิน</text>
+  <text x="454" y="229" class="small">  &amp; สถานะ โซเบียว ตกต่ำเหลือ &lt; 1/10 ของยุคคามาคุระ</text>
+
+  <rect x="440" y="250" width="320" height="88" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="454" y="270" class="bodyBold" style="fill:#2D5A3C;">1. ริว ฮิโรจิกะ (1616–1693):</text>
+  <text x="454" y="288" class="small">• ชินโคคุ เค็ตสึงิเฮ็ง (1661/91): ตีความ เฮโซคุ บุปโป ว่าสำรวมจิต</text>
+  <text x="454" y="305" class="small">• นำหลัก 理 ของจูซีแทนเงื่อนไขนักบวช → เปิดเสรีสภาวะ "คิเซ็น"</text>
+  <text x="454" y="322" class="small">  แก่คนทุกชนชั้นผ่าน มิโซงิ และการสักการะศาลเจ้า</text>
+
+  <rect x="440" y="348" width="320" height="118" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="454" y="368" class="bodyBold" style="fill:#1F3A52;">2. วาตาไร โนบูโยชิ (1615–1690):</text>
+  <text x="454" y="386" class="small">• โยฟุคุกิ (1650): แยกเซ่นทางการ (祭り) จากอธิษฐานซื่อ (祈り)</text>
+  <text x="454" y="403" class="small">• Tomizawa (2014): ใช้ บันมินชินอินคัง (สายเลือดเทพ) เปิดแนวราบ</text>
+  <text x="454" y="420" class="small">  ให้ราษฎรกราบไหว้อิเสะ เคียงคู่ยกจักรพรรดิเป็น "พระบิดา"</text>
+  <text x="454" y="437" class="small">• Xiao Yue (2018): ยก ชิน โนะ มิฮาชิระ เป็นแกน เท็นจิจิน ซังเคียวขุ</text>
+  <text x="454" y="454" class="small">  &amp; รวม ชินโตโกบุโชะ 5 เล่มใน ไดจิงงูชินโตวาคุมง</text>
+
+  <rect x="440" y="476" width="320" height="154" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="454" y="496" class="bodyBold" style="fill:#8B261D;">3. โยมูระ ฮิโรมาสะ (?-1659) &amp; 4. นาคานิชิ นาโอกาตะ:</text>
+  <text x="454" y="514" class="small">• ฮิโรมาสะ (ร่วมตั้ง โทโยมิยาซากิบุงโกะ 1648):</text>
+  <text x="454" y="531" class="small">  แยก คิชิง เป็นวิญญาณบรรพชน (鬼神 — ไซชิ) vs ปราณ (気神 — คิโต)</text>
+  <text x="454" y="548" class="small">  เปิดทางราษฎรทำ คิโต ใน โอคาเงะไมริ โดยไม่กลายเป็น อินชิ</text>
+  <text x="454" y="567" class="small">• นาโอกาตะ (1634–1709 — เนรเทศ 1671):</text>
+  <text x="454" y="584" class="small">  พ้นข้อห้ามความตาย พัฒนาปรัชญา "เซชิอิตจิ" (生死一致)</text>
+  <text x="454" y="601" class="small">  ทลายโลกสองภพแบบพุทธศาสนาลงอย่างสมบูรณ์</text>
+
+  <line x1="780" y1="376" x2="800" y2="376" stroke="#1F3A52" stroke-width="2.5" marker-end="url(#arrowNavy)"/>
+
+  <!-- Col 3: 18th-19th C Criticism & Re-synthesis -->
+  <rect x="802" y="106" width="356" height="540" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="802" y="106" width="356" height="34" rx="7" fill="#1F3A52"/>
+  <text x="980" y="128" text-anchor="middle" class="boxTitle">ยุคที่ 3: วิพากษ์ กิโชะ &amp; ยุอิโชะ (ศต. 18–19)</text>
+
+  <rect x="820" y="156" width="320" height="106" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="834" y="176" class="bodyBold" style="fill:#8B261D;">การแตกสลายจากภายใน &amp; โคโชงาคุ:</text>
+  <text x="834" y="195" class="small">• คาวาซากิ โนบูซาดะ ยื่น โฮเอ จูโจ ขอ ฮิชิโระ ทองคำให้เกกู</text>
+  <text x="834" y="212" class="small">  → อิโนโมะ คาซูโมริ (ไนกู) เปิดโปงคัมภีร์ด้วย โคโชงาคุ</text>
+  <text x="834" y="229" class="small">• คิโซ คิโยอากิระ (โยฟุค เอ็งงิ) &amp; คุชิโมโตะ ทสึเนะอากิระ</text>
+  <text x="834" y="246" class="small">  วิจารณ์อิทธิพลขงจื๊อจนปลิดชีพ อิเสะชินโต (Xiao Yue 2018)</text>
+
+  <rect x="820" y="274" width="320" height="128" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="834" y="294" class="bodyBold" style="fill:#1F3A52;">โยชิมิ ยูคิคาซุ (1673–1761) — จุดแตกหัก กิโชะ:</text>
+  <text x="834" y="312" class="small">• โกบุโชะ เซ็ตสึเบ็ง (1736): ใช้หลัก โคคุชิ คันโจ-ชุงิ</text>
+  <text x="834" y="329" class="small">  พิสูจน์ว่า ชินโตโกบุโชะ เป็น "กิโชะ" (คัมภีร์ปลอมยุคกลาง)</text>
+  <text x="834" y="346" class="small">• Kidokoro (2021) วิเคราะห์ นาโออิ มอนโด: โยชิมิประนีประนอม</text>
+  <text x="834" y="363" class="small">  พิธีเพื่อปากท้องชาวศาล แต่ห้ามจับคน (นาโออิโทะริ) ใต้หลัก</text>
+  <text x="834" y="380" class="small">  "โชจิกิ โนะ มิจิ" สู่ "วิถีแห่งจักรพรรดิ" (ชินโตไทโค 1761)</text>
+
+  <rect x="820" y="414" width="320" height="216" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="834" y="434" class="bodyBold" style="fill:#2D5A3C;">3 ระยะของทัศนคติต่อคัมภีร์ (Noguchi 2024, 2025):</text>
+  <text x="834" y="454" class="bodyBold">1) ต้น ศต. 18 — โยชิมิ: ขจัดคัมภีร์อิเสะชินโตทั้งหมด</text>
+  <text x="834" y="473" class="bodyBold">2) กลาง–ปลาย ศต. 18 — ฮาชิมูระ มาซาโนบุ (1714–71):</text>
+  <text x="834" y="490" class="small">   นากาโตมิฮาราเอะโคโตบะโคคุน (1757/61): รับ โคคุงาคุ</text>
+  <text x="834" y="507" class="small">   (เคจู คานะสึไก &amp; มาบูจิ) ขจัดพุทธ–หยินหยาง แต่ยังแยกใช้</text>
+  <text x="834" y="524" class="small">   ยามาโตฮิเมะ เซกิ ในฐานะระยะเปลี่ยนผ่าน "คาโตะคิ"</text>
+  <text x="834" y="543" class="bodyBold">3) ศต. 19 — มิคานางิ คิโยนาโอะ (หลังโนรินางะ–อาตสึทาเนะ):</text>
+  <text x="834" y="560" class="small">   นำ โกะจินซะเด็งกิ &amp; เรคิคิ กลับมาใช้อย่างแข็งขัน</text>
+  <text x="834" y="580" class="bodyBold" style="fill:#8B261D;">→ โนงูจิ นิยามงานเหล่านี้ว่า "คินเซ จินจะ ยุอิโชะ"</text>
+  <text x="834" y="597" class="small">   (บันทึกประวัติศาลเจ้าสมัยใหม่ตอนต้น) ต่อเนื่องสู่หัวข้อ 9.5</text>
+
+  <!-- Bottom Timeline Strip summarizing the intellectual bridge to 9.5 -->
+  <rect x="42" y="664" width="1116" height="124" rx="8" fill="#FFFFFF" stroke="#C89B3C" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="664" width="1116" height="30" rx="7" fill="#3B2A1E"/>
+  <text x="600" y="684" text-anchor="middle" class="boxTitle">เส้นทางภูมิปัญญาจากสำนักวาตาไรสู่หอสมุดสาธารณะ จิงงูบุงโกะ (ค.ศ. 1214 → 1907)</text>
+
+  <line x1="90" y1="734" x2="1110" y2="734" stroke="#C89B3C" stroke-width="3" marker-end="url(#arrowGold)"/>
+
+  <circle cx="150" cy="734" r="7" fill="#8B261D"/>
+  <text x="150" y="718" text-anchor="middle" class="bodyBold">1214–1306</text>
+  <text x="150" y="756" text-anchor="middle" class="small">โฮคิฮงกิ, ยูคิทาดะ,</text>
+  <text x="150" y="770" text-anchor="middle" class="small">คดี โคจิ รนโซ 1296</text>
+
+  <circle cx="340" cy="734" r="7" fill="#8B261D"/>
+  <text x="340" y="718" text-anchor="middle" class="bodyBold">1339–1343</text>
+  <text x="340" y="756" text-anchor="middle" class="small">อิเอยูกิ → จิกาฟุสะ</text>
+  <text x="340" y="770" text-anchor="middle" class="small">(จินโนโชโตกิ &amp; โชจิกิ)</text>
+
+  <circle cx="530" cy="734" r="7" fill="#9A7222"/>
+  <text x="530" y="718" text-anchor="middle" class="bodyBold">1648–1691</text>
+  <text x="530" y="756" text-anchor="middle" class="small">โทโยมิยาซากิบุงโกะ</text>
+  <text x="530" y="770" text-anchor="middle" class="small">&amp; นิชิโย ชินโต 4 นักคิด</text>
+
+  <circle cx="720" cy="734" r="7" fill="#1F3A52"/>
+  <text x="720" y="718" text-anchor="middle" class="bodyBold">1736–1761</text>
+  <text x="720" y="756" text-anchor="middle" class="small">โยชิมิ ยูคิคาซุ</text>
+  <text x="720" y="770" text-anchor="middle" class="small">(โกบุโชะ เซ็ตสึเบ็ง)</text>
+
+  <circle cx="910" cy="734" r="7" fill="#2D5A3C"/>
+  <text x="910" y="718" text-anchor="middle" class="bodyBold">1757–1872</text>
+  <text x="910" y="756" text-anchor="middle" class="small">มาซาโนบุ → คิโยนาโอะ</text>
+  <text x="910" y="770" text-anchor="middle" class="small">(คาโตะคิ–ยุอิโชะ)</text>
+
+  <circle cx="1065" cy="734" r="7" fill="#3B2A1E"/>
+  <text x="1065" y="718" text-anchor="middle" class="bodyBold">ค.ศ. 1907</text>
+  <text x="1065" y="756" text-anchor="middle" class="small">รวมหอสมุดสู่</text>
+  <text x="1065" y="770" text-anchor="middle" class="small">จิงงูบุงโกะ 11 หมวด</text>
+
+  <text x="42" y="810" class="small">แหล่งข้อมูล: ch09_sec04 — Hashimoto (2024); Shirayama (1984); Tomizawa (2014); Xiao Yue (2018); Kidokoro (2021); Noguchi (2024, 2025) [1]–[8]</text>
+</svg>

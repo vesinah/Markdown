@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9A7222"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#2D5A3C"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 21.5px; font-weight: 700; fill: #FAF7F0; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 500; fill: #D9EAE0; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 700; fill: #26221C; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 10.6px; font-weight: 400; fill: #595248; }
+  </style>
+
+  <rect width="1200" height="840" fill="url(#bgGrad)"/>
+  <rect x="20" y="18" width="1160" height="804" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="1160" height="70" rx="10" fill="#2D5A3C"/>
+  <text x="46" y="48" class="title">แผนผัง 6.1: สายการปรุงเครื่องเสวยบริสุทธิ์ — จากโรงครัว อิมิบิยาเด็น สู่ มิเคเด็น และภาชนะ คาวาราเกะ</text>
+  <text x="46" y="70" class="subtitle">ปฏิบัติการประจำวัน 05:00 น. การจุดไฟ ฮิคิริงุ น้ำ คามิ โนะ มิอิ, ผนัง เซโร่งูมิ, และดินเผา 60,000–80,000 ชิ้น/ปี ณ มิโนมูระ</text>
+
+  <!-- Step-by-Step Culinary Purification Chain (Top Strip) -->
+  <rect x="42" y="106" width="1116" height="332" rx="8" fill="#FFFFFF" stroke="#9A7222" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="106" width="1116" height="34" rx="7" fill="#9A7222"/>
+  <text x="600" y="128" text-anchor="middle" class="boxTitle">1. ห่วงโซ่การปรุงและอัญเชิญสำรับบริสุทธิ์ในพิธี ฮิโกโตะ อาซายุ โอมิเคะไซ (วันละ 2 มื้อ กว่า 1,500 ปี)</text>
+
+  <!-- Step 1: Fire & Water -->
+  <rect x="64" y="158" width="248" height="260" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.4"/>
+  <rect x="64" y="158" width="248" height="28" rx="5" fill="#8B261D"/>
+  <text x="188" y="177" text-anchor="middle" class="boxTitle" style="font-size:13px;">ขั้น 1: จุดไฟ &amp; ตักน้ำ (05:00 น.)</text>
+  <text x="78" y="206" class="bodyBold" style="fill:#8B261D;">คณะ 5 นายถือศีลตั้งแต่ค่ำก่อนหน้า:</text>
+  <text x="78" y="224" class="small">• เนงิ 1 + กนเนงิ 1 + คุโช 1 + ชุสึชิ 2</text>
+  <text x="78" y="241" class="small">• เริ่ม 05:00 น. (ฤดูหนาว 06:00 น.)</text>
+  <text x="78" y="258" class="bodyBold">• จุดไฟบริสุทธิ์ อิมิบิ ด้วย ฮิคิริงุ:</text>
+  <text x="78" y="275" class="small">  ฐานไม้ ฮิโนกิ (อุสุ) + แกน ยามาบิวะ (คิเนะ)</text>
+  <text x="78" y="292" class="small">  ปั่นเกิดประกายใน 2–3 นาที ถ่ายลงใบสนแห้ง</text>
+  <text x="78" y="309" class="small">• เตาโบราณไร้ปล่องควัน นึ่ง โคาวาเมชิ</text>
+  <text x="78" y="326" class="small">  ด้วยหม้อ โคชิกิ นาน ~1.5 ชั่วโมง</text>
+  <text x="78" y="343" class="bodyBold" style="fill:#1F3A52;">• น้ำบริสุทธิ์: บ่อ คามิ โนะ มิอิ ในป่าเกกู</text>
+  <text x="78" y="362" class="small">• เกณฑ์อาหาร (Taniyama 2015): สะอาด</text>
+  <text x="78" y="379" class="small">  ปลอดภัย และโภชนาการสูงแม้มนุษย์กินได้</text>
+
+  <line x1="314" y1="288" x2="342" y2="288" stroke="#9A7222" stroke-width="2.5" marker-end="url(#arrowGold)"/>
+
+  <!-- Step 2: Preparation & Haraijo -->
+  <rect x="344" y="158" width="248" height="260" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.4"/>
+  <rect x="344" y="158" width="248" height="28" rx="5" fill="#9A7222"/>
+  <text x="468" y="177" text-anchor="middle" class="boxTitle" style="font-size:13px;">ขั้น 2: จัดสำรับ &amp; แท่น ฮาไรโจ</text>
+  <text x="358" y="206" class="bodyBold" style="fill:#9A7222;">ณ โรงครัว อิมิบิยาเด็น → ลานนอก:</text>
+  <text x="358" y="224" class="small">• จัดข้าวสุก 3 พูน, เกลือ, น้ำ, ปลาโอแห้ง,</text>
+  <text x="358" y="241" class="small">  ปลา, สาหร่าย, ผัก, ผลไม้ ลงบนภาชนะ</text>
+  <text x="358" y="258" class="small">  ดินเผาไม่เคลือบ คาวาราเกะ</text>
+  <text x="358" y="275" class="small">• บรรจุลงกล่องไม้ โอริฮิตสึ และหีบหาม</text>
+  <text x="358" y="292" class="small">  คาราฮิตสึ ป้องกันมลทินระหว่างเคลื่อนย้าย</text>
+  <text x="358" y="309" class="bodyBold">• พิธีชำระด้วยเกลือ ณ แท่น ฮาไรโจ:</text>
+  <text x="358" y="326" class="small">  หน้าโรงครัวก่อนเคลื่อนขบวนสู่พระวิหาร</text>
+  <text x="358" y="345" class="small">• เตรียมใบ โทคุราเบะ รองอาหาร:</text>
+  <text x="358" y="362" class="small">  (ข้าวใช้ 2 ใบ / ผัก–สาหร่าย 1 ใบ;</text>
+  <text x="358" y="379" class="small">  วันพิธีใหญ่ใช้ใบ อาคาเมงาชิวะ)</text>
+
+  <line x1="594" y1="288" x2="622" y2="288" stroke="#9A7222" stroke-width="2.5" marker-end="url(#arrowGold)"/>
+
+  <!-- Step 3: Keihitsu & Shiraishi Engineering -->
+  <rect x="624" y="158" width="248" height="260" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.4"/>
+  <rect x="624" y="158" width="248" height="28" rx="5" fill="#1F3A52"/>
+  <text x="748" y="177" text-anchor="middle" class="boxTitle" style="font-size:13px;">ขั้น 3: ขบวน เคฮิตสึ &amp; ลาน ชิราอิชิ</text>
+  <text x="638" y="206" class="bodyBold" style="fill:#1F3A52;">การเคลื่อนขบวนสู่ มิเคเด็น:</text>
+  <text x="638" y="224" class="small">• เดินเท้าในขบวนพิธีพร้อมเสียงก้องเบิกทาง</text>
+  <text x="638" y="241" class="small">  เคฮิตสึ เพื่อรักษาความสงบขรึมศักดิ์สิทธิ์</text>
+  <text x="638" y="258" class="bodyBold">• วิศวกรรมปฐพี ชิราอิชิ (Taniyama 2015):</text>
+  <text x="638" y="275" class="small">  ปูหินควอตซ์ชีสต์ขาวขนาด 5–10 ซม.</text>
+  <text x="638" y="292" class="small">  ร่วมกับหินเทา คิโยอิชิ ทั่วลานทางเดิน:</text>
+  <text x="638" y="309" class="small">  1) สร้างทัศนียภาพบริสุทธิ์และกันวัชพืช</text>
+  <text x="638" y="326" class="small">  2) กันอาภรณ์นักบวชเปื้อนโคลน–ดิน</text>
+  <text x="638" y="343" class="small">  3) ป้องกันการไหลทลายของดินลาดชัน</text>
+  <text x="638" y="360" class="small">     รอบฐานรากพระวิหารในฤดูฝน</text>
+
+  <line x1="874" y1="288" x2="902" y2="288" stroke="#2D5A3C" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+
+  <!-- Step 4: Mikeden Seirō-gumi Offering -->
+  <rect x="904" y="158" width="234" height="260" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.4"/>
+  <rect x="904" y="158" width="234" height="28" rx="5" fill="#2D5A3C"/>
+  <text x="1021" y="177" text-anchor="middle" class="boxTitle" style="font-size:13px;">ขั้น 4: อาคาร มิเคเด็น เกกู</text>
+  <text x="918" y="206" class="bodyBold" style="fill:#2D5A3C;">อาคารเฉพาะแห่งในเขตเกกู:</text>
+  <text x="918" y="224" class="small">• ตำแหน่ง: มุม ตอ.เฉียงเหนือ หลังโชเด็น</text>
+  <text x="918" y="241" class="small">• สถาปัตยกรรม ชินเม-ซึคุริ:</text>
+  <text x="918" y="258" class="bodyBold">  ผนังแผ่นไม้ซ้อนขัดมุม เซโร่งูมิ</text>
+  <text x="918" y="275" class="small">  (อิตะอาเซะคุระ — Hayashi 2014)</text>
+  <text x="918" y="292" class="small">  ออกแบบเฉพาะสำหรับพิธีถวายอาหาร</text>
+  <text x="918" y="311" class="bodyBold">• ถวายแด่ 5 เทพพร้อมกัน:</text>
+  <text x="918" y="328" class="small">  อามาเตราซุ, โทโยอูเกะ, และ</text>
+  <text x="918" y="345" class="small">  เทพองค์ร่วม 3 องค์ (Fujimori 2016)</text>
+  <text x="918" y="362" class="small">• วันละ 2 มื้อ เช้า–เย็น 365 วัน</text>
+  <text x="918" y="379" class="small">  (สาเก 4 ชนิดในพิธียุกิ; ใสในประจำวัน)</text>
+
+  <!-- Bottom Left: Toyouke-gū Gishikichō (804) & Manuscript Tradition -->
+  <rect x="42" y="456" width="546" height="332" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="456" width="546" height="34" rx="7" fill="#1F3A52"/>
+  <text x="315" y="478" text-anchor="middle" class="boxTitle">2. รากฐานลายลักษณ์อักษร: โทโยอูเกะกูงิชิกิโจ (ค.ศ. 804) — Sano (2017)</text>
+
+  <rect x="62" y="506" width="506" height="122" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1"/>
+  <text x="76" y="526" class="bodyBold" style="fill:#1F3A52;">โครงสร้าง 9 มาตรา (14 เดือน 3 ปีเอ็นเรียคุที่ 23 / ค.ศ. 804):</text>
+  <text x="76" y="545" class="small">• ยื่นถวายก่อนฉบับไนกู 5 เดือน โดย โอนากาโตมิ มาสึงุ, เนงิ ซัทสึกิมาโระ &amp; อุจินโดะ 3 นาย</text>
+  <text x="76" y="562" class="small">• บรรจุกิจพิธีถวายพระกระยาหารเช้า–เย็นแด่มหาเทพทั้งสองเป็นแกนกลาง (二所大神の朝御饌夕御饌)</text>
+  <text x="76" y="579" class="small">• ครอบคลุมประวัติการประดิษฐาน, อาคารศาล, เซ็งงู &amp; ทาคามิยะ, เสบียง ซันเซ็ทไซ, ปฏิทินทั้งปี</text>
+  <text x="76" y="596" class="small">• มรดกวัตถุธรรม 804, เอ็งงิชิกิ (927), โชเระกิโซคัมปุ (1038) อนุรักษ์ใน จิงงูโจโกกัง &amp; โนเงียวกัง</text>
+
+  <rect x="62" y="640" width="506" height="132" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1"/>
+  <text x="76" y="660" class="bodyBold" style="fill:#9A7222;">การวิพากษ์สายสำเนาต้นฉบับ (Textual Criticism):</text>
+  <text x="76" y="679" class="small">• บันทึกท้าย วาตาไร จิสโซ (1357): เผยว่าคัมภีร์ถูก "แก้ไขเขียนใหม่ช่วงกลางถึงท้าย" ในปี 1222/1223</text>
+  <text x="76" y="696" class="small">• เหลือเพียง 2 ฉบับก่อนโจคีว: จิงงูบุงโกะ 724 &amp; ม้วนปลายเฮอัง ซนเคคาคุ (หยุดตรง ฮิโตงาคิ)</text>
+  <text x="76" y="713" class="small">• ปี 1681: คุโรเสะ มาสึฮิโระ คัดฉบับ โนบูทสึเนะ เพื่อฟื้นฟูโบราณราชประเพณีสู่เซ็งงู 1689</text>
+  <text x="76" y="730" class="small">• อรรถกถาฝั่งเกกูไม่สมบูรณ์เท่าไนกู: เกกูกิชิกิไค (ฮาชิมุระ) เขียนได้เพียง 4 จากแผน 30 เล่ม</text>
+  <text x="76" y="747" class="small">  จึงต้องอ่านร่วมกับงานสอบทานสมัยใหม่ของซาโนะ มาซาโตะ</text>
+
+  <!-- Bottom Right: Kawarake Pottery System at Mino-mura, Meiwa -->
+  <rect x="612" y="456" width="546" height="332" rx="8" fill="#FFFFFF" stroke="#8B261D" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="612" y="456" width="546" height="34" rx="7" fill="#8B261D"/>
+  <text x="885" y="478" text-anchor="middle" class="boxTitle">3. ภาชนะดินเผา คาวาราเกะ (มิโนมูระ อ.เมวะ) &amp; วัฏจักรคืนสู่ดิน</text>
+
+  <!-- Chart comparing annual reported production -->
+  <text x="632" y="512" class="bodyBold">ปริมาณการปั้นด้วยมือ/แป้นหมุนมือ ณ โรงปั้น โดกิโจเซโชะ (ชิ้น/ปี):</text>
+  <!-- Yano 1990: ~80,000 -->
+  <text x="632" y="538" class="small" style="font-weight:700;">Yano (1990):</text>
+  <rect x="766" y="524" width="240" height="18" rx="3" fill="#8B261D"/>
+  <text x="1014" y="538" class="bodyBold" style="fill:#8B261D;">~80,000 ชิ้น/ปี</text>
+
+  <!-- Taniyama 2015: >80,000 -->
+  <text x="632" y="562" class="small" style="font-weight:700;">Taniyama (2015):</text>
+  <rect x="766" y="548" width="256" height="18" rx="3" fill="#9A7222"/>
+  <text x="1030" y="562" class="bodyBold" style="fill:#9A7222;">&gt;80,000 ชิ้น/ปี</text>
+
+  <!-- Jingu Shicho 2026: ~60,000 -->
+  <text x="632" y="586" class="small" style="font-weight:700;">Jingū Shichō (2026):</text>
+  <rect x="766" y="572" width="180" height="18" rx="3" fill="#2D5A3C"/>
+  <text x="954" y="586" class="bodyBold" style="fill:#2D5A3C;">~60,000 ชิ้น/ปี</text>
+
+  <rect x="632" y="606" width="506" height="166" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1"/>
+  <text x="646" y="626" class="bodyBold" style="fill:#8B261D;">ธรณีวิทยาปฐพี &amp; วินัยความบริสุทธิ์ "ใช้ครั้งเดียวคืนสู่ดิน":</text>
+  <text x="646" y="645" class="small">• แหล่งดินเหนียว: ขุด "ดินเหนียวชั้นล่าง" (下層土) ที่ตำบลมิโนมูระ อำเภอเมวะ จ.มิเอะ</text>
+  <text x="646" y="662" class="small">• ความต่อเนื่อง 1,300 ปี: เชื่อมโยงกับ แหล่งผลิตภาชนะโบราณมิซุอิเคะ ยุคนาระ</text>
+  <text x="646" y="679" class="small">  (ผลเคมีพบว่าภาชนะจากแหล่งนี้เคยกระจายไปไกลถึงภูมิภาคคันโต — Taniyama 2015)</text>
+  <text x="646" y="698" class="bodyBold" style="fill:#2D5A3C;">• หลักการสูงสุด (Jingū Shichō 2026): ใช้ในพิธี 1 ครั้งแล้วทุบละเอียดส่งคืนสู่ดิน</text>
+  <text x="646" y="715" class="small">  (ห้ามนำกลับมาใช้อีกเพื่อกันมลทินข้ามวาระ; ด้านปฏิบัติ Yano 1990 เผยว่าพิธีสำคัญใช้</text>
+  <text x="646" y="732" class="small">  ของใหม่ 100% ส่วนพิธีประจำวัน โจเท็น มิเคะ ในยุคปัจจุบันอาจอนุโลมใช้ซ้ำ 2–3 ครั้ง)</text>
+  <text x="646" y="751" class="small">• ปิดวงจรนิเวศ: ดิน → ช่างปั้น → คาวาราเกะ → เครื่องเสวย → ทุบคืนกลับสู่ดินอย่างสมบูรณ์</text>
+
+  <text x="42" y="810" class="small">แหล่งข้อมูล: ch06_sec02 — Yano (1990); Taniyama (2015); Hayashi (2014); Sano (2017); Jingū Shichō &amp; Sengūkan (2026) [1]–[14]</text>
+</svg>

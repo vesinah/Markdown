@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680">
+  <defs>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1E293B" flood-opacity="0.10"/>
+    </filter>
+    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4C1D95"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <marker id="arrViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="680" fill="#FAF8F3" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#hdrGrad)"/>
+  <text x="48" y="50" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF">ภาพที่ 12: โรงงานสร้างใบลานและสมุดไทยจำลอง 5 ขั้นตอน (CURIO + UniLipi + Augraphy + Intranetr)</text>
+  <text x="48" y="77" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="14" fill="#EDE9FE">เหตุใดจึงตั้งเป้าผลิต 300k–1.0M บรรทัด (จุดอิ่มตัวที่ CURIO พิสูจน์แล้ว) และกฎแต่งภาพที่ทำได้ vs ต้องห้ามเด็ดขาด</text>
+
+  <!-- Top: 5 Step Assembly Line -->
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(24, 114)">
+    <!-- Step 1 -->
+    <rect x="0" y="0" width="212" height="260" rx="12" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="0" y="0" width="212" height="40" rx="12" fill="#EDE9FE"/>
+    <rect x="0" y="28" width="212" height="12" fill="#EDE9FE"/>
+    <text x="106" y="26" text-anchor="middle" font-size="14" font-weight="700" fill="#5B21B6">ขั้น 1: ข้อความสอน AI</text>
+    <text x="14" y="64" font-size="13" font-weight="700" fill="#0F172A">คลังบาลี + กฎพยางค์</text>
+    <text x="14" y="88" font-size="12" fill="#475569">• พระไตรปิฎกเปิด (CST4)</text>
+    <text x="14" y="108" font-size="12" fill="#475569">• คำบาลี-ขอมจาก .hemr</text>
+    <text x="14" y="128" font-size="12" fill="#475569">• กฎประกอบพยางค์ SADA</text>
+    <rect x="14" y="148" width="184" height="94" rx="8" fill="#F5F3FF"/>
+    <text x="24" y="170" font-size="12.5" font-weight="700" fill="#6D28D9">บังคับฉีดคำหายาก!</text>
+    <text x="24" y="190" font-size="12" fill="#334155">ต้องให้ทั้ง 5,500 ก้อน</text>
+    <text x="24" y="208" font-size="12" fill="#334155">มีภาพปรากฏ ≥100–200</text>
+    <text x="24" y="226" font-size="12" fill="#334155">ครั้งต่อก้อนครบ 100%</text>
+
+    <line x1="214" y1="130" x2="233" y2="130" stroke="#7C3AED" stroke-width="2.5" marker-end="url(#arrViolet)"/>
+
+    <!-- Step 2 -->
+    <rect x="235" y="0" width="212" height="260" rx="12" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="235" y="0" width="212" height="40" rx="12" fill="#EDE9FE"/>
+    <rect x="235" y="28" width="212" height="12" fill="#EDE9FE"/>
+    <text x="341" y="26" text-anchor="middle" font-size="14" font-weight="700" fill="#5B21B6">ขั้น 2: ตัววาดอักขระ 2 ทาง</text>
+    <text x="249" y="64" font-size="13" font-weight="700" fill="#0F172A">(A) ฟอนต์ขอมหลายสไตล์</text>
+    <text x="249" y="84" font-size="12" fill="#475569">ขอมบรรจง / ขอมมูล / หวัด</text>
+    <text x="249" y="102" font-size="12" fill="#475569">วางเชิงด้วย HarfBuzz</text>
+    <rect x="249" y="118" width="184" height="124" rx="8" fill="#ECFDF5" stroke="#86EFAC"/>
+    <text x="259" y="140" font-size="13" font-weight="700" fill="#065F46">(B) ปะชิ้นส่วนจริง!</text>
+    <text x="259" y="160" font-size="12" fill="#334155">ตัดตัวตั้ง-เชิง-สระจริง</text>
+    <text x="259" y="178" font-size="12" fill="#334155">จากคลัง Intranetr</text>
+    <text x="259" y="200" font-size="11.5" font-weight="700" fill="#047857">บทเรียน Wayu-Paxa:</text>
+    <text x="259" y="218" font-size="11.5" fill="#047857">ปะชิ้นส่วนจริงลดผิดลายมือ</text>
+    <text x="259" y="233" font-size="11.5" font-weight="700" fill="#059669">74.87% → 20.55% CER!</text>
+
+    <line x1="449" y1="130" x2="468" y2="130" stroke="#7C3AED" stroke-width="2.5" marker-end="url(#arrViolet)"/>
+
+    <!-- Step 3 -->
+    <rect x="470" y="0" width="212" height="260" rx="12" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="470" y="0" width="212" height="40" rx="12" fill="#EDE9FE"/>
+    <rect x="470" y="28" width="212" height="12" fill="#EDE9FE"/>
+    <text x="576" y="26" text-anchor="middle" font-size="14" font-weight="700" fill="#5B21B6">ขั้น 3: ถอดแบบของจริง</text>
+    <text x="484" y="64" font-size="13" font-weight="700" fill="#0F172A">แนวทาง UniLipi &amp; CURIO</text>
+    <text x="484" y="88" font-size="12" fill="#475569">1. ลบหมึกเดิมออกจาก</text>
+    <text x="484" y="106" font-size="12" fill="#475569">   ใบลานจริง เหลือเสี้ยนไม้</text>
+    <text x="484" y="128" font-size="12" fill="#475569">2. ดูดสีหมึกจริง (C_ink):</text>
+    <text x="484" y="146" font-size="12" fill="#475569">   หมึกดำ ชาด ชอล์ก รงทอง</text>
+    <text x="484" y="168" font-size="12" fill="#475569">3. ดึงเส้นโค้งจากของจริง</text>
+    <text x="484" y="186" font-size="12" fill="#475569">   (PL-CurvSeam profiles)</text>
+    <rect x="484" y="204" width="184" height="38" rx="6" fill="#FEF3C7"/>
+    <text x="576" y="228" text-anchor="middle" font-size="12" font-weight="700" fill="#92400E">พื้นลานจริง + สีหมึกจริง</text>
+
+    <line x1="684" y1="130" x2="703" y2="130" stroke="#7C3AED" stroke-width="2.5" marker-end="url(#arrViolet)"/>
+
+    <!-- Step 4 -->
+    <rect x="705" y="0" width="212" height="260" rx="12" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="705" y="0" width="212" height="40" rx="12" fill="#EDE9FE"/>
+    <rect x="705" y="28" width="212" height="12" fill="#EDE9FE"/>
+    <text x="811" y="26" text-anchor="middle" font-size="14" font-weight="700" fill="#5B21B6">ขั้น 4: ดัดโค้ง + จำลอง 5 ผิว</text>
+    <text x="719" y="64" font-size="13" font-weight="700" fill="#0F172A">ดัดโค้ง CURIO + Augraphy</text>
+    <text x="719" y="88" font-size="12" fill="#475569">• ดัดข้อความตามเส้นโค้งจริง</text>
+    <text x="719" y="108" font-size="12" fill="#475569">• จำลอง 3 เฟส Augraphy:</text>
+    <text x="719" y="128" font-size="12" fill="#334155">  1) หมึกซึม/สีทอง/ชอล์ก</text>
+    <text x="719" y="146" font-size="12" fill="#334155">  2) เนื้อลาน/ข่อยดำ-ขาว</text>
+    <text x="719" y="164" font-size="12" fill="#334155">  3) คราบ รอยพับ แสงเงา</text>
+    <rect x="719" y="184" width="184" height="58" rx="6" fill="#EFF6FF"/>
+    <text x="811" y="206" text-anchor="middle" font-size="12" font-weight="700" fill="#1E40AF">+ สลับขั้วสี 20% (RandomInvert)</text>
+    <text x="811" y="226" text-anchor="middle" font-size="11.5" fill="#1D4ED8">กันจำติดเฉพาะพื้นขาว/ดำ</text>
+
+    <line x1="919" y1="130" x2="938" y2="130" stroke="#7C3AED" stroke-width="2.5" marker-end="url(#arrViolet)"/>
+
+    <!-- Step 5 -->
+    <rect x="940" y="0" width="212" height="260" rx="12" fill="#FFFFFF" stroke="#10B981" stroke-width="2" filter="url(#shadow)"/>
+    <rect x="940" y="0" width="212" height="40" rx="12" fill="#DCFCE7"/>
+    <rect x="940" y="28" width="212" height="12" fill="#DCFCE7"/>
+    <text x="1046" y="26" text-anchor="middle" font-size="14" font-weight="700" fill="#14532D">ขั้น 5: ตรวจคุณภาพ &amp; ส่งเทรน</text>
+    <text x="954" y="64" font-size="13" font-weight="700" fill="#065F46">งบประมาณคุ้มค่าสูงสุด:</text>
+    <text x="954" y="88" font-size="15" font-weight="700" fill="#059669">300k – 1.0M บรรทัด</text>
+    <text x="954" y="114" font-size="12" fill="#475569">งาน CURIO พิสูจน์ว่าหลัง</text>
+    <text x="954" y="132" font-size="12" fill="#475569">1.0M บรรทัด กราฟจะอิ่มตัว</text>
+    <text x="954" y="150" font-size="12" fill="#475569">(2.5M–5M ไม่ดีขึ้นอีก!)</text>
+    <rect x="954" y="170" width="184" height="72" rx="6" fill="#F0FDF4" stroke="#86EFAC"/>
+    <text x="1046" y="194" text-anchor="middle" font-size="12.5" font-weight="700" fill="#14532D">ความเหมือนจริงสำคัญกว่า</text>
+    <text x="1046" y="212" text-anchor="middle" font-size="12.5" font-weight="700" fill="#14532D">การปั๊มจำนวนหลายล้าน</text>
+    <text x="1046" y="230" text-anchor="middle" font-size="11.5" fill="#047857">(บันทึก Lossless PNG 100%)</text>
+  </g>
+
+  <!-- Bottom: Safe vs Forbidden Augmentations -->
+  <rect x="24" y="394" width="1152" height="242" rx="14" fill="#FFFFFF" stroke="#E2D9C8" filter="url(#shadow)"/>
+  <text x="46" y="426" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="17" font-weight="700" fill="#0F172A">กฎเหล็กการแต่งภาพจำลอง (Data Augmentation): สิ่งที่ทำได้ ✅ vs ข้อห้ามเด็ดขาด ❌</text>
+
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(46, 444)">
+    <!-- Safe -->
+    <rect x="0" y="0" width="540" height="172" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8"/>
+    <text x="18" y="28" font-size="15" font-weight="700" fill="#065F46">✅ ปลอดภัยและแนะนำให้ทำ</text>
+    <text x="18" y="54" font-size="13" fill="#1E293B">• <tspan font-weight="700">RandomInvert (สลับขั้วสี 15–25%):</tspan> ฝึกให้อ่านได้ทั้งพื้นสว่างและพื้นดำ</text>
+    <text x="18" y="78" font-size="13" fill="#1E293B">• <tspan font-weight="700">เอียงและดัดคลื่นอ่อนๆ (SlantCurve):</tspan> หมุน ±6°, เฉือน ±2° (บทเรียน MIDF)</text>
+    <text x="18" y="102" font-size="13" fill="#1E293B">• <tspan font-weight="700">ความเสื่อมสภาพพื้นผิว:</tspan> แสงเงา (LightingGradient), หมึกทะลุ (BleedThrough)</text>
+    <text x="18" y="126" font-size="13" fill="#1E293B">• <tspan font-weight="700">ความหนาเส้นเหล็กจาร:</tspan> ขยาย/กร่อนเส้น ±1 พิกเซล</text>
+    <text x="18" y="150" font-size="13" fill="#047857" font-weight="700">• ใช้ขอบเติมสีพื้นลานจริงเสมอ (ไม่เติมสีดำ/ขาวตายตัว)</text>
+
+    <!-- Forbidden -->
+    <rect x="564" y="0" width="544" height="172" rx="10" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.8"/>
+    <text x="582" y="28" font-size="15" font-weight="700" fill="#991B1B">❌ ข้อห้ามเด็ดขาด (ทำลายอักขรวิธีขอม)</text>
+    <text x="582" y="54" font-size="13" fill="#1E293B">• <tspan font-weight="700" fill="#B91C1C">ห้ามพลิกซ้าย-ขวา หรือ กลับหัวบน-ล่าง:</tspan> สระหน้าและเชิงขอมผิดความหมายทันที</text>
+    <text x="582" y="78" font-size="13" fill="#1E293B">• <tspan font-weight="700" fill="#B91C1C">ห้ามแปลงภาพขาว-ดำ (Hard Binarize):</tspan> เส้นเหล็กจารตื้นและสีทองหาย</text>
+    <text x="582" y="102" font-size="13" fill="#1E293B">• <tspan font-weight="700" fill="#B91C1C">ห้ามตัดชิดกว่า +30% บน / +40% ล่าง:</tspan> เชิงชั้น 2 และนิคหิตแหว่ง</text>
+    <text x="582" y="126" font-size="13" fill="#1E293B">• <tspan font-weight="700" fill="#B91C1C">ห้ามสุ่มลบทับทั้งก้อนอักขระ (Cutout):</tspan> ทำลายการจับคู่จังหวะ CTC</text>
+    <text x="582" y="150" font-size="13" fill="#B91C1C" font-weight="700">• ห้ามบันทึก JPEG ก่อนเทรน: เกิดรอยแตกหยักรอบจุดพินทุ</text>
+  </g>
+
+  <text x="24" y="660" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="12.5" fill="#64748B">อ้างอิงรายงานฉบับเต็ม: 03_KHOM_HTR_MODEL_TRAINING_PLAYBOOK.md (บทที่ 2) และ 01_2026_OCR_HTR_STATE_OF_THE_ART_SURVEY.md (§4.3, §5.6)</text>
+</svg>

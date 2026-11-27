@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="100%" height="100%" font-family="'Noto Sans Thai', 'Sarabun', 'Segoe UI', sans-serif">
+  <rect width="1200" height="660" rx="16" fill="#f8fafc"/>
+  <text x="600" y="42" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">5 กับดัก Unicode &amp; HTML ที่พังคะแนน OCR ไทย–ขอม (และวิธีแก้ก่อนฝึก/วัดผล)</text>
+  <text x="600" y="70" text-anchor="middle" font-size="14" fill="#475569">ตัวอักษรบนจอหน้าตาเหมือนกันเป๊ะ แต่รหัสภายในคนละตัว — หากไม่ Normalize ก่อน CER จะเพี้ยนและโมเดลแยกคลาสซ้ำซ้อน</text>
+
+  <!-- Table Header -->
+  <rect x="34" y="96" width="1132" height="44" rx="10" fill="#0f172a"/>
+  <text x="56" y="124" font-size="14" font-weight="700" fill="#ffffff">กับดักที่พบ</text>
+  <text x="315" y="124" font-size="14" font-weight="700" fill="#fca5a5">❌ รูปพัง / ปนเปื้อน (Raw Input)</text>
+  <text x="635" y="124" font-size="14" font-weight="700" fill="#86efac">✅ รูปมาตรฐาน (Canonical Output)</text>
+  <text x="935" y="124" font-size="14" font-weight="700" fill="#7dd3fc">เหตุผล &amp; อ้างอิงระบบ</text>
+
+  <!-- Row 1 -->
+  <rect x="34" y="150" width="1132" height="86" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="56" y="180" font-size="14" font-weight="700" fill="#0f172a">1. สระเอคู่แทนสระแอ</text>
+  <text x="56" y="202" font-size="12" fill="#64748b">(มักเจอใน PDF ไทยเก่า Type B)</text>
+  <rect x="315" y="164" width="290" height="58" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="328" y="188" font-size="15" font-weight="700" fill="#991b1b">"เเบบ" (2 ตัวอักษร)</text>
+  <text x="328" y="210" font-size="11.5" font-family="monospace" fill="#b91c1c">\u0E40 + \u0E40 + บ + บ</text>
+  <rect x="635" y="164" width="275" height="58" rx="6" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="648" y="188" font-size="15" font-weight="700" fill="#065f46">"แบบ" (1 ตัวสระแอ)</text>
+  <text x="648" y="210" font-size="11.5" font-family="monospace" fill="#047857">\u0E41 + บ + บ</text>
+  <text x="935" y="184" font-size="12" fill="#334155">ตาเห็นเหมือน "แ" แต่ค้นไม่เจอ</text>
+  <text x="935" y="204" font-size="12" fill="#334155">และ CER พังทันที 2 อักขระ</text>
+
+  <!-- Row 2 -->
+  <rect x="34" y="246" width="1132" height="92" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="56" y="276" font-size="14" font-weight="700" fill="#0f172a">2. สระอำ vs นิคหิต+อา</text>
+  <text x="56" y="298" font-size="12" fill="#b45309">(ระวัง! กฎต่างกันตามภาษา)</text>
+  <rect x="315" y="260" width="290" height="64" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="328" y="284" font-size="14" font-weight="700" fill="#991b1b">ไทย: "ก + า + ํ" หรือ "ก + ํ + า"</text>
+  <text x="328" y="306" font-size="11.5" font-family="monospace" fill="#b91c1c">\u0E4D + \u0E32 สลับลำดับมั่ว</text>
+  <rect x="635" y="260" width="275" height="64" rx="6" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="648" y="284" font-size="14" font-weight="700" fill="#065f46">ไทยร่วมสมัย: "กำ" (\u0E33)</text>
+  <text x="648" y="306" font-size="12" font-weight="700" fill="#92400e">บาลี/ขอม: คง "ํ + า" (\u0E4D\u0E32)!</text>
+  <text x="935" y="280" font-size="12" fill="#334155">OpenThai2.1 ใช้ U+0E33</text>
+  <text x="935" y="300" font-size="12" fill="#92400e">ส่วนบาลีถือ ํ เป็นตัวสะกดห้ามยุบ!</text>
+
+  <!-- Row 3 -->
+  <rect x="34" y="348" width="1132" height="86" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="56" y="378" font-size="14" font-weight="700" fill="#0f172a">3. สลับสระบน–วรรณยุกต์</text>
+  <text x="56" y="400" font-size="12" fill="#64748b">(และลำดับเชิงขอม UTN #61)</text>
+  <rect x="315" y="362" width="290" height="58" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="328" y="386" font-size="14.5" font-weight="700" fill="#991b1b">ก + ่ + ี (\u0E48 ก่อน \u0E35)</text>
+  <text x="328" y="408" font-size="11.5" fill="#b91c1c">และเขมร េ + ា แยกชิ้นไม่รวม ោ</text>
+  <rect x="635" y="362" width="275" height="58" rx="6" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="648" y="386" font-size="14.5" font-weight="700" fill="#065f46">กี่ = ก + ี + ่ (\u0E35 + \u0E48)</text>
+  <text x="648" y="408" font-size="11.5" fill="#047857">รัน WTT 2.0 &amp; khnormal (UTN #61)</text>
+  <text x="935" y="382" font-size="12" fill="#334155">NFC ของ Python อย่างเดียวไม่จัด</text>
+  <text x="935" y="402" font-size="12" fill="#b45309">ลำดับเชิงขอม! (เตือน BL-02)</text>
+
+  <!-- Row 4 -->
+  <rect x="34" y="444" width="1132" height="86" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="56" y="474" font-size="14" font-weight="700" fill="#0f172a">4. อักขระล่องหน (ZWS/PUA)</text>
+  <text x="56" y="496" font-size="12" fill="#64748b">(จาก MS Word &amp; เว็บเก่า)</text>
+  <rect x="315" y="458" width="290" height="58" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="328" y="482" font-size="14" font-weight="700" fill="#991b1b">"การ\u200Bศึกษา\uFEFF"</text>
+  <text x="328" y="504" font-size="11.5" font-family="monospace" fill="#b91c1c">มี Zero-Width Space (U+200B) ซ่อน</text>
+  <rect x="635" y="458" width="275" height="58" rx="6" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="648" y="482" font-size="14" font-weight="700" fill="#065f46">"การศึกษา" (สะอาด 100%)</text>
+  <text x="648" y="504" font-size="11.5" fill="#047857">ลบ \u200B, \u200C, \u200D, \uFEFF ออก</text>
+  <text x="935" y="478" font-size="12" fill="#334155">ตาเปล่ามองไม่เห็นเลย แต่</text>
+  <text x="935" y="498" font-size="12" fill="#334155">ทำให้คำเดียวกันยาวไม่เท่ากัน!</text>
+
+  <!-- Row 5 -->
+  <rect x="34" y="540" width="1132" height="94" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+  <text x="56" y="572" font-size="14" font-weight="700" fill="#92400e">5. HTML &amp; เชิงอรรถหลุด</text>
+  <text x="56" y="594" font-size="12" font-weight="700" fill="#b45309">(Backlog BL-03 ในเหมรังษี)</text>
+  <rect x="315" y="554" width="290" height="66" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="328" y="576" font-size="13" font-family="monospace" fill="#991b1b">พุทฺเธ&lt;sup data-footnote-id="1"&gt;1&lt;/sup&gt;</text>
+  <text x="328" y="600" font-size="11.5" fill="#b91c1c">stripTransliterationSyntax ยังไม่ลบ &lt;sup&gt;!</text>
+  <rect x="635" y="554" width="275" height="66" rx="6" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="648" y="578" font-size="14" font-weight="700" fill="#065f46">"พุทฺเธ" (ตัดทั้งโหนด &lt;sup&gt; ทิ้ง)</text>
+  <text x="648" y="600" font-size="11.5" fill="#047857">clean_rich_text_html() รายงาน 03 &amp; 10</text>
+  <text x="935" y="574" font-size="12" fill="#78350f">ถ้าลบแค่แท็กแต่ไม่ลบเลข "1"</text>
+  <text x="935" y="594" font-size="12" fill="#78350f">เลขเชิงอรรถจะติดเข้าโมเดล OCR!</text>
+</svg>

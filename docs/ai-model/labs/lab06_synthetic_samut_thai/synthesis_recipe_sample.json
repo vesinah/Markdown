@@ -1,0 +1,22 @@
+{
+  "preset_name": "samut_black_gold",
+  "script_scope": "khom_and_ancient_thai_only",
+  "surface_rgb": [20, 20, 24],
+  "surface_hex": "#141418",
+  "gold_ink_rgb": [212, 175, 55],
+  "gold_ink_hex": "#d4af37",
+  "workarounds": {
+    "BL-04_bg_lum_70_bypass": "Do not call auto-luminance > 70; force surface_rgb or sample outer 5% border median.",
+    "BL-01_logical_to_visual": "Run logical_to_visual_khom_clusters() before rendering synthetic gold-ink CTC lines.",
+    "BL-03_html_sup_strip": "Apply clean_rich_text_html() so no footnote numbers leak into synthetic images."
+  },
+  "target_output_order": "visual_cluster_left_to_right",
+  "example_clusters": {
+    "พุทฺเธ": ["พุ", "เ", "ทฺธ"],
+    "สมฺพุทฺธสฺส": ["ส", "มฺพุ", "ทฺธ", "สฺส"]
+  },
+  "dict_space_char_rule": {
+    "use_space_char": false,
+    "space_token_in_dict": " "
+  }
+}

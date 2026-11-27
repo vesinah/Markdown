@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowNavy" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1F3A52"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 22px; font-weight: 700; fill: #FAF7F0; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 500; fill: #E3ECF2; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 700; fill: #26221C; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 10.6px; font-weight: 400; fill: #595248; }
+    .numBig { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 22px; font-weight: 700; fill: #8B261D; }
+  </style>
+
+  <rect width="1200" height="840" fill="url(#bgGrad)"/>
+  <rect x="20" y="18" width="1160" height="804" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="1160" height="70" rx="10" fill="#1F2B38"/>
+  <text x="46" y="48" class="title">แผนผัง 11.2: การเปลี่ยนผ่านเชิงสถาบันสมัยเมจิ–หลังสงครามโลก — ชินบุตสึบุนริ, จิงงูไทมะ, และ เซเคียวบุนริ</text>
+  <text x="46" y="70" class="subtitle">สถิติการยุบวัด ค.ศ. 1869, กบฏ อิเสะโบโดะ (1876), ยอดแจกจ่าย จิงงูไทมะ (1944–1995), และจุดบอดทางกฎหมายหลัง ค.ศ. 1945</text>
+
+  <!-- Top Left: Meiji Transformation (1868-1940) -->
+  <rect x="42" y="106" width="536" height="356" rx="8" fill="#FFFFFF" stroke="#8B261D" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="106" width="536" height="34" rx="7" fill="#8B261D"/>
+  <text x="310" y="128" text-anchor="middle" class="boxTitle">1. แรงกระเพื่อมเมจิ: ชินบุตสึบุนริ (1868–72) &amp; อิเสะโบโดะ (1876)</text>
+
+  <!-- Temple closure proportional bar -->
+  <text x="62" y="162" class="bodyBold">มาตรการ วาตาไรฟุ ในอุจิ–ยามาดะ (ค.ศ. 1868–1869) (Mure 2010):</text>
+  <rect x="62" y="172" width="350" height="28" rx="4" fill="#8B261D"/>
+  <text x="237" y="191" text-anchor="middle" class="boxTitle" style="font-size:12px;">ยุบวัดพุทธ 183 แห่ง (~70.7% ของ 259 วัด)</text>
+  <rect x="414" y="172" width="144" height="28" rx="4" fill="#554D3E"/>
+  <text x="486" y="191" text-anchor="middle" class="boxTitle" style="font-size:12px;">เหลือรอด 76 (~29.3%)</text>
+
+  <text x="62" y="220" class="small">• บังคับเปลี่ยนพิธีศพชินโต (ชินโซไซ) &amp; พระลาสิกขา (ฟุคุโซ) รับเสด็จเมจิ</text>
+  <text x="62" y="237" class="small">• 11 มี.ค. 1872: มิคานางิ คิโยนาโอะ ออก ชินมินโซชิกิ เลิก ฮายางาเกะ</text>
+
+  <rect x="62" y="254" width="496" height="90" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1"/>
+  <text x="76" y="274" class="bodyBold" style="fill:#9A7222;">กบฏชาวนาใหญ่ที่สุดสมัยเมจิ: อิเสะโบโดะ (18–22 ธ.ค. 1876)</text>
+  <text x="76" y="292" class="small">• เหตุ: ควบรวมวาตาไรสู่มิเอะ (เม.ย. 1876) + เกณฑ์ภาษีข้าว 5.19 เยน vs ราคาจริง ~3.50 เยน</text>
+  <text x="76" y="309" class="small">• ขยายจากโทโยฮาระสู่อุจิ–ยามาดะ &amp; แม่น้ำมิยางาวะ (เสียชีวิต 35, ถูกลงโทษ 50,773 คน)</text>
+  <text x="76" y="326" class="small">• ผล: รัฐบาลเมจิลดอัตราภาษีที่ดินจาก 3% เหลือ 2.5% ในเดือน ม.ค. 1877</text>
+
+  <rect x="62" y="356" width="496" height="90" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1"/>
+  <text x="76" y="376" class="bodyBold" style="fill:#1F3A52;">จิงงูไทมะข้ามพรมแดนสู่ฮาวาย (Maeda 1992):</text>
+  <text x="76" y="394" class="small">• ทศวรรษ 1890–1903: ฎีกาจากผู้อพยพไร่ไวอาลูอาขอรับยันต์จากอิเสะ</text>
+  <text x="76" y="411" class="small">• ค.ศ. 1916: ยอดแจกจ่ายในฮาวายถึง 15,800 ใบ (1940: เหลือรอดเพียง 8 ศาล)</text>
+  <text x="76" y="428" class="small">• สายบริหารในประเทศ: 1872 จิงงูชิโจ → 1899 โฮไซไก → 1912 ชินบูโชะ</text>
+
+  <!-- Top Right: Jingū Taima Distribution Bar Chart (Satō 2021, 2022) -->
+  <rect x="600" y="106" width="558" height="356" rx="8" fill="#FFFFFF" stroke="#2D5A3C" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="600" y="106" width="558" height="34" rx="7" fill="#2D5A3C"/>
+  <text x="879" y="128" text-anchor="middle" class="boxTitle">2. สถิติการแจกจ่ายยันต์ จิงงูไทมะ (ล้านใบ) ค.ศ. 1944–1994 (Satō 2021)</text>
+
+  <!-- Axes -->
+  <line x1="656" y1="364" x2="1132" y2="364" stroke="#554D3E" stroke-width="1.5"/>
+  <line x1="656" y1="168" x2="656" y2="364" stroke="#554D3E" stroke-width="1.5"/>
+  <line x1="656" y1="224" x2="1132" y2="224" stroke="#E0D8C8" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="648" y="228" text-anchor="end" class="small">10 ล.</text>
+  <line x1="656" y1="294" x2="1132" y2="294" stroke="#E0D8C8" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="648" y="298" text-anchor="end" class="small">5 ล.</text>
+  <text x="648" y="172" text-anchor="end" class="small">14 ล.</text>
+
+  <!-- Scale: 14M = 196px (14px per 1M) -->
+  <!-- 1944: 13.34M -> h=187 -->
+  <rect x="678" y="177" width="60" height="187" rx="3" fill="#8B261D"/>
+  <text x="708" y="170" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">13.34 ล.</text>
+  <text x="708" y="382" text-anchor="middle" class="small">1944</text>
+  <text x="708" y="396" text-anchor="middle" class="small">(ช่วงสงคราม)</text>
+
+  <!-- 1948: 5.04M -> h=71 -->
+  <rect x="768" y="293" width="60" height="71" rx="3" fill="#554D3E"/>
+  <text x="798" y="286" text-anchor="middle" class="bodyBold">5.04 ล.</text>
+  <text x="798" y="382" text-anchor="middle" class="small">1948</text>
+  <text x="798" y="396" text-anchor="middle" class="small">(หลังแพ้)</text>
+
+  <!-- 1950: >6M -> h=84 -->
+  <rect x="858" y="280" width="60" height="84" rx="3" fill="#2F6F8F"/>
+  <text x="888" y="273" text-anchor="middle" class="bodyBold" style="fill:#2F6F8F;">&gt;6.0 ล.</text>
+  <text x="888" y="382" text-anchor="middle" class="small">1950</text>
+  <text x="888" y="396" text-anchor="middle" class="small">(ฟื้นตัว)</text>
+
+  <!-- 1970: >7M -> h=98 -->
+  <rect x="948" y="266" width="60" height="98" rx="3" fill="#2F6F8F"/>
+  <text x="978" y="259" text-anchor="middle" class="bodyBold" style="fill:#2F6F8F;">&gt;7.0 ล.</text>
+  <text x="978" y="382" text-anchor="middle" class="small">1970</text>
+  <text x="978" y="396" text-anchor="middle" class="small">(ยุคเติบโต)</text>
+
+  <!-- 1994: 9.56M -> h=134 -->
+  <rect x="1038" y="230" width="60" height="134" rx="3" fill="#2D5A3C"/>
+  <text x="1068" y="223" text-anchor="middle" class="bodyBold" style="fill:#2D5A3C;">9.56 ล.</text>
+  <text x="1068" y="382" text-anchor="middle" class="small">1994</text>
+  <text x="1068" y="396" text-anchor="middle" class="small">(สูงสุดหลังWWII)</text>
+
+  <rect x="620" y="410" width="518" height="40" rx="5" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1"/>
+  <text x="879" y="427" text-anchor="middle" class="small" style="font-weight:700;fill:#2D5A3C;">3 ก.พ. 1946: โอนอำนาจเต็มสู่ จินจะฮนโจ | ขบวนการ 10 ล้านครัวเรือน (1987–2011) เจาะห้องชุด ดันจิ</text>
+  <text x="879" y="443" text-anchor="middle" class="small">(หลังปี 1995 ปรับทำบุญ ฮัตสึโฮเรียว 500 → 800 เยน ยอดค่อยๆ ลดลงตามสังคมผู้สูงอายุ)</text>
+
+  <!-- Bottom Full-Width Strip: Postwar Legal Blindspot & Seikyo-bunri (Tanaka 2021) -->
+  <rect x="42" y="482" width="1116" height="314" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="482" width="1116" height="34" rx="7" fill="#1F3A52"/>
+  <text x="600" y="504" text-anchor="middle" class="boxTitle">3. การเมืองแห่งการแยกศาสนาจากรัฐ (เซเคียวบุนริ): "จุดบอด" และจุดตัดประวัติศาสตร์ ค.ศ. 1947–2018</text>
+
+  <!-- 4 Cards in Bottom Row -->
+  <rect x="64" y="534" width="250" height="240" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="189" y="556" text-anchor="middle" class="bodyBold" style="fill:#1F3A52;">1947–1953: โคคุมิ่งเซ็งงู</text>
+  <text x="78" y="578" class="small">• รัฐธรรมนูญ มาตรา 20 &amp; 89</text>
+  <text x="78" y="595" class="small">  แยกศาสนาออกจากรัฐโดยสิ้นเชิง</text>
+  <text x="78" y="612" class="small">• ปรับสถานะสู่นิติบุคคลศาสนา</text>
+  <text x="78" y="629" class="small">• ฟื้นฟูครั้งที่ 59 (1953) ในนาม</text>
+  <text x="78" y="646" class="small">  โคคุมิ่งเซ็งงู (ทุนประชาชน+</text>
+  <text x="78" y="663" class="small">  พระราชศรัทธา); สะพานอุจิบาชิ</text>
+  <text x="78" y="680" class="small">  เสร็จล่วงหน้า 4 ปี (1949)</text>
+  <text x="78" y="697" class="small">• อิซาวะย้ายเซ็งงูหลังโชกู 1 ปี</text>
+
+  <rect x="338" y="534" width="250" height="240" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="463" y="556" text-anchor="middle" class="bodyBold" style="fill:#9A7222;">1957–2018: ระดับเทศบาลเมืองอิเสะ</text>
+  <text x="352" y="578" class="small">• 30 มี.ค. 1957: บันทึกข้อตกลงลับ</text>
+  <text x="352" y="595" class="small">  ยกเว้นภาษีทรัพย์สิน–ผังเมืองแก่</text>
+  <text x="352" y="612" class="small">  หอพัก &amp; จิงงูไคคัง (จ่ายเป็น</text>
+  <text x="352" y="629" class="small">  "เงินบริจาค"; เปิดเผย 1996, คงผล</text>
+  <text x="352" y="646" class="small">  ถึงปี 2021)</text>
+  <text x="352" y="663" class="small">• ก.พ.–มี.ค. 2018: กรณี เซเคียวเร็นเค</text>
+  <text x="352" y="680" class="small">  ยกเลิกแผนห้องละหมาดใกล้ไนกู</text>
+  <text x="352" y="697" class="small">  สะท้อนอภิสิทธิ์ชินโตเชิงโครงสร้าง</text>
+
+  <rect x="612" y="534" width="250" height="240" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="737" y="556" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">1955–2016: ระดับนายกรัฐมนตรี</text>
+  <text x="626" y="578" class="small">• 5 ม.ค. 1955: ฮาโตยามะเริ่ม</text>
+  <text x="626" y="595" class="small">  ประเพณีเยือนปีใหม่ ("ประเพณีที่</text>
+  <text x="626" y="612" class="small">  ถูกประดิษฐ์"); ซาโตทำต่อเนื่อง 1965</text>
+  <text x="626" y="629" class="small">• อาเบะ ชินโซ เยือนปีใหม่ 9 ครั้ง</text>
+  <text x="626" y="646" class="small">• 2 ต.ค. 2013: ร่วมพิธี เซ็นเงียว</text>
+  <text x="626" y="663" class="small">  ครั้งที่ 62 (นายกฯ คนแรกหลังWWII)</text>
+  <text x="626" y="680" class="small">• 26 พ.ค. 2016: ผู้นำ G7 เข้าเขตใน</text>
+  <text x="626" y="697" class="small">  มิคาคิอุจิ ในฐานะ "การเยี่ยมเยือน"</text>
+
+  <rect x="886" y="534" width="252" height="240" rx="6" fill="#F2F7F4" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="1012" y="556" text-anchor="middle" class="bodyBold" style="fill:#2D5A3C;">วาทกรรม: ยาสึคุนิ vs อิเสะ</text>
+  <text x="900" y="582" class="small" style="font-weight:700;">ทานากะ ฮิโรกิ (2021):</text>
+  <text x="900" y="600" class="small">"จากความทรงจำสู่เทพปกรณัม"</text>
+  <text x="900" y="618" class="small">(記憶から神話へ)</text>
+  <text x="900" y="642" class="small">• ยาสึคุนิ = สถานที่แห่งความทรงจำ</text>
+  <text x="900" y="659" class="small">  (ปลุกเร้าความทรงจำสงคราม)</text>
+  <text x="900" y="676" class="small">• อิเสะ = สถานที่แห่งเทพปกรณัม</text>
+  <text x="900" y="693" class="small">  (จึงกลายเป็น "จุดบอด" ของ</text>
+  <text x="900" y="710" class="small">  ข้อถกเถียงเซเคียวบุนริร่วมสมัย)</text>
+
+  <text x="42" y="814" class="small">แหล่งข้อมูล: ch11_sec03 &amp; sec04 — Mure (2010); Mie Univ. (1989); Satō (2021, 2022); Maeda (1992); Tanaka (2021); Jingū Shichō (2026); Itai (2017)</text>
+</svg>

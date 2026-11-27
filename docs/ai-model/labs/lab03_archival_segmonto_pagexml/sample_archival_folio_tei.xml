@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>ตำนานเมืองตัวอย่าง เล่มที่ ๒ (Synthetic Lab 03 Diplomatic vs Critical)</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Public domain synthetic teaching fixture for Hemrangsri AI-HTR Lab 03</p>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier><idno>SYNTH-LAB03-001</idno></msIdentifier>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="surf_2r" ulx="0" uly="0" lrx="1000" lry="560">
+      <graphic url="sample_archival_folio.svg"/>
+      <zone xml:id="z_l1" ulx="168" uly="132" lrx="775" lry="172"/>
+      <zone xml:id="z_l2" ulx="168" uly="212" lrx="760" lry="252"/>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <pb n="2r" facs="#surf_2r"/>
+      <p>
+        <lb n="1" facs="#z_l1"/>๑. ศุภมัสดุ พระพุทธศักราช ๒๔๕๐
+        <choice>
+          <orig>พะญา</orig>
+          <reg>พระยา</reg>
+        </choice>
+        เจ้าเมืองเสด็จ
+        <lb n="2" facs="#z_l2"/>ทรงพระราชดำริว่า คำว่า
+        <choice>
+          <orig>บ่มิ</orig>
+          <reg>ไม่</reg>
+        </choice>
+        ควรละเลยการอนุรักษ์
+        <gap reason="damage" unit="chars" quantity="3"/>
+      </p>
+    </body>
+  </text>
+</TEI>

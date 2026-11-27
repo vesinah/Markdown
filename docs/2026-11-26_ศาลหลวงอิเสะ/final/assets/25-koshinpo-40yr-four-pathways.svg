@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9A7222"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#8B261D"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 21.5px; font-weight: 700; fill: #FAF7F0; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 500; fill: #E3ECF2; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 700; fill: #26221C; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 10.6px; font-weight: 400; fill: #595248; }
+  </style>
+
+  <rect width="1200" height="840" fill="url(#bgGrad)"/>
+  <rect x="20" y="18" width="1160" height="804" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="1160" height="70" rx="10" fill="#1F3A52"/>
+  <text x="46" y="48" class="title">แผนผัง 5.3: วงจรชีวิต 40 ปีของ "โคชินโป" ชะตากรรม 4 เส้นทาง และพิพิธภัณฑ์จิงงู 4 แห่ง</text>
+  <text x="46" y="70" class="subtitle">จากพิธี โคโมะตสึ-วาตาชิ (29 ก.ย.) สู่หอ ไซโฮเด็น ในฐานะคลังสำรอง–ต้นแบบ และเครือข่ายเปิดแสดงต่อสาธารณะ (Shibamoto 2023)</text>
+
+  <!-- Stage 1 Top Row: 40-Year Lifecycle Flow -->
+  <rect x="42" y="106" width="1116" height="196" rx="8" fill="#FFFFFF" stroke="#9A7222" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="106" width="1116" height="34" rx="7" fill="#9A7222"/>
+  <text x="600" y="128" text-anchor="middle" class="boxTitle">1. วงจรอายุการใช้งาน 40 ปีของสมบัติศักดิ์สิทธิ์ (เอ็งงิชิกิ 927 &amp; บันทึกปี ค.ศ. 1266)</text>
+
+  <!-- 4 Lifecycle Blocks -->
+  <rect x="64" y="156" width="236" height="128" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.4"/>
+  <text x="182" y="176" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">ปีที่ 0–20: โชเด็น &amp; โทโฮเด็น</text>
+  <text x="78" y="196" class="small">• 714 ชนิด 1,576 ชิ้น ประดิษฐานใน</text>
+  <text x="78" y="213" class="small">  พระวิหารเอกและหอสมบัติตะวันออก</text>
+  <text x="78" y="230" class="small">• พิธีกรรมสำคัญ: 14 ก.ย. โกะจินไซ</text>
+  <text x="78" y="247" class="small">  → 16 ก.ย. เซ็นเงียวสู่วิหารใหม่</text>
+  <text x="78" y="264" class="small">  → 17 ก.ย. คังนาเมไซ &amp; อารามัตสึริ</text>
+
+  <line x1="302" y1="220" x2="332" y2="220" stroke="#9A7222" stroke-width="2.5" marker-end="url(#arrowGold)"/>
+
+  <rect x="334" y="156" width="248" height="128" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.4"/>
+  <text x="458" y="176" text-anchor="middle" class="bodyBold" style="fill:#9A7222;">29 ก.ย.: พิธี โคโมะตสึ-วาตาชิ</text>
+  <text x="348" y="196" class="small">• อัญเชิญ โคชินโป จาก โชเด็น เก่า</text>
+  <text x="348" y="213" class="small">• ชำระล้างด้วยน้ำเกลือศักดิ์สิทธิ์</text>
+  <text x="348" y="230" class="small">  มิชิโอะยุ ณ ซุ้มโทริอิตะวันตก</text>
+  <text x="348" y="247" class="small">• เก็บรักษาใน ไซโฮเด็น (หอตะวันตก)</text>
+  <text x="348" y="264" class="small">  ของเขตวิหารใหม่</text>
+
+  <line x1="584" y1="220" x2="614" y2="220" stroke="#9A7222" stroke-width="2.5" marker-end="url(#arrowGold)"/>
+
+  <rect x="616" y="156" width="268" height="128" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.4"/>
+  <text x="750" y="176" text-anchor="middle" class="bodyBold" style="fill:#1F3A52;">ปีที่ 20–40: บทบาทคู่ใน ไซโฮเด็น</text>
+  <text x="630" y="196" class="bodyBold">1) โกะโยอิ (คลังสำรองฉุกเฉิน):</text>
+  <text x="630" y="213" class="small">   รองรับเหตุวิบัติภัย (คู่ คาริโดโนะ)</text>
+  <text x="630" y="232" class="bodyBold">2) ฮนโย (วัตถุต้นแบบมาตรฐาน):</text>
+  <text x="630" y="249" class="small">   ตรวจเทียบขนาด–รูปแบบในรอบถัดไป</text>
+  <text x="630" y="266" class="small">   (เช่น สึงารุ–ทามามาคิ ปี 1266)</text>
+
+  <line x1="886" y1="220" x2="916" y2="220" stroke="#8B261D" stroke-width="2.5" marker-end="url(#arrowRed)"/>
+
+  <rect x="918" y="156" width="218" height="128" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.4"/>
+  <text x="1027" y="176" text-anchor="middle" class="bodyBold" style="fill:#2D5A3C;">ปีที่ 40+: เท็กกะ (ปลดระวาง)</text>
+  <text x="932" y="196" class="small">• อัญเชิญลงจากศาลอย่างมีศักดิ์ศรี</text>
+  <text x="932" y="213" class="small">  ในฐานะของสูง (ซนคิบุตสึ)</text>
+  <text x="932" y="230" class="small">• ยุคโบราณจัดสรรสู่ 4 เส้นทาง</text>
+  <text x="932" y="247" class="small">• ยุคสมัยใหม่จัดแสดงบางส่วน</text>
+  <text x="932" y="264" class="small">  ในเครือข่ายพิพิธภัณฑ์จิงงู</text>
+
+  <!-- Stage 2 Middle Row: 4 Historical Disposition Pathways -->
+  <rect x="42" y="320" width="1116" height="248" rx="8" fill="#FFFFFF" stroke="#8B261D" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="320" width="1116" height="34" rx="7" fill="#8B261D"/>
+  <text x="600" y="342" text-anchor="middle" class="boxTitle">2. ชะตากรรมหลังปลดระวาง 4 เส้นทางตามระดับความศักดิ์สิทธิ์และวัสดุ</text>
+
+  <rect x="64" y="370" width="256" height="180" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="192" y="392" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">เส้นทาง 1: เก็บซ่อน &amp; เผา (โชคิ)</text>
+  <text x="78" y="414" class="small">• เก็บซ่อนอาภรณ์ชั้นในสุดที่สัมผัส</text>
+  <text x="78" y="431" class="small">  พระองค์ประทับ (คิริทาเคะมง,</text>
+  <text x="78" y="448" class="small">  ซาชิคุรุมะมง) ไม่ให้ผู้ใดแตะต้อง</text>
+  <text x="78" y="467" class="small">• เผาทำลาย (โชคิ) อาภรณ์ที่นักบวช</text>
+  <text x="78" y="484" class="small">  สวมขึ้นวิหารทันทีหลังเสร็จพิธี</text>
+  <text x="78" y="501" class="small">  เพื่อป้องกันการแปดเปื้อนมลทิน</text>
+
+  <rect x="336" y="370" width="256" height="180" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="464" y="392" text-anchor="middle" class="bodyBold" style="fill:#9A7222;">เส้นทาง 2: มอบหมาย (ชิโย–ฮันชิ)</text>
+  <text x="350" y="414" class="small">• ปี 1266: มอบดาบ คนโดซึกุริ &amp; ม้า</text>
+  <text x="350" y="431" class="small">  แก่อิจิเนงิ (+ 7 เล่มแก่ เนงิ 7 คน)</text>
+  <text x="350" y="448" class="small">• 1 ต.ค. แจกผ้าม่าน (กันไว้ที่ เกเฮเด็น)</text>
+  <text x="350" y="465" class="small">  ตัดธงวัด โจเมียวจิ (ปฏิเสธโทไดจิ 1249)</text>
+  <text x="350" y="484" class="small">• เอโดะ: แบ่งผ้า 12 ส่วนแก่เนงิ 10 คน</text>
+  <text x="350" y="501" class="small">  ทำม้วน ชินโงจิกุ (1821–30) &amp; ตัดผ้า</text>
+  <text x="350" y="518" class="small">  1.5x5 ซม. 5 ชิ้นใส่ โอมาโมริ</text>
+
+  <rect x="608" y="370" width="256" height="180" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="736" y="392" text-anchor="middle" class="bodyBold" style="fill:#1F3A52;">เส้นทาง 3: ถวายซ้ำ &amp; ฝัง (ไมโน)</text>
+  <text x="622" y="414" class="small">• ถวายราชสำนัก–วัด: ดาบ โทระ มากิเอะ</text>
+  <text x="622" y="431" class="small">  (1183, 1210); กระจก ฮาจิเรียวเคียว</text>
+  <text x="622" y="448" class="small">  วัดเร็นไดจิ (990) &amp; คงโกโชจิ (1428)</text>
+  <text x="622" y="467" class="small">• ฝังกลบโดยคงรูปทรง (ไมโน) ด้านใต้</text>
+  <text x="622" y="484" class="small">  ศาลทสึจิโนะมิยะ &amp; เขตไนกู:</text>
+  <text x="622" y="501" class="small">  ขุดพบดาบ 7 เล่ม (22 มิ.ย. 1869)</text>
+  <text x="622" y="518" class="small">  5 เล่มรอดระเบิด 1945 (สมบัติชาติ 1963)</text>
+
+  <rect x="880" y="370" width="256" height="180" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="1008" y="392" text-anchor="middle" class="bodyBold" style="fill:#2D5A3C;">เส้นทาง 4: จัดสรรไม้เก่า โชเด็น</text>
+  <text x="894" y="414" class="small">• ลำดับศักดิ์: โชเด็น → ไซชุ,</text>
+  <text x="894" y="431" class="small">  หอตะวันออก → ไดกูจิ,</text>
+  <text x="894" y="448" class="small">  หอตะวันตก → อิจิเนงิ</text>
+  <text x="894" y="467" class="small">• เสา ชิน โนะ มิฮาชิระ แกะพระพุทธรูป</text>
+  <text x="894" y="484" class="small">  ไดนิจิเนียวไร (โคเมียวโฮจิ–อะซุมะคางามิ)</text>
+  <text x="894" y="501" class="small">• แผ่นพื้นเกกู 1689 แกะป้ายหอสมุด</text>
+  <text x="894" y="518" class="small">  โทโยมิยาซากิ บุงโกะ (1690)</text>
+
+  <!-- Stage 3 Bottom Row: 4 Jingū Museums Network -->
+  <rect x="42" y="586" width="1116" height="202" rx="8" fill="#FFFFFF" stroke="#2D5A3C" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="586" width="1116" height="34" rx="7" fill="#2D5A3C"/>
+  <text x="600" y="608" text-anchor="middle" class="boxTitle">3. การเปลี่ยนผ่านสมัยใหม่: เครือข่ายอนุรักษ์และเผยแพร่สาธารณะในพิพิธภัณฑ์จิงงูทั้ง 4 แห่ง</text>
+
+  <rect x="64" y="636" width="256" height="134" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="192" y="658" text-anchor="middle" class="bodyBold" style="fill:#9A7222;">1. จิงงูโนเงียวกัง (1891 / 1905)</text>
+  <text x="78" y="678" class="small">• พิพิธภัณฑ์อุตสาหกรรมเก่าแก่สุดของญี่ปุ่น</text>
+  <text x="78" y="695" class="small">• อาคารเนินคุราตายามะ (คาตายามะ โทคุมะ)</text>
+  <text x="78" y="712" class="small">• ห้องจัดแสดงเครื่องถวาย โงเรียว:</text>
+  <text x="78" y="729" class="small">  นา ชินเด็น, สวนผัก มิโซโนะ, นาเกลือ,</text>
+  <text x="78" y="746" class="small">  จิตรกรรมเกษตร คันโนไคงะ &amp; แบบโรงเกลือ</text>
+
+  <rect x="336" y="636" width="256" height="134" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="464" y="658" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">2. จิงงูโจโกกัง (ค.ศ. 1909)</text>
+  <text x="350" y="678" class="small">• พิพิธภัณฑ์เอกชนแห่งแรกของญี่ปุ่น</text>
+  <text x="350" y="695" class="small">  (ตั้งโดยสมาคม ชินเอ็นไค สไตล์เรอเนสซองส์)</text>
+  <text x="350" y="712" class="small">• สะสม ~13,000 ชิ้น + 11 สมบัติชาติสำคัญ</text>
+  <text x="350" y="729" class="small">• จัดแสดง เท็กกะโงเรียว หลัก:</text>
+  <text x="350" y="746" class="small">  อานม้า องคุระ, ดาบ สึงาริ โนะ องทาจิ</text>
+
+  <rect x="608" y="636" width="256" height="134" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="736" y="658" text-anchor="middle" class="bodyBold" style="fill:#1F3A52;">3. จิงงูบิจุตสึคัง (ค.ศ. 1993)</text>
+  <text x="622" y="678" class="small">• รวบรวมงานศิลป์และประณีตศิลป์</text>
+  <text x="622" y="695" class="small">  ที่ศิลปินชั้นนำน้อมถวายแด่ศาลหลวง</text>
+  <text x="622" y="712" class="small">• ผลงานในความดูแล ~500–510 ชิ้น</text>
+  <text x="622" y="729" class="small">• จัดแสดงนิทรรศการหมุนเวียนถวาย</text>
+  <text x="622" y="746" class="small">  ต่อเนื่องมาตั้งแต่ปี ค.ศ. 1995</text>
+
+  <rect x="880" y="636" width="256" height="134" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="1008" y="658" text-anchor="middle" class="bodyBold" style="fill:#2D5A3C;">4. พิพิธภัณฑ์ เซ็งงูกัง (ค.ศ. 2012)</text>
+  <text x="894" y="678" class="small">• รำลึกเซ็งงูครั้งที่ 62 ณ บริเวณเกกู</text>
+  <text x="894" y="695" class="small">• แบบจำลองเท่าจริง 1:1 เกกู โกะโชเด็น</text>
+  <text x="894" y="712" class="small">  &amp; มาตราส่วน 1:20 ผัง เกกูโชกู ทั้งเขต</text>
+  <text x="894" y="729" class="small">• โรงถลุง ทาคาโดโนะ, ก้อน เคระ,</text>
+  <text x="894" y="746" class="small">  และลำดับขั้นผลิตเครื่องทรง โคเทฮิน</text>
+
+  <text x="42" y="810" class="small">แหล่งข้อมูล: ch05_sec04 — Shibamoto (2023); Jingū Shichō &amp; Sengūkan (2018–2026); Jingū Museum (2026) [1]–[6]</text>
+</svg>

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="100%" height="100%" font-family="'Noto Sans Thai', 'Sarabun', 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="arr21" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="640" rx="16" fill="#f8fafc"/>
+  <text x="600" y="44" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">ระบบนิเวศมาตรฐานหอจดหมายเหตุมืออาชีพ (Archival Standards Stack)</text>
+  <text x="600" y="72" text-anchor="middle" font-size="14" fill="#475569">ข้อมูลต้องอยู่รอดและแลกเปลี่ยนข้ามซอฟต์แวร์ได้ในอีก 50 ปีข้างหน้า: Master Image → IIIF Streaming → SegmOnto XML → Scholarly Edition</text>
+
+  <!-- 4 Tiers Horizontal Flow -->
+  <!-- Stage 1 -->
+  <rect x="36" y="106" width="260" height="330" rx="14" fill="#ffffff" stroke="#0f766e" stroke-width="2.5"/>
+  <rect x="36" y="106" width="260" height="52" rx="14" fill="#0f766e"/>
+  <rect x="36" y="142" width="260" height="16" fill="#0f766e"/>
+  <text x="166" y="132" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">1. Preservation Master</text>
+  <text x="166" y="150" text-anchor="middle" font-size="11.5" fill="#ccfbf1">FADGI 3–4 Star &amp; ISO 19264-1</text>
+  <text x="52" y="184" font-size="13" font-weight="700" fill="#115e59">ไฟล์แม่บทไม่สูญเสียรายละเอียด:</text>
+  <text x="52" y="208" font-size="12.5" fill="#334155">• Uncompressed TIFF (8/16-bit)</text>
+  <text x="52" y="230" font-size="12.5" fill="#334155">• ความละเอียดแท้ 300–600 PPI</text>
+  <text x="52" y="252" font-size="12.5" fill="#334155">• ColorChecker (ΔE ≤ 3–5)</text>
+  <text x="52" y="274" font-size="12.5" fill="#334155">• เหลือขอบกระดาษ ≥ 3–5%</text>
+  <text x="52" y="296" font-size="12.5" fill="#334155">• ค่า Hash SHA-256 กำกับไฟล์</text>
+  <rect x="52" y="324" width="228" height="92" rx="8" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="64" y="346" font-size="12" font-weight="700" fill="#991b1b">⛔ ห้ามทำกับไฟล์ Master:</text>
+  <text x="64" y="366" font-size="11.5" fill="#7f1d1d">• ห้ามทำ Binarize (ขาว-ดำแข็ง)</text>
+  <text x="64" y="384" font-size="11.5" fill="#7f1d1d">• ห้ามใช้ AI Upscale ปั่นเลข DPI</text>
+  <text x="64" y="402" font-size="11.5" fill="#7f1d1d">• ห้ามบีบ JPEG ทับต้นฉบับ</text>
+
+  <line x1="296" y1="270" x2="328" y2="270" stroke="#475569" stroke-width="2.5" marker-end="url(#arr21)"/>
+
+  <!-- Stage 2 -->
+  <rect x="334" y="106" width="250" height="330" rx="14" fill="#ffffff" stroke="#0284c7" stroke-width="2.5"/>
+  <rect x="334" y="106" width="250" height="52" rx="14" fill="#0284c7"/>
+  <rect x="334" y="142" width="250" height="16" fill="#0284c7"/>
+  <text x="459" y="132" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">2. IIIF Delivery Layer</text>
+  <text x="459" y="150" text-anchor="middle" font-size="11.5" fill="#e0f2fe">Image API v3 &amp; Presentation v3</text>
+  <text x="350" y="184" font-size="13" font-weight="700" fill="#0369a1">สตรีมภาพยักษ์โดยไม่ต้องโหลดทั้งไฟล์:</text>
+  <text x="350" y="208" font-size="12.5" fill="#334155">• Pyramidal Tiles (WebP / JP2)</text>
+  <text x="350" y="230" font-size="12.5" fill="#334155">• Manifest JSON รวมทั้งเล่ม</text>
+  <text x="350" y="252" font-size="12.5" fill="#334155">• อ้างพิกัด ROI ผ่าน URL มาตรฐาน</text>
+  <rect x="350" y="276" width="218" height="140" rx="8" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="362" y="298" font-size="12.5" font-weight="700" fill="#065f46">✅ ใช้งานได้วันนี้ในเหมรังษี:</text>
+  <text x="362" y="320" font-size="12" fill="#1e293b">• Internal IIIF Server บน</text>
+  <text x="362" y="338" font-size="12" fill="#1e293b">  MainViewerOSD (60 FPS)</text>
+  <text x="362" y="360" font-size="12" fill="#1e293b">• Stream Mode เชื่อมตรงกับ</text>
+  <text x="362" y="378" font-size="12" fill="#1e293b">  CrossAsia (21,236 เล่ม) +</text>
+  <text x="362" y="396" font-size="12" fill="#1e293b">  EFEO &amp; Seafile (53k+)</text>
+
+  <line x1="584" y1="270" x2="616" y2="270" stroke="#475569" stroke-width="2.5" marker-end="url(#arr21)"/>
+
+  <!-- Stage 3 -->
+  <rect x="622" y="106" width="270" height="330" rx="14" fill="#ffffff" stroke="#7c3aed" stroke-width="2.5"/>
+  <rect x="622" y="106" width="270" height="52" rx="14" fill="#7c3aed"/>
+  <rect x="622" y="142" width="270" height="16" fill="#7c3aed"/>
+  <text x="757" y="132" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">3. HTR Interchange (XML)</text>
+  <text x="757" y="150" text-anchor="middle" font-size="11.5" fill="#ede9fe">PAGE-XML 2019-07-15 + SegmOnto</text>
+  <text x="638" y="184" font-size="13" font-weight="700" fill="#5b21b6">ภาษากลางการแบ่งบรรทัด &amp; GT:</text>
+  <text x="638" y="208" font-size="12.5" fill="#334155">• TextRegion (แท็ก SegmOnto)</text>
+  <text x="638" y="230" font-size="12.5" fill="#334155">• Baseline (เส้นฐานหลบหางสระ)</text>
+  <text x="638" y="252" font-size="12.5" fill="#334155">• Coords (โพลีกอนล้อมบรรทัด)</text>
+  <text x="638" y="274" font-size="12.5" fill="#334155">• ReadingOrder เรียงลำดับหน้า</text>
+  <rect x="638" y="294" width="238" height="122" rx="8" fill="#f5f3ff" stroke="#c4b5fd"/>
+  <text x="650" y="316" font-size="12" font-weight="700" fill="#4c1d95">🌐 เครื่องมือที่รับ/ส่งได้ทันที:</text>
+  <text x="650" y="336" font-size="12" fill="#334155">• eScriptorium / Kraken 7.x</text>
+  <text x="650" y="354" font-size="12" fill="#334155">• dfine_kraken (37 คลาส)</text>
+  <text x="650" y="372" font-size="12" fill="#334155">• party (Swin+TinyLlama) &amp; pangoline</text>
+  <text x="650" y="394" font-size="11.5" fill="#b45309">🚧 เหมรังษี Direct Export อยู่ในแผน 04</text>
+
+  <line x1="892" y1="270" x2="924" y2="270" stroke="#475569" stroke-width="2.5" marker-end="url(#arr21)"/>
+
+  <!-- Stage 4 -->
+  <rect x="930" y="106" width="234" height="330" rx="14" fill="#ffffff" stroke="#b45309" stroke-width="2.5"/>
+  <rect x="930" y="106" width="234" height="52" rx="14" fill="#b45309"/>
+  <rect x="930" y="142" width="234" height="16" fill="#b45309"/>
+  <text x="1047" y="132" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">4. Archive &amp; Edition</text>
+  <text x="1047" y="150" text-anchor="middle" font-size="11.5" fill="#fef3c7">METS/ALTO v4 &amp; TEI P5</text>
+  <text x="946" y="184" font-size="13" font-weight="700" fill="#92400e">ส่งมอบคลังดิจิทัล &amp; ตีพิมพ์:</text>
+  <text x="946" y="210" font-size="12.5" font-weight="700" fill="#1e293b">METS / ALTO v4:</text>
+  <text x="946" y="230" font-size="12" fill="#475569">• พิกัดรายคำ (&lt;String&gt;) + WC</text>
+  <text x="946" y="248" font-size="12" fill="#475569">• ใช้สืบค้น Full-Text ห้องสมุด</text>
+  <text x="946" y="278" font-size="12.5" font-weight="700" fill="#1e293b">TEI P5 (Critical Edition):</text>
+  <text x="946" y="298" font-size="12" fill="#475569">• &lt;orig&gt;พะญา&lt;/orig&gt; (Diplomatic)</text>
+  <text x="946" y="316" font-size="12" fill="#475569">• &lt;reg&gt;พระยา&lt;/reg&gt; (Normalized)</text>
+  <text x="946" y="334" font-size="12" fill="#475569">• &lt;gap reason="damage"/&gt;</text>
+  <rect x="946" y="356" width="202" height="60" rx="8" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="956" y="378" font-size="11.5" font-weight="700" fill="#065f46">✅ ในเหมรังษีวันนี้:</text>
+  <text x="956" y="396" font-size="11.5" fill="#1e293b">Texts Corpus + Citation 600%</text>
+
+  <!-- Bottom Governance Strip -->
+  <rect x="36" y="464" width="1128" height="148" rx="14" fill="#0f172a"/>
+  <text x="60" y="496" font-size="16" font-weight="700" fill="#f8fafc">ชั้นกำกับคุณภาพและความน่าเชื่อถือตลอดสายงาน (Cross-Cutting Quality &amp; Governance Layer)</text>
+  <rect x="60" y="514" width="340" height="80" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="74" y="536" font-size="13" font-weight="700" fill="#38bdf8">1. IAA Dual-Blind Agreement</text>
+  <text x="74" y="556" font-size="12" fill="#e2e8f0">ผู้บันทึก 2 คนทำแยกกันบนตัวอย่าง 10%</text>
+  <text x="74" y="576" font-size="12" fill="#cbd5e1">เกณฑ์: Zone κ ≥ 0.85 และ Cross-CER ≤ 1–2%</text>
+
+  <rect x="424" y="514" width="350" height="80" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="438" y="536" font-size="13" font-weight="700" fill="#a78bfa">2. Script/Scribe-Level Split</text>
+  <text x="438" y="556" font-size="12" fill="#e2e8f0">แบ่ง Train / Val / Test แยกระดับ "ฉบับหรือหน้า"</text>
+  <text x="438" y="576" font-size="12" fill="#cbd5e1">ตรวจเช็ก Duplicate Pages แบบ MIDF &amp; Sansar</text>
+
+  <rect x="798" y="514" width="344" height="80" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="812" y="536" font-size="13" font-weight="700" fill="#34d399">3. Access Tiers &amp; PDPA</text>
+  <text x="812" y="556" font-size="12" fill="#e2e8f0">แยก Public vs Restricted vs Redacted</text>
+  <text x="812" y="576" font-size="12" fill="#cbd5e1">ห้ามส่งข้อมูลบุคคลมีชีวิตขึ้น Cloud API สาธารณะ</text>
+</svg>

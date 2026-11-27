@@ -1,116 +1,135 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="100%" height="auto" font-family="'Sarabun', 'Noto Sans Thai', 'Leelawadee UI', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
   <defs>
-    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#1e293b"/>
-    </linearGradient>
-    <filter id="sh5" x="-4%" y="-4%" width="108%" height="108%">
-      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.45"/>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1E293B" flood-opacity="0.10"/>
     </filter>
+    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+    <marker id="arrDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284C7"/>
+    </marker>
+    <marker id="arrLoop" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
   </defs>
 
-  <rect width="1200" height="720" rx="16" fill="url(#bg5)"/>
+  <rect width="1200" height="660" fill="#FAF8F3" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#hdrGrad)"/>
+  <text x="48" y="50" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF">ภาพที่ 5: แผนที่วงจรการทำงานครบวงจร 5 ระยะ — จากใบลานดิบสู่ AI ออฟไลน์ในเหมรังษี</text>
+  <text x="48" y="77" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="14" fill="#E0F2FE">บทบาทของนักอักขรวิทยา (ซ้าย) เชื่อมต่อกับห้องแล็บเทรนโมเดล (กลาง) และกลับมาช่วยนักวิจัยทำงานเร็วขึ้น (ขวา) เป็นวงล้อ Active Learning</text>
 
-  <!-- Header -->
-  <text x="600" y="42" text-anchor="middle" fill="#f8fafc" font-size="22" font-weight="bold">
-    แผนผังปฏิบัติการครบวงจร: จากการเตรียม Ground Truth สู่การเทรนโมเดลและใช้งานจริงในเหมรังษี
-  </text>
-  <text x="600" y="70" text-anchor="middle" fill="#94a3b8" font-size="14.5">
-    คู่มือภาพรวม 5 ระยะ (Step-by-Step Roadmap) สำหรับผู้เริ่มต้นวางแผนสร้าง AI อ่านอักษรขอมตั้งแต่ศูนย์
-  </text>
-
-  <!-- 5 Phases Horizontal/Grid Flow -->
-  <!-- Phase 1 -->
-  <g transform="translate(40, 95)" filter="url(#sh5)">
-    <rect width="350" height="265" rx="12" fill="#1e293b" stroke="#06b6d4" stroke-width="2"/>
-    <rect width="350" height="38" rx="12" fill="#083344"/>
-    <text x="175" y="25" text-anchor="middle" fill="#67e8f9" font-size="15.5" font-weight="bold">
-      ระยะที่ 1: สร้างพจนานุกรมคลัสเตอร์
-    </text>
-    <text x="20" y="64" fill="#fbbf24" font-size="13.5" font-weight="bold">📍 ทำที่ไหน: สคริปต์ Python (01_build_khom_charset.py)</text>
-    <text x="20" y="92" fill="#e2e8f0" font-size="13">1. นำรูปแบบการประสมอักษร ~4,000 รูปแบบของคุณ</text>
-    <text x="20" y="114" fill="#e2e8f0" font-size="13">2. รวมกับพยัญชนะเดี่ยว สระลอย ตัวเลข เครื่องหมาย</text>
-    <text x="20" y="136" fill="#e2e8f0" font-size="13">3. จัดระเบียบลำดับรหัส Unicode มาตรฐานเดียว</text>
-    <rect x="20" y="158" width="310" height="85" rx="8" fill="#0f172a" stroke="#06b6d4"/>
-    <text x="175" y="185" text-anchor="middle" fill="#22d3ee" font-size="14" font-weight="bold">📦 ผลลัพธ์ที่ได้:</text>
-    <text x="175" y="208" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="bold">ไฟล์ khom_rec_charset.json</text>
-    <text x="175" y="228" text-anchor="middle" fill="#94a3b8" font-size="12">(บรรจุคลัสเตอร์สำเร็จรูป ~5,000–6,000 ตัว)</text>
+  <!-- 5 Stage Cards along horizontal pipeline -->
+  <!-- Stage 1 -->
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(26, 126)">
+    <rect width="208" height="330" rx="14" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="2" filter="url(#shadow)"/>
+    <rect width="208" height="46" rx="14" fill="#E0F2FE"/>
+    <rect y="32" width="208" height="14" fill="#E0F2FE"/>
+    <text x="104" y="30" text-anchor="middle" font-size="15" font-weight="700" fill="#0369A1">ระยะที่ 1: เป้าหมาย 1 (เสร็จแล้ว)</text>
+    <text x="104" y="74" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">ใบลานดิบ &amp; งานวิจัยเดิม</text>
+    <rect x="14" y="92" width="180" height="220" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="24" y="116" font-size="13" font-weight="700" fill="#0369A1">สิ่งที่ทำในเหมรังษี:</text>
+    <text x="24" y="138" font-size="12.5" fill="#334155">• สแกนใบลาน / สมุดไทย /</text>
+    <text x="24" y="156" font-size="12.5" fill="#334155">  ภาพแสงเฉียง CloudRTI</text>
+    <text x="24" y="178" font-size="12.5" fill="#334155">• ตัดบรรทัดโค้ง PL-CurvSeam</text>
+    <text x="24" y="200" font-size="12.5" fill="#334155">• พิมพ์คำปริวรรตใน Parivat</text>
+    <text x="24" y="222" font-size="12.5" fill="#334155">• เก็บชิ้นส่วนอักษรจริง</text>
+    <text x="24" y="240" font-size="12.5" fill="#334155">  ด้วยระบบ Intranetr</text>
+    <rect x="24" y="262" width="160" height="36" rx="6" fill="#DBEAFE"/>
+    <text x="104" y="285" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E40AF">ข้อมูลต้นทุน .hemr</text>
   </g>
 
-  <!-- Phase 2 -->
-  <g transform="translate(425, 95)" filter="url(#sh5)">
-    <rect width="350" height="265" rx="12" fill="#1e293b" stroke="#a855f7" stroke-width="2"/>
-    <rect width="350" height="38" rx="12" fill="#3b0764"/>
-    <text x="175" y="25" text-anchor="middle" fill="#e9d5ff" font-size="15.5" font-weight="bold">
-      ระยะที่ 2: สร้างภาพสังเคราะห์ปูพื้น
-    </text>
-    <text x="20" y="64" fill="#fbbf24" font-size="13.5" font-weight="bold">📍 ทำที่ไหน: สคริปต์ Python (03_generate_synthetic.py)</text>
-    <text x="20" y="92" fill="#e2e8f0" font-size="13">1. ใช้ฟอนต์ขอม + ชิ้นส่วนอักษรตัดจากใบลานจริง</text>
-    <text x="20" y="114" fill="#e2e8f0" font-size="13">2. ประกอบร่างให้ครบทุกคลัสเตอร์ใน JSON 100%</text>
-    <text x="20" y="136" fill="#e2e8f0" font-size="13">3. วางบนพื้นผิวใบลาน/สมุดไทย + จำลองคราบและรอยจาร</text>
-    <rect x="20" y="158" width="310" height="85" rx="8" fill="#0f172a" stroke="#a855f7"/>
-    <text x="175" y="185" text-anchor="middle" fill="#c084fc" font-size="14" font-weight="bold">📦 ผลลัพธ์ที่ได้:</text>
-    <text x="175" y="208" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="bold">ภาพบรรทัดสังเคราะห์ 300,000–500,000 ภาพ</text>
-    <text x="175" y="228" text-anchor="middle" fill="#94a3b8" font-size="12">(การันตีว่าไม่มีคำซ้อนเชิงตัวใดที่โมเดลไม่เคยเห็น!)</text>
+  <line x1="236" y1="290" x2="262" y2="290" stroke="#0284C7" stroke-width="3" marker-end="url(#arrDark)"/>
+
+  <!-- Stage 2 -->
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(264, 126)">
+    <rect width="208" height="330" rx="14" fill="#FFFFFF" stroke="#10B981" stroke-width="2" filter="url(#shadow)"/>
+    <rect width="208" height="46" rx="14" fill="#DCFCE7"/>
+    <rect y="32" width="208" height="14" fill="#DCFCE7"/>
+    <text x="104" y="30" text-anchor="middle" font-size="15" font-weight="700" fill="#14532D">ระยะที่ 2: เป้าหมาย 2 (ถัดไป)</text>
+    <text x="104" y="74" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">GT Studio (เตรียมสอน)</text>
+    <rect x="14" y="92" width="180" height="220" rx="8" fill="#F0FDF4" stroke="#BBF7D0"/>
+    <text x="24" y="116" font-size="13" font-weight="700" fill="#14532D">คัดกรอง &amp; ซ่อมคุณภาพ:</text>
+    <text x="24" y="138" font-size="12.5" fill="#334155">• ซ่อมตัดภาพ Inpaint+Unwarp</text>
+    <text x="24" y="160" font-size="12.5" fill="#334155">• แปลงสัญลักษณ์ 12 กฎ</text>
+    <text x="24" y="178" font-size="12.5" fill="#334155">  (Diplomatic → Pixel Truth)</text>
+    <text x="24" y="200" font-size="12.5" fill="#334155">• แบ่งรูร้อยลาน (◯) ซ้าย-ขวา</text>
+    <text x="24" y="222" font-size="12.5" fill="#334155">• ผ่านด่าน QA 7 ข้อ +</text>
+    <text x="24" y="240" font-size="12.5" fill="#334155">  แบ่งชุด 80/10/10 ระดับผูก</text>
+    <rect x="24" y="262" width="160" height="36" rx="6" fill="#A7F3D0"/>
+    <text x="104" y="285" text-anchor="middle" font-size="12.5" font-weight="700" fill="#064E3B">ส่งออก 4 รูปแบบมาตรฐาน</text>
   </g>
 
-  <!-- Phase 3 -->
-  <g transform="translate(810, 95)" filter="url(#sh5)">
-    <rect width="350" height="265" rx="12" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
-    <rect width="350" height="38" rx="12" fill="#78350f"/>
-    <text x="175" y="25" text-anchor="middle" fill="#fef3c7" font-size="15.5" font-weight="bold">
-      ระยะที่ 3: เตรียม Ground Truth ใบลานจริง
-    </text>
-    <text x="20" y="64" fill="#fbbf24" font-size="13.5" font-weight="bold">📍 ทำที่ไหน: โปรแกรมเหมรังษี (CloudAuto + Parivat)</text>
-    <text x="20" y="92" fill="#e2e8f0" font-size="13">1. ตัดภาพบรรทัดใบลาน (เผื่อขอบบน +25%, ขอบล่าง +40%)</text>
-    <text x="20" y="114" fill="#e2e8f0" font-size="13">2. พิมพ์คำอ่านปริวรรตให้ตรงตามรูปอักษรที่เห็นในภาพ</text>
-    <text x="20" y="136" fill="#e2e8f0" font-size="13">3. เริ่มต้นเพียง 2,000–3,000 บรรทัดจริง (~500 หน้าใบลาน)</text>
-    <rect x="20" y="158" width="310" height="85" rx="8" fill="#0f172a" stroke="#f59e0b"/>
-    <text x="175" y="185" text-anchor="middle" fill="#fbbf24" font-size="14" font-weight="bold">📦 ผลลัพธ์ที่ได้:</text>
-    <text x="175" y="208" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="bold">โฟลเดอร์ images/ + ไฟล์ train_lines.tsv</text>
-    <text x="175" y="228" text-anchor="middle" fill="#94a3b8" font-size="12">(ข้อสอบจริงจากผู้เชี่ยวชาญสำหรับขัดเกลาโมเดล)</text>
+  <line x1="474" y1="290" x2="500" y2="290" stroke="#0284C7" stroke-width="3" marker-end="url(#arrDark)"/>
+
+  <!-- Stage 3 -->
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(502, 126)">
+    <rect width="208" height="330" rx="14" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2" filter="url(#shadow)"/>
+    <rect width="208" height="46" rx="14" fill="#EDE9FE"/>
+    <rect y="32" width="208" height="14" fill="#EDE9FE"/>
+    <text x="104" y="30" text-anchor="middle" font-size="15" font-weight="700" fill="#5B21B6">ระยะที่ 3: โรงงานสังเคราะห์</text>
+    <text x="104" y="74" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">จำลองใบลาน &amp; สมุดไทย</text>
+    <rect x="14" y="92" width="180" height="220" rx="8" fill="#F5F3FF" stroke="#DDD6FE"/>
+    <text x="24" y="116" font-size="13" font-weight="700" fill="#5B21B6">ผลิต 300k–1.0M บรรทัด:</text>
+    <text x="24" y="138" font-size="12.5" fill="#334155">• เติมพจนานุกรม 5,500 ก้อน</text>
+    <text x="24" y="156" font-size="12.5" fill="#334155">  ครบ 100% (≥100 ภาพ/ก้อน)</text>
+    <text x="24" y="178" font-size="12.5" fill="#334155">• ปะชิ้นส่วนจริงจาก Intranetr</text>
+    <text x="24" y="200" font-size="12.5" fill="#334155">• ดัดโค้ง CURIO + สีหมึกจริง</text>
+    <text x="24" y="222" font-size="12.5" fill="#334155">• จำลอง 5 พื้นผิวด้วย</text>
+    <text x="24" y="240" font-size="12.5" fill="#334155">  Augraphy (ดำ/ขาว/คราบ)</text>
+    <rect x="24" y="262" width="160" height="36" rx="6" fill="#DDD6FE"/>
+    <text x="104" y="285" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4C1D95">ปูพื้นแน่นก่อนเจอของจริง</text>
   </g>
 
-  <!-- Phase 4 -->
-  <g transform="translate(40, 395)" filter="url(#sh5)">
-    <rect width="540" height="285" rx="12" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
-    <rect width="540" height="38" rx="12" fill="#065f46"/>
-    <text x="270" y="25" text-anchor="middle" fill="#d1fae5" font-size="16" font-weight="bold">
-      ระยะที่ 4: การฝึกสอนโมเดล 2 ขั้นตอน (2-Stage Training บน GPU)
-    </text>
-    <text x="25" y="66" fill="#fbbf24" font-size="13.5" font-weight="bold">📍 ทำที่ไหน: คอมพิวเตอร์ที่มีการ์ดจอ NVIDIA (RTX 3060/4070 ขึ้นไป) หรือ Google Colab</text>
-    
-    <rect x="25" y="82" width="490" height="68" rx="8" fill="#0f172a" stroke="#38bdf8"/>
-    <text x="40" y="106" fill="#38bdf8" font-size="14" font-weight="bold">Stage 1 (Pre-train ด้วยภาพสังเคราะห์ 500,000 บรรทัด):</text>
-    <text x="40" y="130" fill="#cbd5e1" font-size="13">สอนโครงข่าย SVTR_LCNet (H=64) ให้จำรูปทรงคลัสเตอร์ทั้ง 5,500 ตัวได้ครบทุกช่อง</text>
+  <line x1="712" y1="290" x2="738" y2="290" stroke="#0284C7" stroke-width="3" marker-end="url(#arrDark)"/>
 
-    <rect x="25" y="160" width="490" height="68" rx="8" fill="#0f172a" stroke="#10b981"/>
-    <text x="40" y="184" fill="#34d399" font-size="14" font-weight="bold">Stage 2 (Fine-tune ด้วยใบลานจริง 80% + ภาพคำหายาก 20%):</text>
-    <text x="40" y="208" fill="#cbd5e1" font-size="13">ปรับสายตาโมเดลให้คุ้นเคยกับรอยจารจริง เสี้ยนใบลาน และลายมือคนจาร โดยไม่ลืมคำหายาก</text>
-
-    <text x="270" y="258" text-anchor="middle" fill="#fde68a" font-size="14.5" font-weight="bold">
-      🎯 ส่งออกผลลัพธ์เป็นไฟล์: khom_rec.onnx (~8–12 MB) พร้อมใช้งานทันที!
-    </text>
+  <!-- Stage 4 -->
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(740, 126)">
+    <rect width="208" height="330" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2" filter="url(#shadow)"/>
+    <rect width="208" height="46" rx="14" fill="#FEF3C7"/>
+    <rect y="32" width="208" height="14" fill="#FEF3C7"/>
+    <text x="104" y="30" text-anchor="middle" font-size="15" font-weight="700" fill="#92400E">ระยะที่ 4: ห้องแล็บเทรนโมเดล</text>
+    <text x="104" y="74" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">ฝึกสมอง AI (GPU Lab)</text>
+    <rect x="14" y="92" width="180" height="220" rx="8" fill="#FFFBEB" stroke="#FDE68A"/>
+    <text x="24" y="116" font-size="13" font-weight="700" fill="#92400E">ฝึกสอนแบบ 2 ขั้น:</text>
+    <text x="24" y="138" font-size="12.5" fill="#334155">• รอบ 1: Pretrain ภาพจำลอง</text>
+    <text x="24" y="160" font-size="12.5" fill="#334155">• รอบ 2: Fine-tune ใบลานจริง</text>
+    <text x="24" y="178" font-size="12.5" fill="#334155">  (75% จริง + 25% คำหายาก)</text>
+    <text x="24" y="200" font-size="12.5" fill="#334155">• วัดผลด้วยเมตริก gCER</text>
+    <text x="24" y="222" font-size="12.5" fill="#334155">• ย่อและตรวจจุดพินทุไม่ตก</text>
+    <text x="24" y="240" font-size="12.5" fill="#334155">• ส่งออกแพ็กคู่สำเร็จรูป</text>
+    <rect x="24" y="262" width="160" height="36" rx="6" fill="#FDE68A"/>
+    <text x="104" y="285" text-anchor="middle" font-size="12.5" font-weight="700" fill="#78350F">khom_rec.onnx (~10 MB)</text>
   </g>
 
-  <!-- Phase 5 -->
-  <g transform="translate(620, 395)" filter="url(#sh5)">
-    <rect width="540" height="285" rx="12" fill="#1e293b" stroke="#3b82f6" stroke-width="2"/>
-    <rect width="540" height="38" rx="12" fill="#1e3a8a"/>
-    <text x="270" y="25" text-anchor="middle" fill="#dbeafe" font-size="16" font-weight="bold">
-      ระยะที่ 5: นำเข้าเหมรังษี &amp; วงจร Active Learning (เก่งขึ้นเรื่อยๆ)
-    </text>
-    <text x="25" y="66" fill="#fbbf24" font-size="13.5" font-weight="bold">📍 ทำที่ไหน: โปรแกรมเหมรังษี (รันผ่าน ONNX Runtime บน CPU ไม่ต้องใช้การ์ดจอ)</text>
+  <line x1="950" y1="290" x2="976" y2="290" stroke="#0284C7" stroke-width="3" marker-end="url(#arrDark)"/>
 
-    <rect x="25" y="82" width="490" height="146" rx="8" fill="#0f172a" stroke="#3b82f6"/>
-    <text x="40" y="110" fill="#60a5fa" font-size="14" font-weight="bold">🔄 วงจรทุ่นแรงนักวิจัย 10 เท่า (Human-in-the-Loop):</text>
-    <text x="40" y="136" fill="#e2e8f0" font-size="13">1. นักวิจัยเปิดหน้าใบลานใหม่ ➔ โมเดลรุ่นที่ 1 ช่วยอ่านร่างแรกขึ้นมาให้ทันที (ถูก ~85–90%)</text>
-    <text x="40" y="160" fill="#e2e8f0" font-size="13">2. นักวิจัยเพียงแค่ตรวจทานและแก้คำที่ผิดเล็กน้อยในหน้าจอปริวรรต (ไม่ต้องพิมพ์ใหม่ทั้งหมด!)</text>
-    <text x="40" y="184" fill="#e2e8f0" font-size="13">3. ระบบบันทึกบรรทัดที่ตรวจแก้แล้วเข้าสู่คลัง Ground Truth สะสมเป็น 10,000–30,000 บรรทัด</text>
-    <text x="40" y="208" fill="#6ee7b7" font-size="13" font-weight="bold">4. นำไปเทรนอัปเกรดเป็นโมเดลรุ่นที่ 2 และ 3 ที่แม่นยำระดับผู้เชี่ยวชาญ (CER &lt; 1–2%)!</text>
-
-    <text x="270" y="258" text-anchor="middle" fill="#93c5fd" font-size="14" font-weight="bold">
-      ⚡ ความเร็วในการอ่านจริงบนคอมพิวเตอร์ทั่วไป: ~10–15 มิลลิวินาทีต่อบรรทัดใบลาน
-    </text>
+  <!-- Stage 5 -->
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(978, 126)">
+    <rect width="198" height="330" rx="14" fill="#FFFFFF" stroke="#E11D48" stroke-width="2" filter="url(#shadow)"/>
+    <rect width="198" height="46" rx="14" fill="#FFE4E6"/>
+    <rect y="32" width="198" height="14" fill="#FFE4E6"/>
+    <text x="99" y="30" text-anchor="middle" font-size="15" font-weight="700" fill="#9F1239">ระยะที่ 5: เป้าหมาย 3</text>
+    <text x="99" y="74" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">อ่านออฟไลน์ในเหมรังษี</text>
+    <rect x="12" y="92" width="174" height="220" rx="8" fill="#FFF1F2" stroke="#FECDD3"/>
+    <text x="22" y="116" font-size="13" font-weight="700" fill="#9F1239">ใช้งานบนคอมฯ ทั่วไป:</text>
+    <text x="22" y="138" font-size="12.5" fill="#334155">• อ่านหน้าละ &lt; 0.1 วินาที</text>
+    <text x="22" y="156" font-size="12.5" fill="#334155">  (ไม่ง้ออินเทอร์เน็ต/GPU)</text>
+    <text x="22" y="178" font-size="12.5" fill="#334155">• Output A อ่านตรงพิกเซล</text>
+    <text x="22" y="200" font-size="12.5" fill="#334155">• Output B แนะนำคำเมื่อ</text>
+    <text x="22" y="218" font-size="12.5" fill="#334155">  ความมั่นใจ &lt; 0.70</text>
+    <text x="22" y="240" font-size="12.5" fill="#334155">• แผนที่สีเตือนจุดควรตรวจ</text>
+    <rect x="20" y="262" width="158" height="36" rx="6" fill="#FECDD3"/>
+    <text x="99" y="285" text-anchor="middle" font-size="12.5" font-weight="700" fill="#881337">ช่วยร่างคำอ่านอัตโนมัติ</text>
   </g>
+
+  <!-- Active Learning Feedback Arc at bottom -->
+  <path d="M 1077 458 L 1077 528 Q 1077 556 1049 556 L 396 556 Q 368 556 368 528 L 368 468" fill="none" stroke="#D97706" stroke-width="3.5" stroke-dasharray="10,6" marker-end="url(#arrLoop)"/>
+  <rect x="440" y="514" width="540" height="78" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2" filter="url(#shadow)"/>
+  <text x="710" y="542" text-anchor="middle" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="15.5" font-weight="700" fill="#92400E">🔄 วงล้อ Active Learning: ยิ่งนักวิจัยตรวจแก้ โมเดลยิ่งเก่งขึ้น (ทุ่นแรง 5–10 เท่า)</text>
+  <text x="710" y="565" text-anchor="middle" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="13" fill="#475569">บรรทัดที่ AI อ่านแล้วความมั่นใจต่ำ (&lt; 0.70) จะถูกส่งกลับมาให้ผู้เชี่ยวชาญแก้ 1 คลิก</text>
+  <text x="710" y="582" text-anchor="middle" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="13" fill="#475569">กลายเป็นชุดข้อมูล Gold ใหม่ (2k–3k → 10k–15k → 30k+ บรรทัด) เพื่อฝึกสมองรุ่นถัดไป</text>
+
+  <text x="24" y="636" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="12.5" fill="#64748B">อ้างอิงรายงานฉบับเต็ม: 00_MASTER_ROADMAP_INDEX.md (§1), khom_ocr_akson_cluster_blueprint.md (§7), และ 04_HEMRANGSRI_GT_STUDIO_ARCHITECTURE_PLAN.md (§3–4)</text>
 </svg>

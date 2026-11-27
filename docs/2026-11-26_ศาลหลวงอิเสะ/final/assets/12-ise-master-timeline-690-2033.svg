@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 880" width="1240" height="880">
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C89B3C"/>
+      <stop offset="100%" stop-color="#9A7222"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9A7222"/>
+    </marker>
+    <marker id="arrowNavy" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1F3A52"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#8B261D"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 23px; font-weight: 700; fill: #1F2421; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13.5px; font-weight: 500; fill: #554D3E; }
+    .secTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 15.5px; font-weight: 700; fill: #1F2421; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12.5px; font-weight: 700; fill: #26221C; }
+    .body { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 11.8px; font-weight: 400; fill: #332E27; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 10.8px; font-weight: 400; fill: #595248; }
+    .badge { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 11.5px; font-weight: 700; fill: #FFFFFF; }
+  </style>
+
+  <rect width="1240" height="880" fill="url(#bgGrad)"/>
+  <rect x="20" y="18" width="1200" height="844" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="1200" height="72" rx="10" fill="#1F3A52"/>
+  <text x="46" y="49" class="title" style="fill:#FAF7F0;">แผนผัง 11.1: ไทม์ไลน์ประวัติศาสตร์บูรณาการ 1,343 ปี (ค.ศ. 690–2033) และ 5 มิติความยั่งยืน</text>
+  <text x="46" y="72" class="subtitle" style="fill:#E3ECF2;">คลื่น *ชิกิเน็นเซ็งงู* 63 รอบ จุดหยุดชะงักยุคกลาง การฟื้นฟู *เคโคอิน* การแยกศาสนา–รัฐ และปฏิบัติการครั้งที่ 63</text>
+
+  <!-- Central Continuous Spine -->
+  <line x1="60" y1="126" x2="1172" y2="126" stroke="#C89B3C" stroke-width="4" marker-end="url(#arrowGold)"/>
+
+  <!-- 4 Era Cards across Timeline -->
+  <!-- Era 1: Ancient (Pre-690 to 1185) -->
+  <rect x="42" y="146" width="275" height="390" rx="8" fill="#FFFFFF" stroke="#8B261D" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="42" y="146" width="275" height="34" rx="7" fill="#8B261D"/>
+  <text x="179" y="168" text-anchor="middle" class="badge">1. ยุคโบราณ (ก่อน ค.ศ. 690–1185)</text>
+  <circle cx="179" cy="126" r="9" fill="#8B261D" stroke="#FAF7F0" stroke-width="2.5"/>
+  <text x="179" y="112" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">690 / 692 — ครั้งที่ 1</text>
+
+  <text x="56" y="202" class="bodyBold">• ฐานคิด 20 ปี (19 ปีเต็ม):</text>
+  <text x="56" y="220" class="small">  โองการเท็มมุ (685)–จิโต (688)</text>
+  <text x="56" y="236" class="small">  *ซาคุตัน อุซุย* (เก็งกะเรกิ) + อายุข้าว</text>
+  <text x="56" y="252" class="small">  *โฮชิอิ* 20 ปีใน *โซโคเรียว* (Ono 2025)</text>
+  <text x="56" y="276" class="bodyBold">• สถาปนาประมวลพิธีกรรม:</text>
+  <text x="56" y="294" class="small">  747: *เบ็ตสึงู* เข้ารอบเซ็งงู</text>
+  <text x="56" y="310" class="small">  762–780: แยกวัดพุทธ *จิงงูจิ*</text>
+  <text x="56" y="326" class="small">  804: *เอ็นเรียคุกิชิกิโจ*</text>
+  <text x="56" y="342" class="small">  927: *เอ็งงิชิกิ* &amp; *ชินบุตสึคากูริ*</text>
+  <text x="56" y="366" class="bodyBold">• พลวัตอำนาจศตวรรษที่ 11:</text>
+  <text x="56" y="384" class="small">  1056–59: เอกสาร *ไซชุกุดาชิบูมิ*</text>
+  <text x="56" y="400" class="small">  1128: เลื่อน *สึจิโนะมิยะ* ป้องน้ำท่วม</text>
+  <text x="56" y="416" class="small">  ภาษี *ยาคุบุคุไม* หล่อเลี้ยงเซ็งงู</text>
+  <rect x="56" y="434" width="247" height="86" rx="5" fill="#FFF7F4" stroke="#8B261D" stroke-width="1"/>
+  <text x="68" y="454" class="bodyBold" style="fill:#8B261D;">จุดเปลี่ยนสถาบัน:</text>
+  <text x="68" y="472" class="small">ระบบกฎหมายริตสึเรียวผูกเสบียง</text>
+  <text x="68" y="488" class="small">*ชินเซ*–*คัมเบะ* กับรอบสถาปัตยกรรม</text>
+  <text x="68" y="504" class="small">ไม้ฝังดินไร้ฐานหินอย่างเป็นทางการ</text>
+
+  <!-- Era 2: Medieval (1185-1585) -->
+  <rect x="335" y="146" width="275" height="390" rx="8" fill="#FFFFFF" stroke="#6E5A3E" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="335" y="146" width="275" height="34" rx="7" fill="#6E5A3E"/>
+  <text x="472" y="168" text-anchor="middle" class="badge">2. ยุคกลาง (ค.ศ. 1185–1585)</text>
+  <circle cx="472" cy="126" r="9" fill="#6E5A3E" stroke="#FAF7F0" stroke-width="2.5"/>
+  <text x="472" y="112" text-anchor="middle" class="bodyBold" style="fill:#6E5A3E;">หยุดชะงัก 123–129 ปี $ightarrow$ ฟื้นฟู 1585</text>
+
+  <text x="349" y="202" class="bodyBold">• ชิเฮคินดัง &amp; เทววิทยาอิเสะ:</text>
+  <text x="349" y="220" class="small">  1186: พระ *โชเก็ง* จาริกอิเสะ</text>
+  <text x="349" y="236" class="small">  1210 / 1293: เบ็ตสึงู *สึคิโยมิ–คาเซะ*</text>
+  <text x="349" y="252" class="small">  *ชินโตโกบุโชะ* &amp; หลัก *ความซื่อตรง*</text>
+  <text x="349" y="276" class="bodyBold">• วิกฤตสงครามกลางเมือง:</text>
+  <text x="349" y="294" class="small">  หลัง *คันโช* 1462 (ไนกู) ภาษีพังทลาย</text>
+  <text x="349" y="310" class="small">  **เกกูหยุด 129 ปี / ไนกูหยุด 123 ปี**</text>
+  <text x="349" y="326" class="small">  สร้าง *คาริเด็ง* ชั่วคราวประคองบูชา</text>
+  <text x="349" y="350" class="bodyBold">• ปฏิบัติการ *เคโคอิน* (Kanjin):</text>
+  <text x="349" y="368" class="small">  แม่ชี *เซย์จุน*: ฟื้น **เกกู ค.ศ. 1563**</text>
+  <text x="349" y="384" class="small">  แม่ชี *ชูโย*: ฟื้น **ไนกู–เกกู 1585**</text>
+  <text x="349" y="400" class="small">  เงินบริจาคโนบุนางะ–ฮิเดโยชิ–ชิมาซึ</text>
+  <rect x="349" y="434" width="247" height="86" rx="5" fill="#F9F5EE" stroke="#6E5A3E" stroke-width="1"/>
+  <text x="361" y="454" class="bodyBold" style="fill:#6E5A3E;">นวัตกรรมเชิงโครงสร้าง:</text>
+  <text x="361" y="472" class="small">ปี ค.ศ. 1585 กำหนดงบ *ซาคุโชะ*</text>
+  <text x="361" y="488" class="small">3,000 คังมน และริเริ่มเหมาค่าแรง–</text>
+  <text x="361" y="504" class="small">วัสดุในอาคารรองเป็นครั้งแรก</text>
+
+  <!-- Era 3: Edo & Modern State (1603-1945) -->
+  <rect x="628" y="146" width="275" height="390" rx="8" fill="#FFFFFF" stroke="#2D5A3C" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="628" y="146" width="275" height="34" rx="7" fill="#2D5A3C"/>
+  <text x="765" y="168" text-anchor="middle" class="badge">3. เอโดะสู่รัฐสมัยใหม่ (1603–1945)</text>
+  <circle cx="765" cy="126" r="9" fill="#2D5A3C" stroke="#FAF7F0" stroke-width="2.5"/>
+  <text x="765" y="112" text-anchor="middle" class="bodyBold" style="fill:#2D5A3C;">89% ครัวเรือน &amp; รัฐเมจิ</text>
+
+  <text x="642" y="202" class="bodyBold">• ยุคทอง *ออนชิ* &amp; อุจิ–ยามาดะ:</text>
+  <text x="642" y="220" class="small">  1603: *ชูอินโจ* โทคุงาวะ; 1629: 20 ปีเต็ม</text>
+  <text x="642" y="236" class="small">  *ออนชิ* คุมศรัทธา 4.21 ล้านครัวเรือน (89%)</text>
+  <text x="642" y="252" class="small">  คลื่น *โอคาเงะไมริ* (1705, 1771, 1830)</text>
+  <text x="642" y="276" class="bodyBold">• การปฏิรูปเมจิ (1868–1872):</text>
+  <text x="642" y="294" class="small">  1868–69: *วาตาไรฟุ* ยุบวัด 183/259 แห่ง</text>
+  <text x="642" y="310" class="small">  1871–72: เลิก *ออนชิ–สืบสกุล*, ตั้ง</text>
+  <text x="642" y="326" class="small">  *โซจิงงูชิโจ* &amp; *นีนานเมไซ*, *จิงงูไทมะ*</text>
+  <text x="642" y="350" class="bodyBold">• ชินโตแห่งรัฐ &amp; ยุทธศาสตร์ป่า:</text>
+  <text x="642" y="368" class="small">  1904: จักรพรรดิเมจิคงเสาฝังดินไร้คอนกรีต</text>
+  <text x="642" y="384" class="small">  1907: *จิงงูบุงโกะ*; 1923: แผนป่า 200 ปี</text>
+  <text x="642" y="400" class="small">  วาทกรรม *จินจะฮิชูเกียวรง* ถึง ค.ศ. 1945</text>
+  <rect x="642" y="434" width="247" height="86" rx="5" fill="#F2F7F4" stroke="#2D5A3C" stroke-width="1"/>
+  <text x="654" y="454" class="bodyBold" style="fill:#2D5A3C;">มรดกเปลี่ยนผ่าน:</text>
+  <text x="654" y="472" class="small">เปลี่ยนจากศรัทธาเครือข่ายชุมชน</text>
+  <text x="654" y="488" class="small">*ออนชิ* สู่ระบบบริหารรวมศูนย์และ</text>
+  <text x="654" y="504" class="small">การสร้างป่า *คีวอิกิริน* ระยะ 2 ศตวรรษ</text>
+
+  <!-- Era 4: Postwar to 63rd Sengu (1945-2033) -->
+  <rect x="921" y="146" width="275" height="390" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="921" y="146" width="275" height="34" rx="7" fill="#1F3A52"/>
+  <text x="1058" y="168" text-anchor="middle" class="badge">4. หลังสงครามสู่ครั้งที่ 63 (1945–2033)</text>
+  <circle cx="1058" cy="126" r="9" fill="#1F3A52" stroke="#FAF7F0" stroke-width="2.5"/>
+  <text x="1058" y="112" text-anchor="middle" class="bodyBold" style="fill:#1F3A52;">1953 (59) $ightarrow$ 2013 (62) $ightarrow$ 2033 (63)</text>
+
+  <text x="935" y="202" class="bodyBold">• สถานะใหม่ &amp; โคคุมิ่งเซ็งงู:</text>
+  <text x="935" y="220" class="small">  1945: คำสั่งชินโต; นิติบุคคลศาสนา</text>
+  <text x="935" y="236" class="small">  1953: ครั้งที่ 59 (ทุนบริจาคปวงชน)</text>
+  <text x="935" y="252" class="small">  1957: ข้อตกลงภาษี; 1965+: ปีใหม่อิเสะ</text>
+  <text x="935" y="276" class="bodyBold">• ครั้งที่ 62 (2013) &amp; นัยการเมือง:</text>
+  <text x="935" y="294" class="small">  ใช้ไม้สางระยะ *คีวอิกิริน* รอบ ~700 ปี</text>
+  <text x="935" y="310" class="small">  นายกฯ อาเบะร่วมพิธี 2013; G7 ปี 2016</text>
+  <text x="935" y="326" class="small">  วาทกรรม *จากความทรงจำสู่เทพปกรณัม*</text>
+  <text x="935" y="350" class="bodyBold">• ปฏิบัติการครั้งที่ 63 (2025–2033):</text>
+  <text x="935" y="368" class="small">  2025: *ยามางูจิ–มิโซมะฮาจิเมะไซ*</text>
+  <text x="935" y="384" class="small">  2026: *โกะไนโดคิง* (19 พ.ย.) &amp; *โอคิฮิกิ*</text>
+  <text x="935" y="400" class="small">  2029: *อุจิบาชิ*; **ต.ค. 2033: *เซ็นเงียว***</text>
+  <rect x="935" y="434" width="247" height="86" rx="5" fill="#F4F7FA" stroke="#1F3A52" stroke-width="1"/>
+  <text x="947" y="454" class="bodyBold" style="fill:#1F3A52;">มาตราส่วนครั้งที่ 63:</text>
+  <text x="947" y="472" class="small">พิธี 33 วาระ (ซุง ~8,500 ลบ.ม., ช่าง</text>
+  <text x="947" y="488" class="small">*มิยาดาอิกุ* ~150 คน) ต่อด้วย *เบ็ตสึงู*</text>
+  <text x="947" y="504" class="small">ในปี 2034 และผู้สักการะ &gt;7 ล้านคน/ปี</text>
+
+  <!-- Grand Synthesis Strip: 5 Dimensions -->
+  <rect x="42" y="556" width="1154" height="284" rx="8" fill="#FFFFFF" stroke="#C89B3C" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="556" width="1154" height="34" rx="7" fill="url(#goldGrad)"/>
+  <text x="619" y="578" text-anchor="middle" class="boxTitle">บทสังเคราะห์องค์รวม (Grand Synthesis): ห้ามิติแห่งความยั่งยืนของศาลหลวงอิเสะในฐานะระบบนิเวศวัฒนธรรมมีชีวิต</text>
+
+  <!-- 5 Pillars -->
+  <rect x="58" y="606" width="212" height="214" rx="6" fill="#F2F7F4" stroke="#2D5A3C" stroke-width="1.3"/>
+  <text x="164" y="628" text-anchor="middle" class="bodyBold" style="fill:#2D5A3C;">1. ป่าและระบบนิเวศ</text>
+  <text x="70" y="650" class="small">• *คีวอิกิริน* ~5,500 ha</text>
+  <text x="70" y="668" class="small">  (1/4 ของเมืองอิเสะ)</text>
+  <text x="70" y="688" class="small">• แผนป่า 200 ปี (ค.ศ. 1923)</text>
+  <text x="70" y="706" class="small">• ต้นน้ำอิซุซุ + พืช 850 ชนิด</text>
+  <text x="70" y="726" class="small">• เสา *ชิน โนะ มิฮาชิระ*</text>
+  <text x="70" y="746" class="small">• วนศาสตร์เพื่อ *โทโควากะ*</text>
+  <text x="70" y="790" class="bodyBold" style="fill:#2D5A3C;">ฐานชีวภาพนิรันดร์</text>
+
+  <rect x="285" y="606" width="212" height="214" rx="6" fill="#FFF7F4" stroke="#8B261D" stroke-width="1.3"/>
+  <text x="391" y="628" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">2. สถาปัตยกรรมและช่าง</text>
+  <text x="297" y="650" class="small">• *ยุยอิตสึ ชินเม-ซึคุริ*</text>
+  <text x="297" y="668" class="small">• *โฮตตาเตะบาชิระ* ไร้โลหะ</text>
+  <text x="297" y="688" class="small">• ถ่ายทอดฝีมือ *มิยาดาอิกุ*</text>
+  <text x="297" y="706" class="small">  ข้าม 3 ชั่วอายุช่างทุก 20 ปี</text>
+  <text x="297" y="726" class="small">• *ชินโป* 714 ชนิด 1,576 ชิ้น</text>
+  <text x="297" y="746" class="small">  (อายุใช้เวียน 40 ปี)</text>
+  <text x="297" y="790" class="bodyBold" style="fill:#8B261D;">สถาปัตยกรรมที่ไม่เสื่อมสลาย</text>
+
+  <rect x="512" y="606" width="212" height="214" rx="6" fill="#FAF5EA" stroke="#C89B3C" stroke-width="1.3"/>
+  <text x="618" y="628" text-anchor="middle" class="bodyBold" style="fill:#8B651A;">3. อาหารและนิเวศพึ่งตน</text>
+  <text x="524" y="650" class="small">• 7 พื้นที่ผลิต *โกะเรียวจิ*</text>
+  <text x="524" y="668" class="small">• นา *ชินเด็น*, เกลือ *มิชิโอะ*</text>
+  <text x="524" y="688" class="small">• สวน *มิโซโนะ* ~50 ชนิด</text>
+  <text x="524" y="706" class="small">• ภาชนะดินเผา ~60,000 ชิ้น</text>
+  <text x="524" y="726" class="small">• ถวายวันละ 2 มื้อ 365 วัน</text>
+  <text x="524" y="746" class="small">  ต่อเนื่องใน *มิเคเด็น* 1,500 ปี</text>
+  <text x="524" y="790" class="bodyBold" style="fill:#8B651A;">เศรษฐกิจบูชาไร้พึ่งพิง</text>
+
+  <rect x="739" y="606" width="212" height="214" rx="6" fill="#F4F7FA" stroke="#1F3A52" stroke-width="1.3"/>
+  <text x="845" y="628" text-anchor="middle" class="bodyBold" style="fill:#1F3A52;">4. คัมภีร์และความทรงจำ</text>
+  <text x="751" y="650" class="small">• *กิชิกิโจ* (804), *เอ็งงิชิกิ* (927)</text>
+  <text x="751" y="668" class="small">• *โกบุโชะ* &amp; เทววิทยาวาตาไร</text>
+  <text x="751" y="688" class="small">• เอกสาร *ไซชุ–กูจิ* &amp; *ออนชิ*</text>
+  <text x="751" y="706" class="small">• หอสมุด *จิงงูบุงโกะ* (1907)</text>
+  <text x="751" y="726" class="small">  กว่า 310,000 รายการ (11 หมวด)</text>
+  <text x="751" y="746" class="small">• สอบทานแบบและพิธีกรรม</text>
+  <text x="751" y="790" class="bodyBold" style="fill:#1F3A52;">คลังรหัสพันธุกรรมพิธีกรรม</text>
+
+  <rect x="966" y="606" width="212" height="214" rx="6" fill="#F9F5EE" stroke="#6E5A3E" stroke-width="1.3"/>
+  <text x="1072" y="628" text-anchor="middle" class="bodyBold" style="fill:#6E5A3E;">5. ชุมชนและชาติ</text>
+  <text x="978" y="650" class="small">• เมือง *อุจิ–ยามาดะ* &amp; *ชินเรียว*</text>
+  <text x="978" y="668" class="small">• ประเพณี *โอคิฮิกิ* &amp; *ชิราอิชิ*</text>
+  <text x="978" y="688" class="small">• *อิเสะโค* สู่ *จิงงูไทมะ*</text>
+  <text x="978" y="706" class="small">• *โคคุมิ่งเซ็งงู* ขับเคลื่อนทุน</text>
+  <text x="978" y="726" class="small">• ราชสำนัก &amp; รัฐธรรมนูญ</text>
+  <text x="978" y="746" class="small">  ค.ศ. 1947 (จุดตัดร่วมสมัย)</text>
+  <text x="978" y="790" class="bodyBold" style="fill:#6E5A3E;">ฉันทามติทางวัฒนธรรมที่มีชีวิต</text>
+</svg>

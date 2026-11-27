@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620">
+  <defs>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1E293B" flood-opacity="0.10"/>
+    </filter>
+    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#78350F"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+    <linearGradient id="palmStrip" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E7CFA3"/>
+      <stop offset="50%" stop-color="#F5E6C8"/>
+      <stop offset="100%" stop-color="#DFC496"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="620" fill="#FAF8F3" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#hdrGrad)"/>
+  <text x="48" y="50" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF">ภาพที่ 11: การจัดการรูร้อยสายสนอง (◯) บนใบลาน — ตัดแบ่งซ้าย-ขวา vs เชื่อมข้ามรู</text>
+  <text x="48" y="77" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="14" fill="#FEF3C7">เหตุใดรูร้อยสายสนองกลางใบลานจึงทำลายการอ่าน 1 มิติ และวิธีแบ่งบรรทัดซ้าย-ขวาที่แนะนำในเหมรังษี GT Studio</text>
+
+  <!-- Simulated Full Palm Leaf Page at Top -->
+  <rect x="24" y="112" width="1152" height="190" rx="14" fill="#FFFFFF" stroke="#D6D3D1" filter="url(#shadow)"/>
+  <text x="46" y="142" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="15.5" font-weight="700" fill="#0F172A">สภาพจริงบนหน้าใบลาน (รูร้อยเชือกมักคั่นกลางบรรทัดที่ 2 และ 3 พร้อมกรอบประดับ)</text>
+
+  <g transform="translate(56, 158)">
+    <!-- Leaf shape -->
+    <rect x="0" y="0" width="1088" height="124" rx="56" fill="url(#palmStrip)" stroke="#B45309" stroke-width="2"/>
+    <!-- Left & Right Binding Holes -->
+    <circle cx="340" cy="62" r="24" fill="#FAF8F3" stroke="#92400E" stroke-width="2.5"/>
+    <rect x="306" y="30" width="68" height="64" rx="8" fill="none" stroke="#B45309" stroke-dasharray="4,2"/>
+    <circle cx="748" cy="62" r="24" fill="#FAF8F3" stroke="#92400E" stroke-width="2.5"/>
+    <rect x="714" y="30" width="68" height="64" rx="8" fill="none" stroke="#B45309" stroke-dasharray="4,2"/>
+
+    <!-- Lines of Khom text -->
+    <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="16" font-weight="700" fill="#1C1917">
+      <text x="80" y="34">บรรทัด 1 (เต็มยาว): ๏ นโม ตสฺส ภควโต อรหโต สมฺมาสมฺพุทฺธสฺส ฯ อิติปิ โส ภควา อรหํ สมฺมาสมฺพุทฺโธ</text>
+      <text x="80" y="68">บรรทัด 2 (ติดรู): วิชฺชาจรณ</text>
+      <text x="394" y="68">สมฺปนฺโน สุคโต โลกวิทู</text>
+      <text x="794" y="68">อนุตฺตโร ปุริสทมฺม</text>
+      <text x="80" y="102">บรรทัด 3 (ติดรู): สารภิ สตฺถา</text>
+      <text x="394" y="102">เทวมนุสฺสานํ พุทฺโธ ภควาติ ฯ</text>
+      <text x="794" y="102">สฺวากฺขาโต ภควตา</text>
+    </g>
+  </g>
+
+  <!-- Bottom 3 Cards: Problem vs Policy 1 Split vs Policy 2 Puspika -->
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(24, 320)">
+    <!-- Problem -->
+    <rect x="0" y="0" width="368" height="254" rx="14" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.8" filter="url(#shadow)"/>
+    <rect x="0" y="0" width="368" height="42" rx="14" fill="#FEE2E2"/>
+    <rect x="0" y="28" width="368" height="14" fill="#FEE2E2"/>
+    <text x="184" y="27" text-anchor="middle" font-size="15.5" font-weight="700" fill="#991B1B">❌ ถ้าป้อนทั้งเส้นพร้อมรู ◯ เข้า AI ตรงๆ</text>
+    <text x="18" y="70" font-size="13.5" font-weight="700" fill="#0F172A">เกิดอะไรขึ้นกับตัวอ่าน 1 มิติ?</text>
+    <text x="18" y="96" font-size="12.5" fill="#475569">1. กรอบลายดอกไม้รอบรูร้อยเชือก (Puṣpikā)</text>
+    <text x="18" y="114" font-size="12.5" fill="#475569">   หน้าตาคล้ายอักษรขอม ทำให้ AI อ่านมั่ว</text>
+    <text x="18" y="140" font-size="12.5" fill="#475569">2. ช่องว่างใหญ่กลางรูร้อยลานทำให้ตัวจัดคู่</text>
+    <text x="18" y="158" font-size="12.5" fill="#475569">   คำอ่าน (Forced Alignment) เลื่อนสลับข้าง</text>
+    <rect x="18" y="182" width="332" height="54" rx="8" fill="#FEF2F2" stroke="#FECACA"/>
+    <text x="184" y="204" text-anchor="middle" font-size="12.5" font-weight="700" fill="#B91C1C">ผลเสีย: คำอ่านครึ่งหลังหาย หรือสลับตำแหน่ง</text>
+    <text x="184" y="224" text-anchor="middle" font-size="12" fill="#7F1D1D">ระหว่างซีกซ้ายและซีกขวาของรูร้อยลาน</text>
+
+    <!-- Primary Solution: Split -->
+    <rect x="392" y="0" width="368" height="254" rx="14" fill="#FFFFFF" stroke="#10B981" stroke-width="2.5" filter="url(#shadow)"/>
+    <rect x="392" y="0" width="368" height="42" rx="14" fill="#DCFCE7"/>
+    <rect x="392" y="28" width="368" height="14" fill="#DCFCE7"/>
+    <text x="576" y="27" text-anchor="middle" font-size="15.5" font-weight="700" fill="#14532D">✅ นโยบายหลัก: แบ่งซ้าย-ขวา (Split)</text>
+    <text x="410" y="70" font-size="13.5" font-weight="700" fill="#065F46">กดปุ่ม "Split at Binding Hole (◯)" หรือคีย์ [S]:</text>
+    <rect x="410" y="84" width="136" height="48" rx="6" fill="#F5E6C8" stroke="#059669" stroke-width="2"/>
+    <text x="478" y="114" text-anchor="middle" font-size="13" font-weight="700" fill="#065F46">ส่วนซ้าย: วิชฺชาจรณ</text>
+    <text x="576" y="114" text-anchor="middle" font-size="16" font-weight="700" fill="#DC2626">◯</text>
+    <rect x="606" y="84" width="136" height="48" rx="6" fill="#F5E6C8" stroke="#059669" stroke-width="2"/>
+    <text x="674" y="114" text-anchor="middle" font-size="13" font-weight="700" fill="#065F46">ส่วนขวา: สมฺปนฺโน...</text>
+    <text x="410" y="158" font-size="12.5" fill="#334155">• ตัดภาพและข้อความหน้า-หลัง ◯ แยกออกจากกัน</text>
+    <text x="410" y="178" font-size="12.5" fill="#334155">• ไม่มีสัญลักษณ์ ◯ ปนในข้อความสอน AI</text>
+    <rect x="410" y="192" width="332" height="44" rx="8" fill="#ECFDF5" stroke="#86EFAC"/>
+    <text x="576" y="219" text-anchor="middle" font-size="12.5" font-weight="700" fill="#047857">แนะนำ 100% สำหรับ Phase 1–2 (ภาพสะอาดมาก!)</text>
+
+    <!-- Secondary Option: Puspika Bridging -->
+    <rect x="784" y="0" width="368" height="254" rx="14" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.8" filter="url(#shadow)"/>
+    <rect x="784" y="0" width="368" height="42" rx="14" fill="#DBEAFE"/>
+    <rect x="784" y="28" width="368" height="14" fill="#DBEAFE"/>
+    <text x="968" y="27" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1E3A8A">💡 นโยบายเสริม: Puṣpikā Bridging</text>
+    <text x="802" y="70" font-size="13.5" font-weight="700" fill="#1E40AF">แนวทางจาก devanagari-manuscript-ocr:</text>
+    <text x="802" y="96" font-size="12.5" fill="#475569">1. ใช้เฉพาะกรณีรูแคบ หรือวิจัยเปรียบเทียบ</text>
+    <text x="802" y="114" font-size="12.5" fill="#475569">   และต้องการเชื่อมซีกซ้าย-ขวาเป็นบรรทัดเดียว</text>
+    <text x="802" y="140" font-size="12.5" fill="#475569">2. ต้องลงทะเบียน "◯" เป็นสัญลักษณ์เดี่ยว</text>
+    <text x="802" y="158" font-size="12.5" fill="#475569">   ใน khom_rec_charset.json (holePolicy: token)</text>
+    <rect x="802" y="182" width="332" height="54" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="968" y="204" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E40AF">ในไฟล์อนุรักษ์ PAGE-XML 2019</text>
+    <text x="968" y="224" text-anchor="middle" font-size="12" fill="#334155">สามารถระบุโซน BindingHole ไว้แยกต่างหากได้</text>
+  </g>
+
+  <text x="24" y="598" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="12.5" fill="#64748B">อ้างอิงรายงานฉบับเต็ม: 02_KHOM_GROUND_TRUTH_PREPARATION_STANDARD.md (§4.3) และ 01_2026_OCR_HTR_STATE_OF_THE_ART_SURVEY.md (§4.2)</text>
+</svg>

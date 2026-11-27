@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="100%" height="100%" font-family="'Noto Sans Thai', 'Sarabun', sans-serif">
+  <rect width="900" height="620" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="450" y="48" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">บันทึกข้อความราชการจำลอง (Synthetic Zero-PDPA Notice)</text>
+  <text x="450" y="72" text-anchor="middle" font-size="13" fill="#64748b">ตัวอย่างปลอดข้อมูลส่วนบุคคลจริง สำหรับฝึกตรวจเช็ก PDPA และการอ่านตาราง</text>
+  <line x1="60" y1="88" x2="840" y2="88" stroke="#0f172a" stroke-width="1.5"/>
+
+  <text x="70" y="122" font-size="15" font-weight="700" fill="#0f172a">ส่วนราชการ:</text>
+  <text x="190" y="122" font-size="15" fill="#1e293b">ฝ่ายอนุรักษ์เอกสารดิจิทัล มหาวิทยาลัยตัวอย่าง (เอกสารจำลองฝึกหัด)</text>
+  <text x="70" y="150" font-size="15" font-weight="700" fill="#0f172a">ที่:</text>
+  <text x="190" y="150" font-size="15" fill="#1e293b">มต ๐๐๐๐/๒๕๖๙   |   วันที่ ๒๕ พฤศจิกายน ๒๕๖๙</text>
+
+  <!-- Synthetic PII Box to detect & redact in Lab 02 -->
+  <rect x="65" y="176" width="770" height="110" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="82" y="202" font-size="14" font-weight="700" fill="#92400e">ข้อมูลผู้ขออนุมัติสมมติ (จุดฝึกทำ Redaction Mask ตามหลัก PDPA):</text>
+  <text x="82" y="228" font-size="14.5" fill="#1e293b">ชื่อผู้ขอเบิกสมมติ: นายตัวอย่าง ทดสอบระบบ   เลขประจำตัวประชาชน: 0-0000-00000-00-0</text>
+  <text x="82" y="252" font-size="14.5" fill="#1e293b">บัญชีธนาคารจำลอง: 000-0-00000-0   เบอร์ติดต่อจำลอง: 080-000-0000</text>
+  <text x="82" y="274" font-size="13" fill="#b45309">(ความเสี่ยงหากเป็นเอกสารจริง: ห้ามอัปโหลดขึ้น Cloud OCR โดยยังไม่คาดแถบดำ!)</text>
+
+  <!-- Budget Table with Rowspan/Colspan -->
+  <text x="70" y="322" font-size="16" font-weight="700" fill="#0f172a">ตารางงบประมาณอนุรักษ์คัมภีร์ประจำปี พ.ศ. ๒๔๙๖ (จำลองทดสอบเลข ๙ กับ Merged Cells):</text>
+  <rect x="70" y="338" width="760" height="190" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="70" y1="380" x2="830" y2="380" stroke="#0f172a"/>
+  <line x1="70" y1="422" x2="830" y2="422" stroke="#0f172a"/>
+  <line x1="280" y1="338" x2="280" y2="528" stroke="#0f172a"/>
+  <line x1="560" y1="338" x2="560" y2="528" stroke="#0f172a"/>
+  <line x1="280" y1="474" x2="830" y2="474" stroke="#0f172a"/>
+
+  <text x="175" y="365" text-anchor="middle" font-size="14" font-weight="700">หมวดงาน</text>
+  <text x="420" y="365" text-anchor="middle" font-size="14" font-weight="700">รายการค่าใช้จ่าย</text>
+  <text x="695" y="365" text-anchor="middle" font-size="14" font-weight="700">งบประมาณ (บาท)</text>
+
+  <text x="175" y="407" text-anchor="middle" font-size="14">หมวด ๑: สแกน</text>
+  <text x="420" y="407" text-anchor="middle" font-size="14">ถ่ายภาพใบลาน 600 PPI</text>
+  <text x="695" y="407" text-anchor="middle" font-size="14">9,500.00</text>
+
+  <text x="175" y="482" text-anchor="middle" font-size="14">หมวด ๒: ถอดความ</text>
+  <text x="175" y="502" text-anchor="middle" font-size="12" fill="#475569">(rowspan=&quot;2&quot;)</text>
+  <text x="420" y="454" text-anchor="middle" font-size="14">ตรวจเทียบ IAA 2 ผู้เชี่ยวชาญ</text>
+  <text x="695" y="454" text-anchor="middle" font-size="14">12,900.00</text>
+  <text x="420" y="506" text-anchor="middle" font-size="14">จัดทำ PAGE-XML มาตรฐาน</text>
+  <text x="695" y="506" text-anchor="middle" font-size="14">8,250.00</text>
+
+  <!-- Stamp Simulation -->
+  <circle cx="740" cy="566" r="34" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="4,2"/>
+  <text x="740" y="570" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">ตราจำลอง</text>
+  <text x="70" y="572" font-size="13" fill="#475569">หมายเหตุ: เลขไทยทดสอบ "พ.ศ. ๒๔๙๖ / มาตรา ๙๕" (ห้ามอ่าน ๙ เป็น ๕!)</text>
+</svg>

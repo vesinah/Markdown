@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowNavy" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1F3A52"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 21px; font-weight: 700; fill: #FAF7F0; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 500; fill: #D9EAE0; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 700; fill: #26221C; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 10.6px; font-weight: 400; fill: #595248; }
+  </style>
+
+  <rect width="1200" height="840" fill="url(#bgGrad)"/>
+  <rect x="20" y="18" width="1160" height="804" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="1160" height="70" rx="10" fill="#2D5A3C"/>
+  <text x="46" y="48" class="title">แผนผัง 6.2: ปฐพีวิทยานา จิงงูชินเด็น, พันธุศาสตร์ข้าว อิเสะฮิคาริ (Hd16), และเกลือ คาตาจิโอะ 4 ขั้นตอน</text>
+  <text x="46" y="70" class="subtitle">จากดินกเลย์คุสุเบะ–ฟุตามิ (Taniyama 2015) และยีนออกรวงช้า Hd16 (Tomita 2021) สู่โรงเกลือเสา มุนาโมจิบาชิระ (Inoue 1976) และสายส่งทะเล</text>
+
+  <!-- Left Half: Rice Agriculture & Isehikari Genetics (ch06_sec03) -->
+  <rect x="42" y="106" width="546" height="682" rx="8" fill="#FFFFFF" stroke="#2D5A3C" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="106" width="546" height="34" rx="7" fill="#2D5A3C"/>
+  <text x="315" y="128" text-anchor="middle" class="boxTitle">1. นา จิงงูชินเด็น &amp; ชีววิทยา–อณูพันธุศาสตร์พันธุ์ข้าว อิเสะฮิคาริ</text>
+
+  <!-- Soil Comparison -->
+  <rect x="62" y="156" width="506" height="148" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="76" y="176" class="bodyBold" style="fill:#2D5A3C;">ปฐพีวิทยาเปรียบเทียบ &amp; 3 พิธีเกษตรกรรม (Taniyama 2015):</text>
+  <text x="76" y="196" class="bodyBold">• จิงงูชินเด็น (ตำบลคุสุเบะ ~3 ha): ดินเลนกเลย์เนื้อละเอียดจัด (ไซริวเคียวกูไรโด)</text>
+  <text x="76" y="213" class="small">  ปลูกข้าวเจ้า–เหนียว &gt;10 พันธุ์; คุ้มครองโดย 3 ศาลผู้พิทักษ์ (โอทสึจิมิโอยะ, ทสึจิโนะมิยะ, อาเอโดะฮาชิฮิเมะ)</text>
+  <text x="76" y="230" class="small">  ปฏิทิน 3 วาระ: เกชุไซ (เม.ย. หว่าน) → โอตาอูเอะชิกิ (พ.ค. ดำนา) → นุคิโบไซ (ก.ย. ดึงรวง)</text>
+  <text x="76" y="249" class="bodyBold" style="fill:#9A7222;">• จิงงูมิโซโนะ (ฟุตามิ ~2 ha, ตั้ง 1898): ดินกเลย์เนื้อหยาบปานกลาง (ชูโซริวเคียวกูไรโด)</text>
+  <text x="76" y="266" class="small">  ระบายน้ำ–ถ่ายเทอากาศดีกว่าจึงปลูกผักผลไม้ ~50–100 ชนิด (รายงาน Taniyama ~70 ชนิด); พิธี มิโซโนะไซ มี.ค.</text>
+  <text x="76" y="283" class="small">• อิซาวะโนะมิยะ (ชิมะ): เชื่อมเขต มิเค็ตสึคุนิ &amp; ฮายานิเอะ (บันทึก อิซาเบะ โนะ โอมิตะ รอหน้า 2 เพิ่มเติม)</text>
+
+  <!-- Ueda 2009 Physiology -->
+  <rect x="62" y="318" width="506" height="122" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="76" y="338" class="bodyBold" style="fill:#1F3A52;">สรีรวิทยาความเสถียรของ อิเสะฮิคาริ (พบ 1989 — Ueda et al. 2009):</text>
+  <text x="76" y="357" class="small">• ทดสอบข้าวพันธุ์บริสุทธิ์ 48 พันธุ์ (ปลูกซ้ำ 10 พันธุ์ 4 ฤดู ปี 2004–2005)</text>
+  <text x="76" y="374" class="small">• พันธุ์กลายพบใน ชินเด็น ปี 1989 (ยังไม่ขึ้นทะเบียนพันธุ์): ลำต้นหนาทนล้ม; พบ N=17 ใบ 53 ต้น vs N+1=18 ใบ 5 ต้น</text>
+  <text x="76" y="391" class="bodyBold" style="fill:#1F3A52;">• ค่าสัมบูรณ์ดัชนีความโน้มเอียง &gt;= 0.6 ทุกฤดู (-0.83, -0.92, -0.93, +0.93)</text>
+  <text x="76" y="408" class="small">  เป็น 1 ใน 4 พันธุ์ (ร่วม อากิฮิคาริ, นิปปงบาเระ, ฮิโนะฮิคาริ) ที่ประชากร &gt;80% คงรูปแบบเจริญเติบโตเดียว</text>
+  <text x="76" y="425" class="small">  (หมายเหตุ: เมล็ดทดลองสึคุบะขยายพันธุ์จากยามางุจิ มิใช่นาคุสุเบะโดยตรง)</text>
+
+  <!-- Kagohashi 2019 Cooking & Texture -->
+  <rect x="62" y="454" width="506" height="110" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="76" y="473" class="bodyBold" style="fill:#9A7222;">วิทยาศาสตร์การหุงต้ม &amp; เนื้อสัมผัส (Kagohashi 2019):</text>
+  <text x="76" y="491" class="small">• ทดสอบข้าวปลอดสารจากมัตสึเอะ (แช่น้ำ 1.38 เท่า 25°C นาน 1.5 ชม.; วัด 20 เมล็ด + SEM):</text>
+  <text x="76" y="507" class="small">  ขนาดเมล็ดสุก: ยาว 8.74 ± 0.76 มม. | กว้าง 3.52 ± 0.18 มม. | หนา 2.19 ± 0.09 มม.</text>
+  <text x="76" y="524" class="bodyBold" style="fill:#8B261D;">• ทดสอบอัด 90% ด้วย TENSIPRESSER (30 เมล็ด): ความเกาะติด &amp; ความเหนียว</text>
+  <text x="76" y="540" class="bodyBold" style="fill:#8B261D;">  สูงกว่า โคชิฮิคาริ อย่างมีนัยสำคัญ (p &lt; 0.05)</text>
+  <text x="76" y="556" class="small">  (รายงานแยกแยะข้อต่างในผลทดลองอย่างชัดเจนแม้บทคัดย่อสรุปแบบคลุมเครือ)</text>
+
+  <!-- Tomita 2021 Genomics -->
+  <rect x="62" y="574" width="506" height="196" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.4"/>
+  <text x="76" y="594" class="bodyBold" style="fill:#8B261D;">อณูพันธุศาสตร์ยีน Hd16 สู่การรับมือโลกร้อน–ไต้ฝุ่น (Tomita 2021):</text>
+  <text x="76" y="613" class="small">• ผสมกลับ อิเสะฮิคาริ × โคชิฮิคาริ ถึงรุ่น BC6F2 + ถอดรหัสจีโนม NGS ทั้งหมด</text>
+  <text x="76" y="630" class="small">• โครโมโซมคู่ที่ 3 ช่วง 33.0–34.3 Mb (ส่วนอื่นถูกแทนที่ด้วย โคชิฮิคาริ ทั้งหมด):</text>
+
+  <!-- Chromosome schematic bar -->
+  <rect x="82" y="646" width="464" height="24" rx="4" fill="#E3D7C3" stroke="#9A7222" stroke-width="1"/>
+  <rect x="276" y="646" width="96" height="24" rx="2" fill="#8B261D"/>
+  <text x="324" y="662" text-anchor="middle" class="boxTitle" style="font-size:11px;">33.0–34.3 Mb</text>
+  <text x="178" y="662" text-anchor="middle" class="small" style="font-weight:700;">Chr. 3 (โคชิฮิคาริ)</text>
+  <text x="458" y="662" text-anchor="middle" class="small" style="font-weight:700;">A→G (Exon 9: Hd16)</text>
+
+  <text x="76" y="692" class="bodyBold" style="fill:#8B261D;">• พบกลายพันธุ์เบสเดี่ยว A→G SNP ณ เอกซอนที่ 9 ของยีนออกรวงช้า Hd16</text>
+  <text x="76" y="709" class="small">• ผลทางฟีโนไทป์: โคชิฮิคาริ สุรุกะ Hd16 ออกรวงช้าขึ้น 14 วัน เพื่อหลบความร้อนกลางฤดูร้อน</text>
+  <text x="76" y="726" class="small">• ผสานยีนต้นเตี้ย d60 (−20 ซม.) → พันธุ์ "โคชิฮิคาริ สุรุกะ d60Hd16" (ทะเบียน 28386, มี.ค. 2021)</text>
+  <text x="76" y="745" class="bodyBold" style="fill:#2D5A3C;">• นา จิงงูชินเด็น จึงเป็นคลังทรัพยากรพันธุกรรมรับวิกฤตภูมิอากาศศตวรรษที่ 21</text>
+
+  <!-- Right Half: Salt Architecture (Katajio 4 Steps) & Marine Supply Chains (ch06_sec04) -->
+  <rect x="612" y="106" width="546" height="682" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="612" y="106" width="546" height="34" rx="7" fill="#1F3A52"/>
+  <text x="885" y="128" text-anchor="middle" class="boxTitle">2. เกลือแท่ง คาตาจิโอะ 4 ขั้นตอน (ฟุตามิ), อิชชิกิ &amp; สายส่งอาหารทะเล</text>
+
+  <!-- 4 Steps of Katajio -->
+  <rect x="632" y="156" width="506" height="222" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="646" y="176" class="bodyBold" style="fill:#1F3A52;">กระบวนการผลิตเกลือ คาตาจิโอะ (堅塩) ณ ตำบลฟุตามิ-โจ เมืองอิเสะ (Inoue 1976a):</text>
+
+  <rect x="646" y="188" width="232" height="78" rx="5" fill="#FFFFFF" stroke="#2F6F8F" stroke-width="1"/>
+  <text x="658" y="206" class="bodyBold" style="fill:#2F6F8F;">1. มิชิโอะฮามะ (นาเกลือ 1,200 ตร.ม.)</text>
+  <text x="658" y="223" class="small">• แบบ อิริฮามะชิกิ อาศัยน้ำขึ้น–ลง</text>
+  <text x="658" y="239" class="small">• กรองผ่านบ่อทรายเค็ม นุอิ (沼井)</text>
+  <text x="658" y="255" class="small">  → ได้น้ำเกลือเข้มข้น คันซุย</text>
+
+  <line x1="880" y1="227" x2="896" y2="227" stroke="#1F3A52" stroke-width="2" marker-end="url(#arrowNavy)"/>
+
+  <rect x="898" y="188" width="226" height="78" rx="5" fill="#FFFFFF" stroke="#1F3A52" stroke-width="1"/>
+  <text x="910" y="206" class="bodyBold" style="fill:#1F3A52;">2. มิชิโอะคุมอิเระโชะ (ชิโอะตสึโบะ)</text>
+  <text x="910" y="223" class="small">• โรงเก็บรักษาความเค็มไม่ให้ฝนเจือ</text>
+  <text x="910" y="239" class="bodyBold">• เก็บใน โอ่งดินเผา 12 ใบฝังใต้พื้น</text>
+  <text x="910" y="255" class="small">• ภาพเอโดะวาดเสา มุนาโมจิบาชิระ</text>
+
+  <rect x="646" y="280" width="232" height="84" rx="5" fill="#FFFFFF" stroke="#9A7222" stroke-width="1"/>
+  <text x="658" y="298" class="bodyBold" style="fill:#9A7222;">3. มิชิโอะยากิโชะ (โรงต้มเกลือ)</text>
+  <text x="658" y="315" class="small">• ต้มเคี่ยวในกระทะเหล็ก → เกลือหยาบ</text>
+  <text x="658" y="331" class="small">  อาราชิโอะ (อาคารหลังปัจจุบัน 1950)</text>
+  <text x="658" y="347" class="small">• (ถูกเมจิยึดที่ดิน 1871 นาน 30 ปี</text>
+  <text x="658" y="360" class="small">  ก่อนฟื้นฟูใหม่ ค.ศ. 1896–1897)</text>
+
+  <line x1="880" y1="322" x2="896" y2="322" stroke="#1F3A52" stroke-width="2" marker-end="url(#arrowNavy)"/>
+
+  <rect x="898" y="280" width="226" height="84" rx="5" fill="#FFFFFF" stroke="#8B261D" stroke-width="1"/>
+  <text x="910" y="298" class="bodyBold" style="fill:#8B261D;">4. มิชิโอะเด็น (เผาอัดแท่ง)</text>
+  <text x="910" y="315" class="small">• อัดเผาเกลือหยาบในหม้อดินสามเหลี่ยม</text>
+  <text x="910" y="331" class="small">• ประกอบพิธีฤดูใบไม้ผลิ &amp; ใบไม้ร่วง</text>
+  <text x="910" y="347" class="small">• สืบเอกสาร มิชิโอะเด็น โคมนโจ 39 ฉบับ</text>
+  <text x="910" y="360" class="small">  (ค.ศ. 1010–1622) ของชาวบ้านฟุตามิ</text>
+
+  <!-- Industrial Architecture Typology -->
+  <rect x="632" y="392" width="506" height="148" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="646" y="412" class="bodyBold" style="fill:#9A7222;">5 แบบสถาปัตยกรรมโรงต้มเกลือ (คามายะ) ทั่วญี่ปุ่น (Inoue &amp; Nakajima 1976b):</text>
+  <text x="646" y="431" class="small">• A: ทรงกรวยไม้ไผ่ (อามาคุสะ) | B: จันทัน กัสโช ไร้ผนัง (ตะวันออกเฉียงเหนือ–คิวชู)</text>
+  <text x="646" y="448" class="bodyBold" style="fill:#8B261D;">• C: แบบเสา มุนาโมจิบาชิระ (เขตอิเสะเท่านั้น — มิชิโอะยากิโชะ &amp; โรงเกลืออิชชิกิ!)</text>
+  <text x="646" y="465" class="small">• D: 4 เสาฝังดิน โยะทสึงุมิ (เซโตะไน) | E: แบบ ฮาริ–กัสโช (โนโตะ)</text>
+  <text x="646" y="484" class="small">• หลักฐานร่วมกับโรงเกลือหมู่บ้านอิชชิกิ (ภาพพิพิธภัณฑ์ทะเลโทบะ 1880 &amp; แบบ 1/20 โนเงียวกัง):</text>
+  <text x="646" y="501" class="small">  อิโนอุเอะแย้งทัศนะ อิโต ชูตะ โดยชี้ว่าโครงสร้างเดิมใช้เสา มุนาโมจิบาชิระ สืบสายพื้นถิ่น</text>
+  <text x="646" y="518" class="bodyBold" style="fill:#2D5A3C;">• หลังทศวรรษ 1950 เหลือเป็นโรงต้มเกลือพื้นเมืองที่ใช้งานจริงแทบแห่งเดียวในญี่ปุ่น</text>
+
+  <!-- Seafood Supply Chains -->
+  <rect x="632" y="554" width="506" height="216" rx="6" fill="#EFF6F9" stroke="#2F6F8F" stroke-width="1.4"/>
+  <text x="646" y="574" class="bodyBold" style="fill:#2F6F8F;">สายส่งอาหารทะเลศักดิ์สิทธิ์รายปี: คุซากิ (โทบะ) &amp; เกาะชิโนะจิมะ (ไอจิ) (Yano 1990):</text>
+
+  <text x="646" y="596" class="bodyBold" style="fill:#1F3A52;">1) ตำบลคุซากิ เมืองโทบะ — หอยเป๋าฮื้อ 4 ประเภท/ปี:</text>
+  <!-- Horizontal numeric bars (Scale 1380 = 230px -> 0.166px/unit) -->
+  <text x="656" y="618" class="small">• หอยสด (อิกิอาวาบิ):</text>
+  <rect x="816" y="606" width="230" height="15" rx="3" fill="#2F6F8F"/>
+  <text x="1052" y="618" class="bodyBold">1,380 ตัว</text>
+
+  <text x="656" y="638" class="small">• ตากแห้งริ้ว มิโทริอาวาบิ:</text>
+  <rect x="816" y="626" width="174" height="15" rx="3" fill="#2D5A3C"/>
+  <text x="996" y="638" class="bodyBold">1,047 พวง</text>
+
+  <text x="656" y="658" class="small">• ร้อยพวง ทามานุกิอาวาบิ:</text>
+  <rect x="816" y="646" width="56" height="15" rx="3" fill="#9A7222"/>
+  <text x="878" y="658" class="bodyBold">336 พวง (สำหรับ ยุยคิ โนะ โอมิเคะ)</text>
+
+  <text x="656" y="678" class="small">• แห้งทั้งตัว (พิธีเดือน 6):</text>
+  <rect x="816" y="666" width="40" height="15" rx="3" fill="#8B261D"/>
+  <text x="862" y="678" class="bodyBold">238 ตัว (มารุโบชิ)</text>
+
+  <text x="646" y="704" class="bodyBold" style="fill:#1F3A52;">2) เกาะชิโนะจิมะ จ.ไอจิ (แคว้นโอวาริ) — ปลาไทตากแห้ง:</text>
+  <text x="656" y="723" class="bodyBold" style="fill:#8B261D;">• ~500 ตัว/ปี ขนส่งด้วยเรือประดับธงศักดิ์สิทธิ์ "ไทอิจิ โกโย" (太一御用)</text>
+  <text x="656" y="742" class="small">• เชื่อมต่อภูมิภาค อิเสะ–ชิมะ–โอวาริ เป็นเศรษฐกิจปิดพึ่งพาตนเองครบวงจร</text>
+
+  <text x="42" y="810" class="small">แหล่งข้อมูล: ch06_sec03 &amp; ch06_sec04 — Taniyama (2015); Ueda et al. (2009); Kagohashi (2019); Tomita (2021); Inoue (1976a,b); Yano (1990) [1]–[12]</text>
+</svg>

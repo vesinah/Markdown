@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="100%" height="100%" font-family="'Noto Sans Thai', 'Sarabun', 'Segoe UI', sans-serif">
+  <rect width="1200" height="660" rx="16" fill="#f8fafc"/>
+  <text x="600" y="44" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">จำแนกไฟล์ PDF 4 ประเภทก่อนรัน OCR (PDF Four-Type Triage)</text>
+  <text x="600" y="72" text-anchor="middle" font-size="14" fill="#475569">อย่าโยนไฟล์ PDF เข้า AI ทันที — ทดลองคัดลอกข้อความในไฟล์หรือตรวจด้วย PyMuPDF (fitz) ก่อนช่วยลดงานซ้ำซ้อนและป้องกัน "ขยะจากฟอนต์เก่า"</text>
+
+  <!-- Card A -->
+  <rect x="35" y="102" width="550" height="250" rx="14" fill="#ffffff" stroke="#10b981" stroke-width="2.5"/>
+  <rect x="35" y="102" width="550" height="46" rx="14" fill="#10b981"/>
+  <rect x="35" y="132" width="550" height="16" fill="#10b981"/>
+  <text x="56" y="131" font-size="17" font-weight="700" fill="#ffffff">Type A: Native Digital Clean PDF (ไฟล์ดิจิทัลสมบูรณ์)</text>
+  <text x="56" y="172" font-size="13" font-weight="700" fill="#065f46">ลักษณะภายใน:</text>
+  <text x="56" y="192" font-size="12.5" fill="#334155">• มีตาราง ToUnicode CMap แท้ครบถ้วน สร้างจาก Word/LaTeX ยุคใหม่</text>
+  <text x="56" y="216" font-size="13" font-weight="700" fill="#065f46">ผลเมื่อลอง Copy–Paste:</text>
+  <rect x="56" y="226" width="508" height="36" rx="6" fill="#ecfdf5" stroke="#a7f3d0"/>
+  <text x="70" y="249" font-size="13" fill="#064e3b">"พระราชกฤษฎีกา พ.ศ. ๒๕๖๙ เรื่องการจัดทำเอกสารดิจิทัล"</text>
+  <text x="56" y="286" font-size="13" font-weight="700" fill="#047857">✅ วิธีปฏิบัติ: ดูดข้อความตรงด้วย PyMuPDF (fitz) / pdfplumber</text>
+  <text x="56" y="308" font-size="12" fill="#475569">ได้ CER ≈ 0% ทันที โดยไม่ต้องเปลือง GPU รัน OCR! (ตรวจเช็กเฉพาะรูป/ตารางที่เป็นภาพ)</text>
+  <text x="56" y="334" font-size="11.5" fill="#065f46">📌 เตือน: ยังต้องรัน Thai Unicode Normalizer (เช่น เ+เ → แ, ํ+า → ำ) เสมอ</text>
+
+  <!-- Card B -->
+  <rect x="615" y="102" width="550" height="250" rx="14" fill="#ffffff" stroke="#ef4444" stroke-width="2.5"/>
+  <rect x="615" y="102" width="550" height="46" rx="14" fill="#ef4444"/>
+  <rect x="615" y="132" width="550" height="16" fill="#ef4444"/>
+  <text x="636" y="131" font-size="17" font-weight="700" fill="#ffffff">Type B: Broken CMap / Legacy Font (กับดัก PDF ไทยรุ่นเก่า)</text>
+  <text x="636" y="172" font-size="13" font-weight="700" fill="#991b1b">ลักษณะภายใน:</text>
+  <text x="636" y="192" font-size="12.5" fill="#334155">• ตาเห็นฟอนต์ PSL/DB/UPC คมชัด แต่ใช้ Win874/PUA (\uF700) หรือ CMap หาย</text>
+  <text x="636" y="216" font-size="13" font-weight="700" fill="#991b1b">ผลเมื่อลอง Copy–Paste:</text>
+  <rect x="636" y="226" width="508" height="36" rx="6" fill="#fef2f2" stroke="#fecaca"/>
+  <text x="650" y="249" font-size="13" font-family="monospace" fill="#991b1b">"¾ÃÐÃÒª¡ÄÉ®Õ¡Ò ¾.È. 2545 (µÑÇÍÑ¡ÉÃ PUA)"</text>
+  <text x="636" y="286" font-size="13" font-weight="700" fill="#b91c1c">⛔ ห้ามดูด Text Layer! บังคับแปลงเป็นภาพ 300–400 DPI</text>
+  <text x="636" y="308" font-size="12" fill="#475569">เรนเดอร์ทุกหน้าผ่าน PyMuPDF (zoom >= 300/72) แล้วส่งเข้า OpenThai2.1 / Typhoon OCR</text>
+  <text x="636" y="334" font-size="11.5" fill="#991b1b">📌 เจอบ่อยมากในวิทยานิพนธ์ หนังสือราชการ และรายงานศาลช่วง พ.ศ. 2540–2558</text>
+
+  <!-- Card C -->
+  <rect x="35" y="378" width="550" height="250" rx="14" fill="#ffffff" stroke="#0284c7" stroke-width="2.5"/>
+  <rect x="35" y="378" width="550" height="46" rx="14" fill="#0284c7"/>
+  <rect x="35" y="408" width="550" height="16" fill="#0284c7"/>
+  <text x="56" y="407" font-size="17" font-weight="700" fill="#ffffff">Type C: Scanned Raster Only PDF (เอกสารสแกนล้วน)</text>
+  <text x="56" y="448" font-size="13" font-weight="700" fill="#0369a1">ลักษณะภายใน:</text>
+  <text x="56" y="468" font-size="12.5" fill="#334155">• บรรจุภาพ JPEG/TIFF/JBIG2 ต่อเนื่อง ไม่มีชั้นข้อความเลย (len(text) = 0)</text>
+  <text x="56" y="492" font-size="13" font-weight="700" fill="#0369a1">ผลเมื่อลอง Copy–Paste:</text>
+  <rect x="56" y="502" width="508" height="36" rx="6" fill="#f0f9ff" stroke="#bae6fd"/>
+  <text x="70" y="525" font-size="13" fill="#0369a1">[คลุมดำตัวหนังสือไม่ได้ — คลิกแล้วถูกเลือกเป็นภาพแผ่นเดียวทั้งหน้า]</text>
+  <text x="56" y="562" font-size="13" font-weight="700" fill="#0284c7">🔍 วิธีปฏิบัติ: สกัดภาพแท้หรือเรนเดอร์ที่ 300–600 DPI ตรวจ x-height</text>
+  <text x="56" y="584" font-size="12" fill="#475569">เลือกโมเดลตามสภาพ: สิ่งพิมพ์ชัดใช้ OpenThai2.1-Text; ถ่ายมือถือ/เอียง/ตารางใช้ Typhoon 2</text>
+  <text x="56" y="610" font-size="11.5" fill="#0369a1">📌 ห้ามบีบ JPEG ซ้ำหลังสกัด — เก็บเป็น PNG หรือ High-Q JPEG >= 92</text>
+
+  <!-- Card D -->
+  <rect x="615" y="378" width="550" height="250" rx="14" fill="#ffffff" stroke="#d97706" stroke-width="2.5"/>
+  <rect x="615" y="378" width="550" height="46" rx="14" fill="#d97706"/>
+  <rect x="615" y="408" width="550" height="16" fill="#d97706"/>
+  <text x="636" y="407" font-size="17" font-weight="700" fill="#ffffff">Type D: Hybrid / Stamped / Ghost-OCR PDF (ไฟล์ผสมทับซ้อน)</text>
+  <text x="636" y="448" font-size="13" font-weight="700" fill="#92400e">ลักษณะภายใน:</text>
+  <text x="636" y="468" font-size="12.5" fill="#334155">• มี Text Layer จากเครื่องถ่ายเอกสารหยาบๆ ซ่อนอยู่ใต้ภาพสแกน หรือมีลายเซ็น/ตราประทับ</text>
+  <text x="636" y="492" font-size="13" font-weight="700" fill="#92400e">ผลเมื่อลอง Copy–Paste:</text>
+  <rect x="636" y="502" width="508" height="36" rx="6" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="650" y="525" font-size="13" fill="#92400e">"พระราชกฤษฎีกา ... พ.ศ. ๒๕๕๕ [ตราประทับไม่ติด/คำขาดหาย]"</text>
+  <text x="636" y="562" font-size="13" font-weight="700" fill="#b45309">⚖️ วิธีปฏิบัติ: สุ่มตรวจ 3–5 หน้าก่อนเชื่อ และระวัง PDPA/ลายเซ็น</text>
+  <text x="636" y="584" font-size="12" fill="#475569">ถ้าชั้นข้อความซ่อนผิดเพี้ยนหรือขาดส่วนลายมือเซ็น/ตรายาง ให้เรนเดอร์อ่านใหม่ด้วย VLM OCR</text>
+  <text x="636" y="610" font-size="11.5" fill="#92400e">📌 ตรวจทับซ้อนเฉพาะส่วนที่ปิดทึบ (`Redaction`): อย่าดูดข้อความที่โดนแถบดำบังไว้!</text>
+</svg>

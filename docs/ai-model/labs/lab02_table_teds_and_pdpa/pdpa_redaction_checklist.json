@@ -1,0 +1,29 @@
+{
+  "lab": "Lab 02 - PDPA Redaction & TEDS Table Audit",
+  "zero_real_pii_attestation": true,
+  "synthetic_fields_to_detect": [
+    {
+      "field": "national_id_sim",
+      "sample_value": "0-0000-00000-00-0",
+      "pdpa_tier": "Tier 2 Restricted in Real Life",
+      "required_action": "Apply solid image mask + scrub underlying Type-D PDF text before any external upload"
+    },
+    {
+      "field": "bank_account_sim",
+      "sample_value": "000-0-00000-0",
+      "pdpa_tier": "Tier 2 Financial PII",
+      "required_action": "Keep strictly offline on OpenThai2.1-Text or local VLM"
+    },
+    {
+      "field": "phone_sim",
+      "sample_value": "080-000-0000",
+      "pdpa_tier": "Tier 2 Contact PII",
+      "required_action": "Redact before classroom redistribution"
+    }
+  ],
+  "expected_pred_bugs_to_catch": [
+    "Merged rowspan='2' collapsed into single row — TEDS structure mismatch!",
+    "Decimal comma trap '9,500,00' instead of '9,500.00'",
+    "Missing third row ('8,250.00') + digit confusion 9 -> 5 ('12,500.00' vs '12,900.00')"
+  ]
+}

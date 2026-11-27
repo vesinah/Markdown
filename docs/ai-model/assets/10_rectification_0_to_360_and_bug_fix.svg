@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <defs>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1E293B" flood-opacity="0.10"/>
+    </filter>
+    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="720" fill="#FAF8F3" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#hdrGrad)"/>
+  <text x="48" y="50" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF">ภาพที่ 10: การซ่อมท่อตัดภาพที่เคยเบี้ยว (Bug Fix) &amp; กฎลากเส้นทิศทางการอ่าน 0°–360°</text>
+  <text x="48" y="77" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="14" fill="#DBEAFE">เหตุใดภาพตัดแบบเก่าจึงลบหมึกบรรทัดข้างเคียงผิดตำแหน่ง และวิธีแก้ปัญหาข้อความเอียงทแยง แนวตั้ง กลับหัว และเส้นโค้ง</text>
+
+  <!-- Top Left: Old Bug -->
+  <rect x="24" y="112" width="564" height="270" rx="14" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="24" y="112" width="564" height="42" rx="14" fill="#FEE2E2"/>
+  <rect x="24" y="140" width="564" height="14" fill="#FEE2E2"/>
+  <text x="306" y="139" text-anchor="middle" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="16" font-weight="700" fill="#991B1B">❌ ปัญหาที่ตรวจพบในท่อตัดภาพเดิมของโปรแกรม</text>
+
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(46, 170)">
+    <rect x="0" y="0" width="520" height="92" rx="8" fill="#FEF2F2" stroke="#FECACA"/>
+    <text x="16" y="24" font-size="13.5" font-weight="700" fill="#991B1B">1. ปิดระบบลบหมึกข้างเคียงทันทีเมื่อมีเส้น Baseline:</text>
+    <text x="16" y="45" font-size="12.5" fill="#475569">ท่อตัดเดิมสั่งข้าม Polygon Inpaint ทำให้หางเชิงของบรรทัดบน-ล่างติดค้างเข้ามาในภาพ</text>
+    <text x="16" y="69" font-size="13.5" font-weight="700" fill="#991B1B">2. หมุนภาพก่อนแล้วค่อยนำกรอบเดิมมาทาทับ (พิกัดเหลื่อมกัน!):</text>
+
+    <!-- Visual misalignment demo -->
+    <rect x="0" y="104" width="520" height="90" rx="8" fill="#FFF7ED" stroke="#FDBA74"/>
+    <rect x="22" y="118" width="210" height="60" rx="4" fill="#F5E6C8" stroke="#D97706"/>
+    <text x="127" y="156" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">นโม ตสฺส ภควโต</text>
+    <!-- Skewed mismatched mask -->
+    <polygon points="30,132 215,112 225,156 40,176" fill="#EF4444" fill-opacity="0.28" stroke="#DC2626" stroke-width="2" stroke-dasharray="4,3"/>
+    <text x="250" y="142" font-size="13" font-weight="700" fill="#9A3412">ภาพหมุนตรงแล้ว แต่เอาหน้ากากพิกัดเดิม</text>
+    <text x="250" y="162" font-size="13" fill="#7C2D12">ที่ยังไม่หมุนมาแปะทับ → ตัดหัวอักษรแหว่ง!</text>
+    <text x="250" y="180" font-size="12" fill="#B91C1C">(และยังดัดเส้นใบลานที่โค้งเป็นคลื่นให้ตรงไม่ได้)</text>
+  </g>
+
+  <!-- Top Right: Fixed 4-Step Pipeline -->
+  <rect x="612" y="112" width="564" height="270" rx="14" fill="#FFFFFF" stroke="#86EFAC" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="612" y="112" width="564" height="42" rx="14" fill="#DCFCE7"/>
+  <rect x="612" y="140" width="564" height="14" fill="#DCFCE7"/>
+  <text x="894" y="139" text-anchor="middle" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="16" font-weight="700" fill="#14532D">✅ ท่อซ่อมภาพใหม่ 4 ขั้นตอน (ลำดับถูกต้อง 100%)</text>
+
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(632, 168)">
+    <rect x="0" y="0" width="250" height="86" rx="8" fill="#F0FDF4" stroke="#10B981"/>
+    <text x="14" y="24" font-size="13.5" font-weight="700" fill="#065F46">ขั้นที่ 1: ตัดกรอบเผื่อขอบเดิม</text>
+    <text x="14" y="45" font-size="12" fill="#334155">ตัดบนกระดาษต้นฉบับ (+30% บน /</text>
+    <text x="14" y="63" font-size="12" fill="#334155">+40% ล่าง) ยังไม่หมุนภาพ</text>
+
+    <line x1="252" y1="43" x2="272" y2="43" stroke="#059669" stroke-width="2.5" marker-end="url(#arrGreen)"/>
+
+    <rect x="274" y="0" width="250" height="86" rx="8" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+    <text x="288" y="24" font-size="13.5" font-weight="700" fill="#065F46">ขั้นที่ 2: ถมลบหมึกเกยก่อนหมุน!</text>
+    <text x="288" y="45" font-size="12" fill="#334155">ใช้สีพื้นจริงถมพื้นที่นอก Polygon</text>
+    <text x="288" y="63" font-size="12" font-weight="700" fill="#047857">ในพิกัดเดิม 100% (ไม่มีวันเบี้ยว)</text>
+
+    <rect x="0" y="106" width="250" height="88" rx="8" fill="#EFF6FF" stroke="#3B82F6"/>
+    <text x="14" y="130" font-size="13.5" font-weight="700" fill="#1E40AF">ขั้นที่ 3: หมุนตรง 0°–360° / ดัดโค้ง</text>
+    <text x="14" y="151" font-size="12" fill="#334155">หมุนตามทิศลูกศร Baseline หรือ</text>
+    <text x="14" y="169" font-size="12" fill="#334155">คลี่เส้นโค้งด้วย TPS Unwarp 8–18 จุด</text>
+
+    <line x1="252" y1="150" x2="272" y2="150" stroke="#059669" stroke-width="2.5" marker-end="url(#arrGreen)"/>
+
+    <rect x="274" y="106" width="250" height="88" rx="8" fill="#F0FDF4" stroke="#10B981"/>
+    <text x="288" y="130" font-size="13.5" font-weight="700" fill="#065F46">ขั้นที่ 4: บันทึก Lossless PNG</text>
+    <text x="288" y="151" font-size="12" fill="#334155">ปรับสูง H=64/80 px คงรายละเอียด</text>
+    <text x="288" y="169" font-size="12" fill="#334155">เหล็กจารและจุดพินทุคมชัด</text>
+  </g>
+
+  <!-- Bottom: 0-360 Directed Baseline Compass & 3 Orientation Modes -->
+  <rect x="24" y="400" width="1152" height="278" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="46" y="432" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="17" font-weight="700" fill="#0F172A">กฎทองของเส้น Baseline: ลากจาก "จุดเริ่มต้นการอ่าน (p0) → จุดสิ้นสุด (pn)" รองรับทุกทิศ 0°–360°</text>
+
+  <!-- Compass Visual -->
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(216, 558)">
+    <circle cx="0" cy="0" r="84" fill="#F8FAFC" stroke="#94A3B8" stroke-dasharray="4,3" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="6" fill="#1E293B"/>
+    <!-- 0 deg right -->
+    <line x1="0" y1="0" x2="70" y2="0" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrBlue)"/>
+    <text x="76" y="4" font-size="12" font-weight="700" fill="#1E40AF">0° (ซ้าย→ขวา)</text>
+    <!-- 45 deg diag -->
+    <line x1="0" y1="0" x2="50" y2="-50" stroke="#059669" stroke-width="2.5" marker-end="url(#arrGreen)"/>
+    <text x="56" y="-54" font-size="12" font-weight="700" fill="#065F46">ทแยง 45°</text>
+    <!-- 90 deg up -->
+    <line x1="0" y1="0" x2="0" y2="-70" stroke="#7C3AED" stroke-width="2.5" marker-end="url(#arrBlue)"/>
+    <text x="0" y="-92" text-anchor="middle" font-size="12" font-weight="700" fill="#5B21B6">90° (ขอบตั้งขึ้น)</text>
+    <!-- 180 deg left -->
+    <line x1="0" y1="0" x2="-70" y2="0" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrRed)"/>
+    <text x="-76" y="4" text-anchor="end" font-size="12" font-weight="700" fill="#991B1B">180° (กลับหัว)</text>
+    <!-- 270 deg down -->
+    <line x1="0" y1="0" x2="0" y2="70" stroke="#D97706" stroke-width="2.5" marker-end="url(#arrBlue)"/>
+    <text x="0" y="96" text-anchor="middle" font-size="11.5" font-weight="700" fill="#92400E">270° (ตั้งลง · atan2(-dy, dx))</text>
+  </g>
+
+  <!-- 3 Orientation Modes Explanation Cards -->
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(390, 454)">
+    <rect x="0" y="0" width="242" height="202" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="14" y="28" font-size="14" font-weight="700" fill="#0F172A">1. บรรทัดตรงปกติ</text>
+    <text x="14" y="48" font-size="12" font-weight="700" fill="#2563EB">(horizontal_straight)</text>
+    <text x="14" y="76" font-size="12.5" fill="#475569">เอียงเล็กน้อย ≤ 10° บนใบลานเรียบ</text>
+    <text x="14" y="102" font-size="12.5" fill="#334155">→ ปรับตั้งตรง 2 ขั้นตามมุมเส้นฐาน</text>
+    <rect x="14" y="138" width="214" height="44" rx="6" fill="#E0F2FE"/>
+    <text x="121" y="165" text-anchor="middle" font-size="14" font-weight="700" fill="#0369A1">─── นโม ตสฺส ──→</text>
+
+    <rect x="258" y="0" width="242" height="202" rx="10" fill="#EFF6FF" stroke="#93C5FD"/>
+    <text x="272" y="28" font-size="14" font-weight="700" fill="#1E3A8A">2. เอียงทแยง / แนวตั้ง / กลับหัว</text>
+    <text x="272" y="48" font-size="12" font-weight="700" fill="#1D4ED8">(diagonal_or_vertical)</text>
+    <text x="272" y="76" font-size="12.5" fill="#475569">เลขขอบหน้า 90°/270°, แทรก 30–60°</text>
+    <text x="272" y="102" font-size="12.5" fill="#334155">→ หมุนรอบทิศ 0°–360° ให้ตรงอัตโนมัติ</text>
+    <text x="272" y="122" font-size="12" fill="#1E40AF">ไม่สับสน 90° กับ 270°!</text>
+    <rect x="272" y="138" width="214" height="44" rx="6" fill="#DBEAFE"/>
+    <text x="379" y="165" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1E3A8A">หมุนย้อนมุมลูกศร 0°–360°</text>
+
+    <rect x="516" y="0" width="244" height="202" rx="10" fill="#ECFDF5" stroke="#86EFAC"/>
+    <text x="530" y="28" font-size="14" font-weight="700" fill="#065F46">3. โค้งงอ / คร่อมรอยพับสมุดไทย</text>
+    <text x="530" y="48" font-size="12" font-weight="700" fill="#047857">(curved_or_folded)</text>
+    <text x="530" y="76" font-size="12.5" fill="#475569">ใบลานโก่งเป็นคันธนู หรือถ่ายยับมาก</text>
+    <text x="530" y="102" font-size="12.5" fill="#334155">→ คลี่เส้นโค้งตามจุด 8–18 จุด</text>
+    <text x="530" y="122" font-size="12" fill="#065F46">(+ ทางเลือกคลี่ทั้งหน้า UVDoc)</text>
+    <rect x="530" y="138" width="216" height="44" rx="6" fill="#DCFCE7"/>
+    <text x="638" y="165" text-anchor="middle" font-size="13.5" font-weight="700" fill="#14532D">〰️ เส้นโค้ง ──► ━━━ ตรง</text>
+  </g>
+
+  <text x="24" y="704" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="12.5" fill="#64748B">อ้างอิงรายงานฉบับเต็ม: 04_HEMRANGSRI_GT_STUDIO_ARCHITECTURE_PLAN.md (§1, §2.3) และ 02_KHOM_GROUND_TRUTH_PREPARATION_STANDARD.md (§4.2, §4.5)</text>
+</svg>

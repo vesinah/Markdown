@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760">
+  <defs>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1E293B" flood-opacity="0.10"/>
+    </filter>
+    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="760" fill="#FAF8F3" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#hdrGrad)"/>
+  <text x="48" y="50" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="22.5" font-weight="700" fill="#FFFFFF">ภาพที่ 16: 🚧 แผนอนาคต (Mockup) — โครงร่างหน้าจอ GT Studio 4 มุมมอง</text>
+  <text x="48" y="77" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="13.5" fill="#FDE68A">⚠️ ยังไม่เปิดใช้งานในรุ่นปัจจุบัน (ดูหน้าจอที่ใช้ได้จริงวันนี้ในภาพที่ 29 &amp; เอกสาร 07) — ออกแบบไว้สำหรับ Phase 1–2</text>
+
+  <!-- 2x2 Mockup Grid -->
+  <!-- Screen 1: GT Curation & QA Workbench -->
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(24, 112)">
+    <rect x="0" y="0" width="564" height="296" rx="14" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.8" filter="url(#shadow)"/>
+    <rect x="0" y="0" width="564" height="40" rx="14" fill="#DBEAFE"/>
+    <rect x="0" y="28" width="564" height="12" fill="#DBEAFE"/>
+    <text x="18" y="26" font-size="15" font-weight="700" fill="#1E3A8A">หน้าจอที่ 1: โต๊ะตรวจแก้ GT Workbench (คีย์ลัดไว [G] [R] [D] [S])</text>
+
+    <!-- 4-column table mockup -->
+    <rect x="16" y="52" width="532" height="28" rx="4" fill="#1E293B"/>
+    <text x="86" y="71" text-anchor="middle" font-size="12" font-weight="700" fill="#FFF">1. ภาพตัดตรง+เส้นขอบ</text>
+    <text x="234" y="71" text-anchor="middle" font-size="12" font-weight="700" fill="#FFF">2. ต้นฉบับ Diplomatic</text>
+    <text x="394" y="71" text-anchor="middle" font-size="12" font-weight="700" fill="#FFF">3. เป้าหมาย + เม็ดคำ (Pills)</text>
+    <text x="506" y="71" text-anchor="middle" font-size="12" font-weight="700" fill="#FFF">4. สถานะ</text>
+
+    <!-- Row 1: Good -->
+    <rect x="16" y="86" width="532" height="62" rx="4" fill="#F0FDF4" stroke="#BBF7D0"/>
+    <rect x="24" y="96" width="124" height="40" rx="4" fill="#F5E6C8" stroke="#16A34A"/>
+    <line x1="24" y1="106" x2="148" y2="106" stroke="#16A34A" stroke-dasharray="2,2"/>
+    <line x1="24" y1="126" x2="148" y2="126" stroke="#16A34A" stroke-dasharray="2,2"/>
+    <text x="86" y="121" text-anchor="middle" font-size="13" font-weight="700" fill="#1C1917">นโม ตสฺส</text>
+    <text x="164" y="120" font-size="12.5" fill="#334155">นโม ตสฺส {{คำไหว้}}</text>
+    <rect x="310" y="102" width="24" height="24" rx="4" fill="#DCFCE7" stroke="#10B981"/><text x="322" y="119" text-anchor="middle" font-size="11.5" font-weight="700" fill="#065F46">น</text>
+    <rect x="337" y="102" width="24" height="24" rx="4" fill="#DCFCE7" stroke="#10B981"/><text x="349" y="119" text-anchor="middle" font-size="11.5" font-weight="700" fill="#065F46">โ</text>
+    <rect x="364" y="102" width="24" height="24" rx="4" fill="#DCFCE7" stroke="#10B981"/><text x="376" y="119" text-anchor="middle" font-size="11.5" font-weight="700" fill="#065F46">ม</text>
+    <rect x="391" y="102" width="24" height="24" rx="4" fill="#DCFCE7" stroke="#10B981"/><text x="403" y="119" text-anchor="middle" font-size="11.5" font-weight="700" fill="#065F46">ต</text>
+    <rect x="418" y="102" width="38" height="24" rx="4" fill="#DCFCE7" stroke="#10B981"/><text x="437" y="119" text-anchor="middle" font-size="11.5" font-weight="700" fill="#065F46">สฺส</text>
+    <rect x="466" y="102" width="72" height="26" rx="5" fill="#059669"/><text x="502" y="120" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFF">[G] Gold</text>
+
+    <!-- Row 2: OOV warning -->
+    <rect x="16" y="156" width="532" height="62" rx="4" fill="#FFFBEB" stroke="#FDE68A"/>
+    <rect x="24" y="166" width="124" height="40" rx="4" fill="#F5E6C8" stroke="#D97706"/>
+    <text x="86" y="191" text-anchor="middle" font-size="13" font-weight="700" fill="#1C1917">ภควโต ◯ อร...</text>
+    <text x="164" y="190" font-size="12.5" fill="#334155">ภควโต ◯ อรหโต</text>
+    <rect x="316" y="172" width="48" height="24" rx="4" fill="#FEE2E2" stroke="#EF4444"/><text x="340" y="189" text-anchor="middle" font-size="11.5" font-weight="700" fill="#991B1B">◯ OOV</text>
+    <text x="374" y="189" font-size="11.5" fill="#B45309">← เตือนแบ่งรู!</text>
+    <rect x="466" y="172" width="72" height="26" rx="5" fill="#D97706"/><text x="502" y="190" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFF">[S] Split</text>
+
+    <text x="18" y="246" font-size="12.5" font-weight="700" fill="#1E40AF">💡 ช่วยทุ่นแรงด้วย Forced Alignment:</text>
+    <text x="18" y="266" font-size="12" fill="#475569">จับคู่คำปริวรรตที่พิมพ์แล้วกับบรรทัดภาพอัตโนมัติ + คำนวณจุดที่น่าจะ</text>
+    <text x="18" y="283" font-size="12" fill="#475569">พิมพ์ตก/เลื่อนบรรทัดให้ตรวจแก้ไวขึ้น 5–10 เท่า (กด [G] Gold / [R] Review / [D] Skip)</text>
+  </g>
+
+  <!-- Screen 2: Charset Coverage Heatmap -->
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(612, 112)">
+    <rect x="0" y="0" width="564" height="296" rx="14" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.8" filter="url(#shadow)"/>
+    <rect x="0" y="0" width="564" height="40" rx="14" fill="#EDE9FE"/>
+    <rect x="0" y="28" width="564" height="12" fill="#EDE9FE"/>
+    <text x="18" y="26" font-size="15" font-weight="700" fill="#5B21B6">หน้าจอที่ 2: แผนที่ความครอบคลุมพจนานุกรม 5,500 ก้อน</text>
+
+    <text x="18" y="66" font-size="13" font-weight="700" fill="#0F172A">ตรวจสอบความถี่ของก้อนอักขระทุกตัวในชุดข้อมูลจริงของโครงการ:</text>
+    <!-- Heatmap Grid Simulation -->
+    <g transform="translate(18, 80)">
+      <rect x="0" y="0" width="60" height="40" rx="5" fill="#10B981"/><text x="30" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#FFF">น (820)</text>
+      <rect x="68" y="0" width="60" height="40" rx="5" fill="#10B981"/><text x="98" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#FFF">สฺส (412)</text>
+      <rect x="136" y="0" width="60" height="40" rx="5" fill="#34D399"/><text x="166" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#064E3B">ทฺธ (98)</text>
+      <rect x="204" y="0" width="60" height="40" rx="5" fill="#FDE047"/><text x="234" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#713F12">ตฺถ (14)</text>
+      <rect x="272" y="0" width="60" height="40" rx="5" fill="#FDBA74"/><text x="302" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#7C2D12">สฺตฺรี (3)</text>
+      <rect x="340" y="0" width="60" height="40" rx="5" fill="#FCA5A5"/><text x="370" y="25" text-anchor="middle" font-size="13" font-weight="700" fill="#7F1D1D">ฑฺรฺย (0)</text>
+      <rect x="408" y="0" width="120" height="40" rx="5" fill="#F1F5F9" stroke="#CBD5E1"/><text x="468" y="25" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">อีก ~5,490 ก้อน...</text>
+    </g>
+
+    <rect x="18" y="138" width="528" height="140" rx="10" fill="#F5F3FF" stroke="#DDD6FE"/>
+    <text x="34" y="164" font-size="13.5" font-weight="700" fill="#5B21B6">ประโยชน์สำหรับหัวหน้าโครงการและวิศวกร:</text>
+    <text x="34" y="188" font-size="12.5" fill="#334155">• สีเขียว = มีข้อมูลจริงมากพอแล้ว ไม่ต้องเสียเวลาเก็บเพิ่ม</text>
+    <text x="34" y="210" font-size="12.5" fill="#334155">• สีเหลือง/ส้ม = ก้อนหายาก (ต้องเก็บตัวอย่างเพิ่มหรือย้ำใน Replay)</text>
+    <text x="34" y="232" font-size="12.5" fill="#991B1B" font-weight="700">• สีแดง (0 ครั้ง) = ส่งรายชื่อให้โรงงานสังเคราะห์ผลิตภาพจำลองทันที!</text>
+    <text x="34" y="258" font-size="12" fill="#475569">ช่วยไม่ให้หลงทางเตรียมข้อมูลซ้ำแต่คำเดิมๆ ที่ AI อ่านได้อยู่แล้ว</text>
+  </g>
+
+  <!-- Screen 3: Baseline + Hole-Split Canvas -->
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(24, 424)">
+    <rect x="0" y="0" width="564" height="296" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8" filter="url(#shadow)"/>
+    <rect x="0" y="0" width="564" height="40" rx="14" fill="#FEF3C7"/>
+    <rect x="0" y="28" width="564" height="12" fill="#FEF3C7"/>
+    <text x="18" y="26" font-size="15" font-weight="700" fill="#92400E">หน้าจอที่ 3: กระดานแก้เส้นโค้ง Baseline หลายจุด &amp; ตัดรูร้อยลาน</text>
+
+    <!-- Canvas simulation -->
+    <rect x="18" y="54" width="528" height="126" rx="8" fill="#E7CFA3" stroke="#B45309"/>
+    <path d="M 42 126 Q 160 100 264 114" stroke="#2563EB" stroke-width="3" fill="none"/>
+    <circle cx="42" cy="126" r="5" fill="#059669"/><circle cx="152" cy="108" r="5" fill="#2563EB"/><circle cx="264" cy="114" r="5" fill="#2563EB"/>
+    <circle cx="294" cy="114" r="18" fill="#FAF8F3" stroke="#DC2626" stroke-width="2.5"/>
+    <text x="294" y="119" text-anchor="middle" font-size="14" font-weight="700" fill="#DC2626">◯</text>
+    <path d="M 326 114 Q 430 102 522 126" stroke="#2563EB" stroke-width="3" fill="none"/>
+    <circle cx="326" cy="114" r="5" fill="#2563EB"/><circle cx="426" cy="108" r="5" fill="#2563EB"/><circle cx="522" cy="126" r="5" fill="#DC2626"/>
+    <text x="42" y="154" font-size="11.5" font-weight="700" fill="#065F46">จุดเริ่ม (p0)</text>
+    <text x="486" y="154" font-size="11.5" font-weight="700" fill="#991B1B">จุดจบ (pn)</text>
+
+    <rect x="18" y="194" width="528" height="86" rx="8" fill="#FFFBEB" stroke="#FCD34D"/>
+    <text x="34" y="218" font-size="13" font-weight="700" fill="#92400E">เครื่องมือใหม่บนภาพใบลาน:</text>
+    <text x="34" y="240" font-size="12.5" fill="#334155">1. คลิกเพิ่ม/ลบจุดดัดเส้นโค้งกลางบรรทัด (8–18 จุด) ให้เกาะตามความโก่ง</text>
+    <text x="34" y="260" font-size="12.5" fill="#334155">2. แสดงลูกศรทิศทางการอ่าน (0°–360°) + ปุ่ม "ตัดแบ่งที่รูร้อยลาน (◯)"</text>
+  </g>
+
+  <!-- Screen 4: Export Wizard & 4 Formats -->
+  <g font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" transform="translate(612, 424)">
+    <rect x="0" y="0" width="564" height="296" rx="14" fill="#FFFFFF" stroke="#10B981" stroke-width="1.8" filter="url(#shadow)"/>
+    <rect x="0" y="0" width="564" height="40" rx="14" fill="#DCFCE7"/>
+    <rect x="0" y="28" width="564" height="12" fill="#DCFCE7"/>
+    <text x="18" y="26" font-size="15" font-weight="700" fill="#14532D">หน้าจอที่ 4: ตัวช่วยส่งออก 4 รูปแบบมาตรฐาน (หลังผ่าน QA 7 ด่าน)</text>
+
+    <g transform="translate(18, 56)">
+      <rect x="0" y="0" width="256" height="96" rx="8" fill="#F0FDF4" stroke="#10B981"/>
+      <text x="12" y="24" font-size="13.5" font-weight="700" fill="#065F46">1. cluster-ctc-bundle (สายหลัก)</text>
+      <text x="12" y="46" font-size="12" fill="#334155">ชุด PNG บรรทัดตัดตรง + ไฟล์เฉลย</text>
+      <text x="12" y="64" font-size="11.5" fill="#334155">train_lines / val_lines / test_lines.tsv</text>
+      <text x="12" y="82" font-size="11.5" font-weight="700" fill="#047857">พร้อมเทรน PP-OCRv6 / SVTRv2</text>
+
+      <rect x="272" y="0" width="256" height="96" rx="8" fill="#EFF6FF" stroke="#3B82F6"/>
+      <text x="284" y="24" font-size="13.5" font-weight="700" fill="#1E40AF">2. page-xml-2019 (สายคลังอนุรักษ์)</text>
+      <text x="284" y="46" font-size="12" fill="#334155">ผ่านมาตรฐานสากล XSD + SegmOnto</text>
+      <text x="284" y="64" font-size="12" fill="#334155">เก็บทั้งพิกัดโค้ง + คำอ่าน 2 ชั้น</text>
+      <text x="284" y="82" font-size="11.5" font-weight="700" fill="#1D4ED8">ใช้ร่วมกับ Kraken 7.2 / party</text>
+
+      <rect x="0" y="110" width="256" height="96" rx="8" fill="#F5F3FF" stroke="#8B5CF6"/>
+      <text x="12" y="134" font-size="13.5" font-weight="700" fill="#5B21B6">3. hf-vlm-jsonl (สายวิจัย VLM)</text>
+      <text x="12" y="156" font-size="12" fill="#334155">ชุดอ่านทั้งหน้า + กรอบพิกัด 0–1000</text>
+      <text x="12" y="174" font-size="12" fill="#334155">สำหรับ Qwen / Typhoon OCR V2</text>
+      <text x="12" y="192" font-size="11.5" font-weight="700" fill="#6D28D9">เฉพาะงานวิจัยใน GPU Lab</text>
+
+      <rect x="272" y="110" width="256" height="96" rx="8" fill="#FFFBEB" stroke="#F59E0B"/>
+      <text x="284" y="134" font-size="13.5" font-weight="700" fill="#92400E">4. component-bank (โรงงานสังเคราะห์)</text>
+      <text x="284" y="156" font-size="12" fill="#334155">ชิ้นส่วนอักขระจริงจาก Intranetr</text>
+      <text x="284" y="174" font-size="12" fill="#334155">+ เส้นโค้งจริงจาก PL-CurvSeam</text>
+      <text x="284" y="192" font-size="11.5" font-weight="700" fill="#B45309">ส่งป้อนเครื่องปั้นใบลานจำลอง</text>
+    </g>
+    <text x="282" y="280" text-anchor="middle" font-size="12" font-weight="700" fill="#065F46">ทุกไฟล์มาจากฐานความจริงเดียวใน .hemr (ไม่ทำลายโครงสร้างฐานข้อมูลเดิม)</text>
+  </g>
+
+  <text x="24" y="742" font-family="Sarabun, 'Leelawadee UI', Tahoma, sans-serif" font-size="12.5" fill="#64748B">อ้างอิงรายงานฉบับเต็ม: 04_HEMRANGSRI_GT_STUDIO_ARCHITECTURE_PLAN.md (§2.4, §4) และ 02_KHOM_GROUND_TRUTH_PREPARATION_STANDARD.md (§5)</text>
+</svg>

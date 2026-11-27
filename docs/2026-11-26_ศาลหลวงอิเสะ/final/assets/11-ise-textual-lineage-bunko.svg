@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C89B3C"/>
+      <stop offset="100%" stop-color="#9A7222"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9A7222"/>
+    </marker>
+    <marker id="arrowNavy" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1F3A52"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#8B261D"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 23px; font-weight: 700; fill: #1F2421; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13.5px; font-weight: 500; fill: #554D3E; }
+    .secTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 15.5px; font-weight: 700; fill: #1F2421; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 700; fill: #26221C; }
+    .body { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 400; fill: #332E27; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 11px; font-weight: 400; fill: #595248; }
+    .badge { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 11.5px; font-weight: 700; fill: #FFFFFF; }
+  </style>
+
+  <rect width="1200" height="840" fill="url(#bgGrad)"/>
+  <rect x="24" y="20" width="1152" height="800" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="24" y="20" width="1152" height="74" rx="10" fill="#3B2A1E"/>
+  <text x="50" y="52" class="title" style="fill:#FAF7F0;">แผนผัง 9.3: สายธารคัมภีร์และเอกสารประวัติศาสตร์อิเสะ (ค.ศ. 712–1907) สู่หอสมุด *จิงงูบุงโกะ* (神宮文庫)</text>
+  <text x="50" y="75" class="subtitle" style="fill:#E6D7C3;">จากพงศาวดารหลวงและ *เอ็นเรียคุกิชิกิโจ* (804) สู่ *เอ็งงิชิกิ* (927), *ชินโตโกบุโชะ*, จดหมายเหตุ *ออนชิ*, และคลัง ~300,000+ รายการ</text>
+
+  <!-- 5 Historical Strata flowing into Jingū Bunko -->
+  <!-- Layer 1: 712-797 -->
+  <rect x="48" y="114" width="212" height="370" rx="8" fill="#FFFFFF" stroke="#8B261D" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="48" y="114" width="212" height="32" rx="7" fill="#8B261D"/>
+  <text x="154" y="135" text-anchor="middle" class="badge">ยุคที่ 1 (ค.ศ. 712–797)</text>
+  <text x="62" y="168" class="bodyBold" style="fill:#8B261D;">จารึก–พงศาวดาร–กวี</text>
+  <text x="62" y="192" class="bodyBold">• โคจิกิ (古事記, 712)</text>
+  <text x="62" y="210" class="small">  กำเนิดอามาเตราซุ–วาตาไร</text>
+  <text x="62" y="232" class="bodyBold">• นิฮงโชกิ (日本書紀, 720)</text>
+  <text x="62" y="250" class="small">  ยามาโตฮิเมะ &amp; สุยนิน 25</text>
+  <text x="62" y="272" class="bodyBold">• มันโยชู (万葉集)</text>
+  <text x="62" y="290" class="small">  กวี 163–166 (เจ้าหญิงโอคุ)</text>
+  <text x="62" y="308" class="small">  &amp; ฉบับต้นร่าง 53 บท (Tsuru)</text>
+  <text x="62" y="330" class="bodyBold">• โชคุนิฮงงิ (続日本紀, 797)</text>
+  <text x="62" y="348" class="small">  แยกวัดพุทธ, *ไซกูเรียว* 701/718</text>
+  <text x="62" y="370" class="bodyBold">• โซไดจิงงูโยโดะโจอัน</text>
+  <text x="62" y="388" class="small">  (747) สัดส่วน *โชเด็น* ยุคนาระ</text>
+  <text x="62" y="420" class="small">  ฐานหลักฐานริตสึเรียวตอนต้น</text>
+  <text x="62" y="438" class="small">  (*มารุยามะ* 2015; *สึรุ* 2023)</text>
+
+  <line x1="260" y1="298" x2="278" y2="298" stroke="#9A7222" stroke-width="2" marker-end="url(#arrowGold)"/>
+
+  <!-- Layer 2: 804-927 -->
+  <rect x="280" y="114" width="212" height="370" rx="8" fill="#FFFFFF" stroke="#C89B3C" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="280" y="114" width="212" height="32" rx="7" fill="#C89B3C"/>
+  <text x="386" y="135" text-anchor="middle" class="badge">ยุคที่ 2 (ค.ศ. 804–927)</text>
+  <text x="294" y="168" class="bodyBold" style="fill:#8B651A;">ประมวลกฎหมายพิธีกรรม</text>
+  <text x="294" y="192" class="bodyBold">• เอ็นเรียคุกิชิกิโจ (804)</text>
+  <text x="294" y="210" class="small">  – *โคไทจิงงูกิชิกิโจ* (23 มาตรา)</text>
+  <text x="294" y="228" class="small">  – *โทโยอูเกะกูงิชิกิโจ* (9 มาตรา)</text>
+  <text x="294" y="246" class="small">  ฎีกาทูลขอรักษารอบ *เซ็งงู*</text>
+  <text x="294" y="264" class="small">  พบตัวเขียน **266 รายการ (~270 ฉบับ)**</text>
+  <text x="294" y="282" class="small">  (*ซาโนะ* 2015, 2016, 2017)</text>
+  <text x="294" y="306" class="bodyBold">• เอ็งงิชิกิ (延喜式, 927)</text>
+  <text x="294" y="324" class="small">  – บรรพ 4: *ไดจิงงูชิกิ*</text>
+  <text x="294" y="342" class="small">  – บรรพ 5: *ไซกูชิกิ* (กฎหมายไซโอ)</text>
+  <text x="294" y="360" class="small">  – ข้อห้าม 16 คำ *อิมิโคโตบะ*</text>
+  <text x="294" y="384" class="bodyBold">• กฎ *ชินบุตสึคากูริ*</text>
+  <text x="294" y="402" class="small">  (*เอโนมูระ* 2010; *ซาโต้* 2007)</text>
+  <text x="294" y="420" class="small">  (*ฮางิวาระ* 1969)</text>
+
+  <line x1="492" y1="298" x2="510" y2="298" stroke="#9A7222" stroke-width="2" marker-end="url(#arrowGold)"/>
+
+  <!-- Layer 3: 11-14c Archives -->
+  <rect x="512" y="114" width="212" height="370" rx="8" fill="#FFFFFF" stroke="#2D5A3C" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="512" y="114" width="212" height="32" rx="7" fill="#2D5A3C"/>
+  <text x="618" y="135" text-anchor="middle" class="badge">ยุคที่ 3 (ศต.ที่ 11–14)</text>
+  <text x="526" y="168" class="bodyBold" style="fill:#1E4029;">จดหมายเหตุ–ทำเนียบยุคกลาง</text>
+  <text x="526" y="192" class="bodyBold">• ไดจิงงูโชโซจิกิ</text>
+  <text x="526" y="210" class="small">  (太神宮諸雑事記 — เหตุการณ์)</text>
+  <text x="526" y="232" class="bodyBold">• ชินโปโช (神鳳鈔)</text>
+  <text x="526" y="250" class="small">  มรดกชาติ: ทำเนียบ *มิคุริยะ*</text>
+  <text x="526" y="272" class="bodyBold">• เท็นโยกิ (天養記) &amp; *ซาตาบูมิ*</text>
+  <text x="526" y="290" class="small">  บันทึกคดี *โอบะ มิคุริยะ* (1145)</text>
+  <text x="526" y="308" class="small">  &amp; เอกสาร *ไซชุกุดาชิบูมิ*</text>
+  <text x="526" y="326" class="small">  (*ฮิคิ* 2025)</text>
+  <text x="526" y="350" class="bodyBold">• วิวาทะ *โคจิ รนโซ*</text>
+  <text x="526" y="368" class="small">  (皇字論争, ค.ศ. 1296–1297)</text>
+  <text x="526" y="386" class="small">  กรณีเติมอักษร "皇" ของเกกู</text>
+  <text x="526" y="404" class="small">  (*ฮาชิโมโตะ* 2024)</text>
+
+  <line x1="724" y1="298" x2="742" y2="298" stroke="#9A7222" stroke-width="2" marker-end="url(#arrowGold)"/>
+
+  <!-- Layer 4: Gobusho & Ise Shintō -->
+  <rect x="744" y="114" width="212" height="370" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="744" y="114" width="212" height="32" rx="7" fill="#1F3A52"/>
+  <text x="850" y="135" text-anchor="middle" class="badge">ยุคที่ 4 (ศต.ที่ 13–17)</text>
+  <text x="758" y="168" class="bodyBold" style="fill:#1F3A52;">เทววิทยา *ชินโตโกบุโชะ*</text>
+  <text x="758" y="192" class="bodyBold">• จิงงู ซันบุโชะ (3 เล่มแรก)</text>
+  <text x="758" y="210" class="small">  *ชิดาอิกิ–เด็งกิ–ฮงกิ*</text>
+  <text x="758" y="232" class="bodyBold">• โฮคิฮงกิ &amp; เซกิ (รวมเป็น 5)</text>
+  <text x="758" y="250" class="small">  (*ยามาโตฮิเมะ โนะ มิโคโตะ เซกิ*)</text>
+  <text x="758" y="268" class="small">  ตั้งชุดโดย *เดงุจิ โนบูโยชิ*</text>
+  <text x="758" y="292" class="bodyBold">• แก่นปรัชญาอิเสะชินโต</text>
+  <text x="758" y="310" class="small">  – หลัก *ความซื่อตรง* (正直)</text>
+  <text x="758" y="328" class="small">  – *วาตาไร อิเอยูกิ* (รุยจูฯ)</text>
+  <text x="758" y="346" class="small">  – *คิตาบาตาเกะ จิกาฟุสะ*</text>
+  <text x="758" y="364" class="small">    (*จินโน โชโทกิ*, โคกัคคัง 1984)</text>
+  <text x="758" y="388" class="bodyBold">• ศตวรรษที่ 17: *นิชิโย ชินโต*</text>
+  <text x="758" y="406" class="small">  *ริว ฮิโรจิกะ*, *โยมูระ ฮิโรมาสะ*,</text>
+  <text x="758" y="424" class="small">  *โนบูโยชิ* (*โทมิซาวะ* 2014; 2018)</text>
+
+  <line x1="956" y1="298" x2="974" y2="298" stroke="#9A7222" stroke-width="2" marker-end="url(#arrowGold)"/>
+
+  <!-- Layer 5: Edo Critique & Family Monjo -->
+  <rect x="976" y="114" width="176" height="370" rx="8" fill="#FFFFFF" stroke="#6E5A3E" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="976" y="114" width="176" height="32" rx="7" fill="#6E5A3E"/>
+  <text x="1064" y="135" text-anchor="middle" class="badge">ยุคที่ 5 (ค.ศ. 1600–1907)</text>
+  <text x="988" y="168" class="bodyBold">เอกสารเมือง &amp; วิพากษ์</text>
+  <text x="988" y="192" class="bodyBold">• เอกสารตระกูล *ออนชิ*</text>
+  <text x="988" y="210" class="small">  *โอนูชิเคะ มนโจ* (Chieda)</text>
+  <text x="988" y="228" class="small">  *คุรุตะเคะ มนโจ* (Shimane)</text>
+  <text x="988" y="246" class="small">  *ซันงูนินโจ* สมัยคันเอ</text>
+  <text x="988" y="270" class="bodyBold">• วิพากษ์ *โกบุโชะ* &amp; โคคุงาคุ</text>
+  <text x="988" y="288" class="small">  *โยชิมิ ยูคิคาซุ* (五部書説弁,</text>
+  <text x="988" y="306" class="small">  Kidokoro 2021)</text>
+  <text x="988" y="324" class="small">  *ฮาชิโอะมูระ มาซามิ*</text>
+  <text x="988" y="342" class="small">  (*โนงุจิ* 2024–2025)</text>
+  <text x="988" y="366" class="bodyBold">• วรรณกรรม *เร็นงะ* &amp; ฟุจิโค</text>
+  <text x="988" y="384" class="small">  *อาราคิดะ เรโจ–โยชิคาเนะ*</text>
+  <text x="988" y="402" class="small">  (*คุโมโอกะ* 2025; *คาโมริ* 2014)</text>
+
+  <!-- Bottom Convergence Hub: Jingū Bunko (1907) -->
+  <rect x="48" y="504" width="1104" height="294" rx="8" fill="#FFFFFF" stroke="#3B2A1E" stroke-width="2.2" filter="url(#shadow)"/>
+  <rect x="48" y="504" width="1104" height="32" rx="7" fill="#3B2A1E"/>
+  <text x="600" y="525" text-anchor="middle" class="boxTitle">การหลอมรวมสู่มรดกหอสมุด *จิงงูบุงโกะ* (神宮文庫) ในปี ค.ศ. 1907 — คลังความทรงจำ 300,000+ รายการ</text>
+
+  <rect x="68" y="552" width="320" height="104" rx="6" fill="#FAF5EA" stroke="#C89B3C" stroke-width="1.2"/>
+  <text x="228" y="574" text-anchor="middle" class="bodyBold" style="fill:#8B651A;">1. โทโยมิยาซากิบุงโกะ (豊宮崎文庫, ค.ศ. 1648)</text>
+  <text x="82" y="594" class="body">• หอสมุด–สำนักปาฐกถาฝั่ง **เกกู** (ยามาดะ)</text>
+  <text x="82" y="612" class="body">• ก่อตั้งโดย *เดงุจิ โนบูโยชิ* และ *โยมูระ ฮิโรมาสะ*</text>
+  <text x="82" y="630" class="small">• ศูนย์จัดชุมนุม *เร็นงะ* รายเดือน (*คุโมโอกะ* 2025)</text>
+  <text x="82" y="646" class="small">• ใช้ไม้เก่า *มิซาอิตะ* ของเกกู (1689) ทำป้ายหอ</text>
+
+  <rect x="410" y="552" width="320" height="104" rx="6" fill="#FFF8F5" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="570" y="574" text-anchor="middle" class="bodyBold" style="fill:#8B261D;">2. ฮายาชิซากิบุงโกะ (林崎文庫, ค.ศ. 1686)</text>
+  <text x="424" y="594" class="body">• หอสมุด–สถานศึกษาฝั่ง **ไนกู** (อุจิ)</text>
+  <text x="424" y="612" class="body">• ศูนย์อนุรักษ์คัมภีร์ของคณะนักบวชตระกูลอาราคิดะ</text>
+  <text x="424" y="630" class="small">• ออกแบบเพื่อกันอัคคีภัยและฝึกอบรมเยาวชนนักบวช</text>
+  <text x="424" y="646" class="small">• ปกป้องเอกสารจากการกระจายหายในสมัยบาคุมัตสึ</text>
+
+  <rect x="752" y="552" width="380" height="104" rx="6" fill="#F2F7F4" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="942" y="574" text-anchor="middle" class="bodyBold" style="fill:#1E4029;">3. คลังโบราณ *ฟุมิโดโนะ・ชินโกะ* (文殿・神庫)</text>
+  <text x="766" y="594" class="body">• เอกสารราชการ จดหมายเหตุเซ็งงู และ *โคโมะตสึ* ภายในศาล</text>
+  <text x="766" y="612" class="body">• สมุดภาพ *เอะโย* และบัญชี *องโชโซคุ ชินโป* หลายยุค</text>
+  <text x="766" y="630" class="small">• ปี ค.ศ. 1907 (เมจิ 40): ผนวกรวมทั้ง 3 แหล่งตั้ง *จิงงูบุงโกะ*</text>
+  <text x="766" y="646" class="small">  ณ เนินเขาคุราตายามะ (ใกล้ *โจโกกัง* และ *ยามาโตะฮิเมะ*)</text>
+
+  <rect x="68" y="670" width="1064" height="110" rx="6" fill="#F4F7FA" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="82" y="692" class="bodyBold" style="fill:#1F3A52;">สถานภาพคลังเอกสารจิงงูบุงโกะในปัจจุบัน (*ซาโนะ* 2015; *จิงงูชิโจ* 2025; *โคกัคคัง* 2020):</text>
+  <text x="82" y="712" class="body">• เก็บรักษาวัสดุลายลักษณ์อักษรกว่า **300,000 รายการ** (ตั้งแต่งานพิมพ์ *จิงงูโยกิ* ถึงคัมภีร์โบราณ 11 หมวดเฉพาะทางของระบบอิเสะ)</text>
+  <text x="82" y="730" class="body">• ถือครองต้นฉบับ *เอ็นเรียคุกิชิกิโจ* มากที่สุดในประเทศ (**95 จาก 266 รายการ** รวมถึงมรดกวัฒนธรรมสำคัญของชาติ `一門八一三五` และ `一門七二四`)</text>
+  <text x="82" y="748" class="body">• เป็นฐานหลักของโครงการชำระคัมภีร์ชุดใหญ่หลังพิธีเซ็งงูครั้งที่ 62 (2013) ร่วมกับ *โคกัคคัง* และคลังเอกชน (*กิอิกิ มนโจ*, *คิชิโมโตะ* / *โคกัคคัง* 2020)</text>
+</svg>

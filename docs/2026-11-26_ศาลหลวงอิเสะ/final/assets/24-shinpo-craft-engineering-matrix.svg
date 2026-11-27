@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F2ECE0"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#2C2416" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9A7222"/>
+    </marker>
+  </defs>
+  <style>
+    .title { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 21.5px; font-weight: 700; fill: #FAF7F0; }
+    .subtitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 13px; font-weight: 500; fill: #E3ECF2; }
+    .boxTitle { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 14.5px; font-weight: 700; fill: #FFFFFF; }
+    .bodyBold { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 12px; font-weight: 700; fill: #26221C; }
+    .small { font-family: Noto Sans Thai, Noto Sans JP, Segoe UI, Tahoma, sans-serif; font-size: 10.6px; font-weight: 400; fill: #595248; }
+  </style>
+
+  <rect width="1200" height="840" fill="url(#bgGrad)"/>
+  <rect x="20" y="18" width="1160" height="804" rx="10" fill="none" stroke="#C7B99B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="20" y="18" width="1160" height="70" rx="10" fill="#9A7222"/>
+  <text x="46" y="48" class="title">แผนผัง 5.2: กระบวนวิศวกรรมและหัตถศิลป์ชั้นสูงในการสร้าง "องโชโซคุ ชินโป" (714 ชนิด 1,576 ชิ้น)</text>
+  <text x="46" y="70" class="subtitle">ระบบเขียนแบบ เก็นซุนได 1,000 แผ่น, เหล็ก ทาทาระ, ลงรัก 33 ขั้นตอน กินเฮียวมง, ทอผ้า 16 ชนิด, และปรัชญา "รีมาสเตอร์" ทุก 20 ปี</text>
+
+  <!-- 2x2 Engineering Matrix + Bottom Synthesis -->
+  <!-- Box 1 (Top Left): Design & Verification -->
+  <rect x="42" y="106" width="546" height="278" rx="8" fill="#FFFFFF" stroke="#1F3A52" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="106" width="546" height="34" rx="7" fill="#1F3A52"/>
+  <text x="315" y="128" text-anchor="middle" class="boxTitle">1. การเขียนแบบ เก็นซุนได, การตรวจต้นแบบ เอะโย &amp; จริยศาสตร์ "ไร้ชื่อช่าง"</text>
+
+  <rect x="60" y="156" width="250" height="104" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="74" y="176" class="bodyBold" style="fill:#1F3A52;">การเขียนแบบล่วงหน้า 7 ปี (Uneno 2007):</text>
+  <text x="74" y="195" class="small">• งานบางชิ้นใช้เวลาประดิษฐ์เกือบ 10 ปี</text>
+  <text x="74" y="212" class="small">• จิงงูงิชิ วาดแบบขนาดเท่าจริง (เก็นซุนได)</text>
+  <text x="74" y="229" class="bodyBold">  ใหม่ทั้งหมด ~1,000 แผ่น ด้วยพู่กัน–คาราซึงูจิ</text>
+  <text x="74" y="246" class="small">• รับประกันชิ้นส่วนต่างสาขาประกอบสนิท</text>
+
+  <rect x="324" y="156" width="246" height="104" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="338" y="176" class="bodyBold" style="fill:#8B261D;">จริยศาสตร์ช่างไร้ชื่อ (One Craftsman):</text>
+  <text x="338" y="195" class="small">• ห้ามช่างระดับชาติแทรกความคิดริเริ่มส่วนตน</text>
+  <text x="338" y="212" class="small">• ห้ามสลักนามช่างลงบนเครื่องถวาย โงเรียว</text>
+  <text x="338" y="229" class="small">• สละอัตตาเป็นเพียง "นายช่างผู้หนึ่ง"</text>
+  <text x="338" y="246" class="small">• ธำรงความบริสุทธิ์แบบแผนโบราณร่วมกัน</text>
+
+  <rect x="60" y="272" width="510" height="96" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="74" y="292" class="bodyBold" style="fill:#9A7222;">กลไกตรวจต้นแบบจริง ฮนโย จิคเค็ง &amp; สมุดภาพ เอะโย (Shibamoto 2023):</text>
+  <text x="74" y="310" class="small">• กรณีปี 1190: เสมียน คิ โนะ โยชินาโอะ เทียบเอกสาร 1152 + โชโซอิน 747 (รอยเล็บกด) + เอ็งงิชิกิ 981</text>
+  <text x="74" y="327" class="small">• สมุดภาพ เอะโย (สายปี 1116, 1171, 1230; คัดใหม่ปี 1849 &amp; 1851) ใช้อ้างอิงจริงในครั้งที่ 62 (2013)</text>
+  <text x="74" y="344" class="small">• ตัวอักษรไม่อาจถ่ายทอดรูปทรง 3 มิติได้ครบ จึงต้องตรวจวัตถุจริง + วาด เอะโย สื่อสารข้ามยุค</text>
+
+  <!-- Box 2 (Top Right): Metallurgy & White Bronze Mirrors -->
+  <rect x="612" y="106" width="546" height="278" rx="8" fill="#FFFFFF" stroke="#8B261D" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="612" y="106" width="546" height="34" rx="7" fill="#8B261D"/>
+  <text x="885" y="128" text-anchor="middle" class="boxTitle">2. โลหะวิทยา: เหล็ก ทาทาระ (ทามาฮางาเนะ), ดาบศักดิ์สิทธิ์ &amp; กระจกสัมฤทธิ์ขาว</text>
+
+  <rect x="630" y="156" width="510" height="82" rx="6" fill="#FDF5F4" stroke="#8B261D" stroke-width="1.2"/>
+  <text x="644" y="176" class="bodyBold" style="fill:#8B261D;">กระบวนการถลุงเหล็ก ทาทาระบุคิ → พระแสงดาบ–หอก:</text>
+  <text x="644" y="195" class="small">• ถลุงแบบ ทาทาระบุคิ ในโรง ทาคาโดโนะ → ก้อนเหล็กดิบ เคระ → ทุบคัดเหล็กกล้าชั้นยอด ทามาฮางาเนะ</text>
+  <text x="644" y="212" class="small">• ตีพระแสงดาบ ออนทาจิ &amp; พระแสงหอก ออนโฮโกะ (จัดแสดงโรงถลุงจำลอง &amp; ก้อนเคระ ณ เซ็งงูกัง)</text>
+  <text x="644" y="229" class="small">• ดาบ สึงาริ โนะ องทาจิ ประดับขนนกโทกิ | ดาบ ทามามาคิ เสริมห่วง ยามางาตะ (ปี 1095: "มีแต่เพิ่ม ไม่มีลด")</text>
+
+  <rect x="630" y="250" width="248" height="118" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="644" y="270" class="bodyBold" style="fill:#1F3A52;">พระฉายญี่ปุ่น วากิโย (ออนคางามิ):</text>
+  <text x="644" y="289" class="small">• หล่อโลหะผสมสัมฤทธิ์ขาว (ฮาคุโด)</text>
+  <text x="644" y="306" class="bodyBold">• แม่พิมพ์ทราย ซึนางาตะ 1:1</text>
+  <text x="644" y="323" class="small">  (1 แม่พิมพ์ ต่อ กระจก 1 บาน)</text>
+  <text x="644" y="340" class="small">• ลวดลายดอกไม้ นก และธรรมชาติ</text>
+  <text x="644" y="356" class="small">  แล้วขัดเงาอย่างประณีตสูงสุด</text>
+
+  <rect x="892" y="250" width="248" height="118" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="906" y="270" class="bodyBold" style="fill:#2D5A3C;">การฟื้นฟูลายโลหะปี ค.ศ. 2013:</text>
+  <text x="906" y="289" class="small">• เครื่องกะไหล่ทอง คนโดคาซาริคานะโมะโนะ</text>
+  <text x="906" y="306" class="small">  บนประตู อาคาร และโกลน อาบูมิ</text>
+  <text x="906" y="323" class="small">• ฟื้นฟูจากลายคลื่น เซไกฮะ (เก็งโรคุ)</text>
+  <text x="906" y="340" class="bodyBold" style="fill:#2D5A3C;">  กลับสู่ โฮโซเงะ คาราคุสะมง (เฮอัน)</text>
+  <text x="906" y="356" class="small">  บนฐานหลักฐานเอกสารและสมุดภาพ</text>
+
+  <!-- Box 3 (Bottom Left): 33-Step Lacquerware & Mikura -->
+  <rect x="42" y="402" width="546" height="270" rx="8" fill="#FFFFFF" stroke="#9A7222" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="42" y="402" width="546" height="34" rx="7" fill="#9A7222"/>
+  <text x="315" y="424" text-anchor="middle" class="boxTitle">3. เครื่องเขินลงรัก 33 ขั้นตอน, อานม้า ยามาโตะงูระ &amp; การฟื้นฟู กินเฮียวมง</text>
+
+  <rect x="60" y="452" width="250" height="118" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="74" y="472" class="bodyBold" style="fill:#9A7222;">งานลงรัก 33 ขั้นตอน (Uneno 2007):</text>
+  <text x="74" y="491" class="small">• กลึงไม้ด้วยเครื่องกลึง โรคุโระ</text>
+  <text x="74" y="508" class="small">  → กล่องกระจก โรคุโรบะโกะ</text>
+  <text x="74" y="525" class="small">  → กล่อง เกียวคุไฮบาโกะ (โรยเงิน มากิเอะ)</text>
+  <text x="74" y="542" class="small">  → กล่อง ทามาบาโกะ (ฝังแผ่นเงิน กินเฮียวมง)</text>
+  <text x="74" y="559" class="small">• แสดงลำดับผลิต โคเทฮิน ที่ เซ็งงูกัง</text>
+
+  <rect x="324" y="452" width="246" height="118" rx="6" fill="#F1F5F8" stroke="#1F3A52" stroke-width="1.2"/>
+  <text x="338" y="472" class="bodyBold" style="fill:#1F3A52;">อานม้าศักดิ์สิทธิ์ องคุระ (4 สาขาช่าง):</text>
+  <text x="338" y="491" class="small">สร้างตามแบบ ยามาโตะงูระ โบราณ:</text>
+  <text x="338" y="508" class="small">1. ช่างแกะสลักไม้โครงอาน คุราโบเนะ</text>
+  <text x="338" y="525" class="small">2. ช่างลงรักฝังแผ่นเงิน กินเฮียวมง</text>
+  <text x="338" y="542" class="small">3. ช่างโลหะโกลน อาบูมิ &amp; ปากม้า คางามิ</text>
+  <text x="338" y="559" class="small">4. ช่างย้อมทอเชือกสีแดงชาด ซันงาเคะ</text>
+
+  <rect x="60" y="582" width="510" height="74" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="74" y="602" class="bodyBold" style="fill:#2D5A3C;">นวัตกรรมฟื้นคืนอดีตครั้งที่ 62 (ค.ศ. 2013): มากิเอะ → กินเฮียวมง</text>
+  <text x="74" y="620" class="small">• ตัดแผ่นเงินบางฝังแนบผิวรักแล้วขัดเรียบ (กินเฮียวมง) จากหลักฐานบันทึกปี 1669 ("畫平文")</text>
+  <text x="74" y="637" class="small">• ปรับสีลงรักหีบ คาราบิตสึ กลับสู่สีแดง–ดำ ตามมาตรฐานปี ค.ศ. 1929</text>
+
+  <!-- Box 4 (Bottom Right): 16 Textiles & Koishimaru Silk -->
+  <rect x="612" y="402" width="546" height="270" rx="8" fill="#FFFFFF" stroke="#2D5A3C" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="612" y="402" width="546" height="34" rx="7" fill="#2D5A3C"/>
+  <text x="885" y="424" text-anchor="middle" class="boxTitle">4. งานย้อมทอ 16 ชนิด, มัดย้อม อิตาจิเมะ &amp; ไหมราชสำนัก โคอิชิมารุ</text>
+
+  <rect x="630" y="452" width="510" height="106" rx="6" fill="#EAF2ED" stroke="#2D5A3C" stroke-width="1.2"/>
+  <text x="644" y="472" class="bodyBold" style="fill:#2D5A3C;">การทอผ้า 16 ชนิด &amp; อุปกรณ์ปั่นทอ (โบเซคิงุ–โบโชคุงุ):</text>
+  <text x="644" y="491" class="small">• สืบสายเครื่องทอจำลองจากแหล่งโบราณคดี ศต. 7 (Sasō 2014) | ครอบคลุม นิชิกิ, คารานิชิกิ, ระ, ชะ</text>
+  <text x="644" y="508" class="small">• รณรงค์กลับใช้สีย้อมธรรมชาติจากพืชที่ผลิตในประเทศ + มัดย้อมหนีบไม้ อิตาจิเมะ</text>
+  <text x="644" y="525" class="small">• ชิ้นเอก: ผ้าคลุมพระบรรทม ซาชิกรุมะนิชิกิ โนะ มิฟุซึมะ (เกกู), สายสะพาย ฮานาดะอิโระ คารากูมิ,</text>
+  <text x="644" y="542" class="small">  ฉลองพระองค์ ฮินิชิกิ โนะ ออนโซะ ลายนกอุ้มบาตร เซคิเร</text>
+
+  <rect x="630" y="570" width="510" height="86" rx="6" fill="#FFF8EC" stroke="#9A7222" stroke-width="1.2"/>
+  <text x="644" y="590" class="bodyBold" style="fill:#9A7222;">สายสัมพันธ์ราชสำนัก: การคืนชีพรังไหมโบราณพันธุ์ "โคอิชิมารุ" (小石丸)</text>
+  <text x="644" y="608" class="small">• สมเด็จพระจักรพรรดินีทรงเลี้ยงพันธุ์ไหมขนาดเล็กโบราณ โคอิชิมารุ ด้วยพระองค์เองในพระราชวัง</text>
+  <text x="644" y="625" class="small">• พระราชทานรังไหมสดส่งสมาคมไหม ไดนิปปงซันชิไก สาวไหมทอผ้า มิฟุซุมะ ประดับใกล้พระแท่น</text>
+  <text x="644" y="642" class="small">• สะท้อนลักษณะเส้นไหมยุคแรกเริ่มตั้ง ชิกิเน็นเซ็งงู ในรัชกาลจักรพรรดินีจิโต ค.ศ. 690</text>
+
+  <!-- Bottom Remastering Banner -->
+  <rect x="42" y="690" width="1116" height="96" rx="8" fill="#1F2B38" filter="url(#shadow)"/>
+  <text x="600" y="720" text-anchor="middle" class="boxTitle" style="font-size:16px;fill:#F5D27A;">ปรัชญา "การรีมาสเตอร์" (Remastering) ทุก 20 ปี บนหลักอิงจารีตโบราณ (Shibamoto 2023)</text>
+  <text x="600" y="746" text-anchor="middle" class="subtitle" style="fill:#FAF7F0;">การสร้าง องโชโซคุ ชินโป ทั้ง 714 ชนิด 1,576 ชิ้น ไม่ใช่การก๊อปปี้ตายตัว หากสั่งสมงานวิจัยเอกสาร เอะโย และโบราณคดี</text>
+  <text x="600" y="768" text-anchor="middle" class="subtitle" style="fill:#CFE0ED;">เพื่อรังสรรค์ "ต้นฉบับ" (Original) ชิ้นใหม่ที่สมบูรณ์ขึ้นในทุกรอบเซ็งงู ก่อนเข้าสู่วงจร โคชินโป 40 ปี</text>
+
+  <text x="42" y="810" class="small">แหล่งข้อมูล: ch05_sec03 — Uneno (2007); Shibamoto (2023); Jingū Shichō &amp; Sengūkan (2018–2026); Jingū Museum (2026); Sasō (2014) [1]–[6]</text>
+</svg>
